@@ -1,0 +1,3 @@
+# Dependensi opsional untuk perekaman video demo & uji browser otomatis
+playwright>=1.48.0
+imageio-ffmpeg>=0.5.1

@@ -1,0 +1,5877 @@
+[
+  {
+    "id": "honda-beat-cbs",
+    "nama": "Honda BeAT CBS",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 18500000,
+    "cc": 110,
+    "konsumsi_bbm_kml": 60.6,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 88,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 12.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "pemula",
+      "perkotaan",
+      "murah"
+    ],
+    "fitur": [
+      "CBS",
+      "eSP",
+      "Lampu LED",
+      "Power Charger",
+      "Rangka eSAF"
+    ],
+    "deskripsi": "Skuter matik entry-level paling populer di Indonesia dengan bodi ramping, ringan, sangat lincah menembus kemacetan kota, perawatan mudah, dan konsumsi bensin super irit cocok untuk harian, kuliah, kerja, dan ojek online."
+  },
+  {
+    "id": "honda-beat-street",
+    "nama": "Honda BeAT Street",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 19400000,
+    "cc": 110,
+    "konsumsi_bbm_kml": 60.6,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 89,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 12.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "anak muda",
+      "perkotaan",
+      "murah"
+    ],
+    "fitur": [
+      "Naked Handlebar",
+      "CBS",
+      "Panel Meter Digital",
+      "Velg 12 Inci",
+      "Alarm Anti Maling"
+    ],
+    "deskripsi": "Skuter matik bergaya street dengan setang telanjang sporty, ban donat 12 inci, sangat irit bahan bakar, ringan, dan gesit untuk anak muda di jalanan perkotaan padat."
+  },
+  {
+    "id": "honda-genio",
+    "nama": "Honda Genio CBS-ISS",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 20200000,
+    "cc": 110,
+    "konsumsi_bbm_kml": 59.1,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 93,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 14.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "anak muda",
+      "retro",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Idling Stop System",
+      "CBS",
+      "Power Charger",
+      "Velg 12 Inci",
+      "Lampu LED"
+    ],
+    "deskripsi": "Skuter matik casual fashionable bernuansa klasik modern yang ringan, irit bahan bakar berkat Idling Stop System, bagasi cukup luas 14 liter, nyaman untuk harian di kota."
+  },
+  {
+    "id": "honda-scoopy-prestige",
+    "nama": "Honda Scoopy Prestige",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 23300000,
+    "cc": 110,
+    "konsumsi_bbm_kml": 59.0,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 94,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 15.4,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "retro",
+      "anak muda",
+      "stylish",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Smart Key Keyless",
+      "Idling Stop System",
+      "USB Charger",
+      "CBS",
+      "Lampu Proyektor LED"
+    ],
+    "deskripsi": "Skuter matik bergaya retro modern ikonik dengan fitur keyless Smart Key, konsumsi bensin sangat hemat, posisi duduk nyaman, bagasi 15.4 liter, cocok untuk gaya hidup urban dan anak muda."
+  },
+  {
+    "id": "honda-vario-125",
+    "nama": "Honda Vario 125 CBS-ISS",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 24900000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 51.7,
+    "kapasitas_tangki_l": 5.5,
+    "berat_kg": 112,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 18.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "keluarga",
+      "perkotaan",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "Smart Key Keyless",
+      "Idling Stop System",
+      "Bagasi 18L Muat Helm",
+      "USB Charger",
+      "Full Digital Panel"
+    ],
+    "deskripsi": "Skuter matik serba bisa 125cc berpendingin cairan yang seimbang antara tenaga, keiritan bahan bakar, dek rata fungsional, dan bagasi luas 18 liter muat helm. Sangat ideal untuk komuter harian dan ojol."
+  },
+  {
+    "id": "honda-vario-160-abs",
+    "nama": "Honda Vario 160 ABS",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 30200000,
+    "cc": 160,
+    "konsumsi_bbm_kml": 46.9,
+    "kapasitas_tangki_l": 5.5,
+    "berat_kg": 117,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 18.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "kencang",
+      "perkotaan",
+      "touring ringan",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "ABS Depan",
+      "Rem Cakram Belakang",
+      "Smart Key Keyless",
+      "Mesin eSP+ 4 Katup",
+      "USB Charger"
+    ],
+    "deskripsi": "Skuter matik sporty bertenaga 160cc 4-katup dengan akselerasi responsif, dek rata praktis, rem ABS dan cakram belakang untuk keamanan optimal saat berkendara harian maupun luar kota."
+  },
+  {
+    "id": "honda-stylo-160-abs",
+    "nama": "Honda Stylo 160 ABS",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 30600000,
+    "cc": 160,
+    "konsumsi_bbm_kml": 45.0,
+    "kapasitas_tangki_l": 5.0,
+    "berat_kg": 118,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 16.5,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "retro",
+      "stylish",
+      "kencang",
+      "anak muda"
+    ],
+    "fitur": [
+      "ABS Depan",
+      "Smart Key Keyless",
+      "Mesin 160cc eSP+",
+      "Full LED",
+      "USB Charger"
+    ],
+    "deskripsi": "Skuter matik premium klasik retro bergaya Eropa namun dibekali mesin bertenaga 160cc, fitur keselamatan ABS, keyless, cocok bagi pengendara yang mengutamakan penampilan elegan sekaligus performa kencang."
+  },
+  {
+    "id": "honda-pcx-160-abs",
+    "nama": "Honda PCX 160 ABS",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 36900000,
+    "cc": 160,
+    "konsumsi_bbm_kml": 45.0,
+    "kapasitas_tangki_l": 8.1,
+    "berat_kg": 132,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 30.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "touring",
+      "nyaman",
+      "harian",
+      "bagasi luas",
+      "keluarga",
+      "ojol"
+    ],
+    "fitur": [
+      "ABS",
+      "HSTC Traction Control",
+      "Bagasi Super Luas 30L",
+      "Tangki Besar 8.1L",
+      "Smart Key Keyless"
+    ],
+    "deskripsi": "Skuter maxi premium yang sangat nyaman untuk perjalanan jauh maupun harian, posisi kaki bisa selonjoran, tangki bahan bakar besar 8.1 liter, bagasi super luas 30 liter, serta kontrol traksi HSTC dan ABS."
+  },
+  {
+    "id": "honda-adv-160-abs",
+    "nama": "Honda ADV 160 ABS",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 39600000,
+    "cc": 160,
+    "konsumsi_bbm_kml": 45.0,
+    "kapasitas_tangki_l": 8.1,
+    "berat_kg": 133,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 30.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "touring",
+      "nyaman",
+      "petualang",
+      "jalan rusak",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "ABS",
+      "HSTC Traction Control",
+      "Windscreen Adjustable",
+      "Suspensi Sub-Tank Showa",
+      "Ban Semi Dual-Purpose"
+    ],
+    "deskripsi": "Skuter maxi bergaya adventure penjelajah dengan ground clearance tinggi, suspensi belakang tabung empuk untuk jalan bergelombang atau berlubang, windscreen tinggi, tangki 8.1L, dan bagasi 30L sangat tangguh untuk touring jarak jauh."
+  },
+  {
+    "id": "honda-revo-x",
+    "nama": "Honda Revo X",
+    "merek": "Honda",
+    "tipe": "Bebek",
+    "harga_otr": 18000000,
+    "cc": 110,
+    "konsumsi_bbm_kml": 59.8,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 97,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 7.0,
+    "transmisi": "Semi Otomatis 4-Percepatan",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "ojol",
+      "niaga",
+      "tanjakan"
+    ],
+    "fitur": [
+      "PGM-FI Irit",
+      "Rem Cakram Depan",
+      "Velg Racing",
+      "Kunci Pengaman Magnet"
+    ],
+    "deskripsi": "Motor bebek ekonomis paling terjangkau, mesin tangguh bandel, perawatan sangat murah, bensin sangat irit hampir 60 km/liter, handal untuk kerja lapangan, kurir, dan jalan menanjak."
+  },
+  {
+    "id": "honda-supra-x-125",
+    "nama": "Honda Supra X 125 FI CW",
+    "merek": "Honda",
+    "tipe": "Bebek",
+    "harga_otr": 21200000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 57.2,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 106,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 7.0,
+    "transmisi": "Semi Otomatis 4-Percepatan",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "keluarga",
+      "ojol",
+      "tanjakan",
+      "awet"
+    ],
+    "fitur": [
+      "PGM-FI",
+      "Rem Cakram Depan Belakang",
+      "Power Charger di Bagasi",
+      "Gantungan Barang"
+    ],
+    "deskripsi": "Motor bebek legendaris terkenal sangat awet, mesin 125cc bertenaga untuk tanjakan dan boncengan, rem cakram depan-belakang, serta konsumsi bahan bakar super hemat untuk penggunaan harian jangka panjang."
+  },
+  {
+    "id": "honda-supra-gtr-150",
+    "nama": "Honda Supra GTR 150",
+    "merek": "Honda",
+    "tipe": "Bebek",
+    "harga_otr": 26100000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 42.2,
+    "kapasitas_tangki_l": 4.5,
+    "berat_kg": 119,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 3.0,
+    "transmisi": "Manual Kopling 6-Percepatan",
+    "kebutuhan": [
+      "kencang",
+      "touring",
+      "harian",
+      "tanjakan"
+    ],
+    "fitur": [
+      "Mesin DOHC 150cc 6-Speed",
+      "Ban Tubeless Lebar",
+      "Lampu LED",
+      "Panel Digital"
+    ],
+    "deskripsi": "Motor bebek sport bertenaga besar dengan mesin DOHC 150cc kopling manual 6 percepatan, handling stabil, ban lebar, cocok untuk pengendara yang suka kecepatan dan touring dengan kepraktisan bodi ramping."
+  },
+  {
+    "id": "honda-cb150r",
+    "nama": "Honda CB150R Streetfire",
+    "merek": "Honda",
+    "tipe": "Sport",
+    "harga_otr": 32100000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 40.5,
+    "kapasitas_tangki_l": 12.0,
+    "berat_kg": 135,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual Kopling 6-Percepatan",
+    "kebutuhan": [
+      "harian",
+      "touring",
+      "kencang",
+      "anak muda"
+    ],
+    "fitur": [
+      "Suspensi Upside Down Showa",
+      "Mesin DOHC 150cc 6-Speed",
+      "Tangki Besar 12L",
+      "Full Digital Panel"
+    ],
+    "deskripsi": "Motor sport naked 150cc dengan posisi berkendara tegak tidak cepat pegal, suspensi depan upside down stabil, tangki bensin besar 12 liter, cocok untuk harian maupun touring jarak menengah."
+  },
+  {
+    "id": "honda-cbr150r-abs",
+    "nama": "Honda CBR150R ABS",
+    "merek": "Honda",
+    "tipe": "Sport",
+    "harga_otr": 42500000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 38.0,
+    "kapasitas_tangki_l": 12.0,
+    "berat_kg": 139,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual Kopling 6-Percepatan",
+    "kebutuhan": [
+      "kencang",
+      "sport",
+      "anak muda",
+      "hobi"
+    ],
+    "fitur": [
+      "ABS Dual Channel",
+      "Assist & Slipper Clutch",
+      "Suspensi Upside Down",
+      "Emergency Stop Signal"
+    ],
+    "deskripsi": "Motor sport full fairing 150cc berdesain agresif balap dengan fitur Assist & Slipper Clutch kopling ringan, rem ABS dua kanal, dan suspensi upside down yang stabil untuk kecepatan tinggi."
+  },
+  {
+    "id": "honda-crf150l",
+    "nama": "Honda CRF150L",
+    "merek": "Honda",
+    "tipe": "Trail",
+    "harga_otr": 37200000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 39.3,
+    "kapasitas_tangki_l": 7.2,
+    "berat_kg": 122,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual Kopling 5-Percepatan",
+    "kebutuhan": [
+      "offroad",
+      "petualang",
+      "jalan rusak",
+      "tanjakan",
+      "hobi"
+    ],
+    "fitur": [
+      "Suspensi Upside Down Long Travel",
+      "Ground Clearance Tinggi",
+      "Ban Dual Purpose 21/18",
+      "PGM-FI"
+    ],
+    "deskripsi": "Motor trail on-off road tangguh 150cc dengan kaki-kaki tinggi, suspensi depan upside down panjang, torsi bawah kuat untuk trabas hutan, jalur tanah, pegunungan, dan jalan desa rusak."
+  },
+  {
+    "id": "honda-em1-e",
+    "nama": "Honda EM1 e:",
+    "merek": "Honda",
+    "tipe": "Listrik",
+    "harga_otr": 33000000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 90.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 94,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 3.3,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "ramah lingkungan",
+      "harian",
+      "perkotaan",
+      "irit",
+      "senyap"
+    ],
+    "fitur": [
+      "Baterai Swap MPP e:",
+      "Nol Emisi",
+      "CBS",
+      "USB Charger",
+      "Panel Digital"
+    ],
+    "deskripsi": "Sepeda motor listrik modern dari Honda dengan suara senyap tanpa emisi gas buang, biaya operasional sangat murah, baterai dapat dilepas/tukar, cocok untuk mobilitas jarak pendek di dalam kota."
+  },
+  {
+    "id": "yamaha-mio-m3",
+    "nama": "Yamaha Mio M3 125",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 18300000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 50.0,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 94,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 10.1,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "murah",
+      "irit",
+      "pemula",
+      "perkotaan",
+      "ojol"
+    ],
+    "fitur": [
+      "Blue Core 125cc",
+      "Eco Indicator",
+      "Smart Lock System",
+      "Garansi Rangka 5 Tahun"
+    ],
+    "deskripsi": "Skuter matik 125cc paling terjangkau dengan mesin Blue Core bertenaga lebih besar di kelas entry-level, bodi ramping ringan, praktis untuk harian, pelajar, dan anggaran hemat di bawah 20 juta."
+  },
+  {
+    "id": "yamaha-gear-125",
+    "nama": "Yamaha Gear 125 S",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 19500000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 49.0,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 96,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 10.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "keluarga",
+      "ojol",
+      "murah",
+      "irit",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Double Hook Gantungan",
+      "Pijakan Kaki Anak",
+      "Stop & Start System",
+      "Answer Back System",
+      "Electric Power Socket"
+    ],
+    "deskripsi": "Skuter matik multiguna 125cc berharga ramah kantong dengan dek luas, gantungan ganda untuk belanjaan, pijakan khusus anak, sangat praktis untuk keluarga muda, kurir, dan aktivitas harian."
+  },
+  {
+    "id": "yamaha-fazzio-lux",
+    "nama": "Yamaha Fazzio Hybrid Lux",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 23900000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 56.0,
+    "kapasitas_tangki_l": 5.1,
+    "berat_kg": 95,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 17.8,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "retro",
+      "stylish",
+      "anak muda",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "Blue Core Hybrid",
+      "Smart Key Keyless",
+      "Y-Connect Bluetooth",
+      "Bagasi 17.8L",
+      "Dek Rata Luas"
+    ],
+    "deskripsi": "Skuter matik classy retro-modern dengan teknologi Blue Core Hybrid yang responsif saat tarikan awal dan hemat bahan bakar, fitur konektivitas smartphone Y-Connect, keyless, serta bagasi lega 17.8 liter."
+  },
+  {
+    "id": "yamaha-grand-filano",
+    "nama": "Yamaha Grand Filano Hybrid Lux",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 27800000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 58.0,
+    "kapasitas_tangki_l": 4.4,
+    "berat_kg": 100,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 27.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "retro",
+      "stylish",
+      "bagasi luas",
+      "keluarga"
+    ],
+    "fitur": [
+      "Bagasi Super Luas 27L",
+      "Pengisian Bensin di Depan",
+      "Layar TFT Sub-Display",
+      "Smart Key Keyless",
+      "Blue Core Hybrid"
+    ],
+    "deskripsi": "Skuter matik elegan bergaya klasik mewah dengan keunggulan bagasi sangat besar 27 liter, lubang tangki bensin praktis di depan tanpa buka jok, mesin hybrid sangat irit, dan fitur keyless modern."
+  },
+  {
+    "id": "yamaha-lexi-lx-155",
+    "nama": "Yamaha Lexi LX 155 Connected ABS",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 30200000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 44.0,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 118,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 12.8,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "nyaman",
+      "ojol",
+      "keluarga",
+      "kencang"
+    ],
+    "fitur": [
+      "Mesin 155cc VVA",
+      "Dek Rata Luas",
+      "ABS Depan",
+      "Smart Key Keyless",
+      "Suspensi Sub-Tank"
+    ],
+    "deskripsi": "Skuter maxi ringan bertenaga 155cc VVA yang unik karena memiliki dek kaki rata super lega untuk bawa barang atau galon, jok panjang empuk nyaman berboncengan, serta rem ABS."
+  },
+  {
+    "id": "yamaha-aerox-155",
+    "nama": "Yamaha Aerox 155 Connected ABS",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 31800000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 42.5,
+    "kapasitas_tangki_l": 5.5,
+    "berat_kg": 125,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 25.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "sport",
+      "harian",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "Mesin 155cc VVA",
+      "ABS Depan",
+      "Smart Key Keyless",
+      "Y-Connect",
+      "Suspensi Sub-Tank",
+      "Bagasi 25L"
+    ],
+    "deskripsi": "Skuter matik berjiwa sport dengan desain aerodinamis agresif, akselerasi kencang mesin 155cc VVA, ban lebar stabil di tikungan, bagasi besar 25 liter, sangat digemari anak muda pecinta performa."
+  },
+  {
+    "id": "yamaha-nmax-turbo",
+    "nama": "Yamaha NMAX Turbo Tech Max",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 43250000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 42.0,
+    "kapasitas_tangki_l": 7.1,
+    "berat_kg": 135,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 25.0,
+    "transmisi": "Otomatis YECVT",
+    "kebutuhan": [
+      "touring",
+      "nyaman",
+      "kencang",
+      "harian",
+      "bagasi luas",
+      "premium"
+    ],
+    "fitur": [
+      "YECVT Riding Mode & Turbo Shift",
+      "ABS Dual Channel",
+      "Traction Control",
+      "Navigasi Layar TFT",
+      "Smart Key Keyless"
+    ],
+    "deskripsi": "Skuter maxi flagship 155cc dengan teknologi YECVT untuk sensasi akselerasi instan dan engine brake saat turunan, posisi berkendara sangat nyaman untuk touring jauh, rem ABS dual channel, dan fitur navigasi TFT."
+  },
+  {
+    "id": "yamaha-nmax-neo",
+    "nama": "Yamaha NMAX Neo S",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 33700000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 43.0,
+    "kapasitas_tangki_l": 7.1,
+    "berat_kg": 130,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 25.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "touring",
+      "nyaman",
+      "harian",
+      "ojol",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "Mesin 155cc VVA",
+      "Smart Key Keyless",
+      "Tangki Besar 7.1L",
+      "Bagasi 25L",
+      "Y-Connect"
+    ],
+    "deskripsi": "Skuter maxi ergonomis favorit untuk komuter harian, ojol, hingga touring luar kota dengan posisi kaki santai, tangki bahan bakar besar 7.1 liter, bagasi luas muat helm, serta mesin 155cc VVA bertenaga."
+  },
+  {
+    "id": "yamaha-xmax-250",
+    "nama": "Yamaha XMAX 250 Connected",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 66850000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 31.0,
+    "kapasitas_tangki_l": 13.0,
+    "berat_kg": 181,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 44.9,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "touring",
+      "nyaman",
+      "premium",
+      "bagasi luas",
+      "kencang"
+    ],
+    "fitur": [
+      "ABS Dual Channel",
+      "Traction Control",
+      "Bagasi Raksasa 2 Helm",
+      "Layar TFT Navigasi Garmin",
+      "Tangki 13L"
+    ],
+    "deskripsi": "Skuter big maxi 250cc kelas atas untuk touring lintas provinsi dengan kenyamanan maksimal, tangki besar 13 liter, bagasi raksasa muat dua helm full-face, navigasi Garmin bawaan, dan tenaga melimpah."
+  },
+  {
+    "id": "yamaha-mx-king-150",
+    "nama": "Yamaha MX King 150",
+    "merek": "Yamaha",
+    "tipe": "Bebek",
+    "harga_otr": 26700000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 45.0,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 116,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 2.0,
+    "transmisi": "Manual Kopling 5-Percepatan",
+    "kebutuhan": [
+      "kencang",
+      "harian",
+      "anak muda",
+      "tanjakan"
+    ],
+    "fitur": [
+      "Mesin 150cc Liquid Cooled",
+      "Ban Belakang Lebar 120/70",
+      "Rem Cakram Ganda",
+      "Lampu LED"
+    ],
+    "deskripsi": "Motor bebek super lincah berkarakter balap dengan mesin 150cc kopling manual, ban tapak lebar yang mantap menikung, akselerasi tajam untuk harian maupun berkendara dinamis."
+  },
+  {
+    "id": "yamaha-r15-connected",
+    "nama": "Yamaha R15M Connected ABS",
+    "merek": "Yamaha",
+    "tipe": "Sport",
+    "harga_otr": 44500000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 40.0,
+    "kapasitas_tangki_l": 11.0,
+    "berat_kg": 140,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual Kopling 6-Percepatan",
+    "kebutuhan": [
+      "kencang",
+      "sport",
+      "anak muda",
+      "hobi"
+    ],
+    "fitur": [
+      "Quick Shifter",
+      "Traction Control",
+      "ABS Dual Channel",
+      "Assist & Slipper Clutch",
+      "Upside Down",
+      "Mesin 155cc VVA"
+    ],
+    "deskripsi": "Motor sport fairing 155cc dengan fitur paling canggih di kelasnya seperti Quick Shifter, Traction Control, ABS dual channel, rangka Deltabox kokoh, sangat memuaskan untuk penggemar kecepatan dan cornering."
+  },
+  {
+    "id": "yamaha-mt-15",
+    "nama": "Yamaha MT-15",
+    "merek": "Yamaha",
+    "tipe": "Sport",
+    "harga_otr": 38900000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 41.5,
+    "kapasitas_tangki_l": 10.4,
+    "berat_kg": 133,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual Kopling 6-Percepatan",
+    "kebutuhan": [
+      "harian",
+      "kencang",
+      "anak muda",
+      "perkotaan",
+      "touring"
+    ],
+    "fitur": [
+      "Mesin 155cc VVA",
+      "Suspensi Upside Down",
+      "Assist & Slipper Clutch",
+      "Swingarm Aluminium",
+      "Lampu Proyektor LED"
+    ],
+    "deskripsi": "Motor sport naked streetfighter bergaya agresif dengan torsi mantap, posisi setang lebar lincah untuk selap-selip di kota sekaligus nyaman dipakai sunmori dan touring."
+  },
+  {
+    "id": "yamaha-xsr-155",
+    "nama": "Yamaha XSR 155",
+    "merek": "Yamaha",
+    "tipe": "Sport",
+    "harga_otr": 38400000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 42.0,
+    "kapasitas_tangki_l": 10.4,
+    "berat_kg": 134,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual Kopling 6-Percepatan",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "harian",
+      "touring",
+      "hobi",
+      "anak muda"
+    ],
+    "fitur": [
+      "Desain Sport Heritage Klasik",
+      "Mesin 155cc VVA",
+      "Upside Down",
+      "Assist & Slipper Clutch",
+      "Ban Dual Purpose"
+    ],
+    "deskripsi": "Motor sport klasik modern (neo-retro) yang memadukan tampilan heritage elegan dengan teknologi mesin modern 155cc VVA, suspensi upside down, nyaman untuk harian, nongkrong, dan touring santai."
+  },
+  {
+    "id": "yamaha-wr155r",
+    "nama": "Yamaha WR 155 R",
+    "merek": "Yamaha",
+    "tipe": "Trail",
+    "harga_otr": 39100000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 38.5,
+    "kapasitas_tangki_l": 8.1,
+    "berat_kg": 134,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual Kopling 6-Percepatan",
+    "kebutuhan": [
+      "offroad",
+      "petualang",
+      "jalan rusak",
+      "tanjakan",
+      "touring"
+    ],
+    "fitur": [
+      "Mesin 155cc VVA Liquid Cooled",
+      "6-Percepatan",
+      "Tangki 8.1L",
+      "Suspensi Teleskopik Panjang 41mm"
+    ],
+    "deskripsi": "Motor dual-purpose trail bertenaga paling besar di kelas 150cc berkat mesin VVA berpendingin cairan 6 percepatan dan tangki 8.1 liter, tangguh melibas jalur tanah offroad maupun jalan aspal jarak jauh."
+  },
+  {
+    "id": "suzuki-nex-ii",
+    "nama": "Suzuki Nex II Standard",
+    "merek": "Suzuki",
+    "tipe": "Matic",
+    "harga_otr": 19900000,
+    "cc": 115,
+    "konsumsi_bbm_kml": 49.0,
+    "kapasitas_tangki_l": 3.6,
+    "berat_kg": 93,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 7.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "murah",
+      "irit",
+      "perkotaan",
+      "pemula"
+    ],
+    "fitur": [
+      "Suzuki Easy Start System",
+      "Dek Luas",
+      "Kompartemen Depan Besar",
+      "Mesin SEP 115cc"
+    ],
+    "deskripsi": "Skuter matik ekonomis 115cc dengan mesin awet Suzuki Eco Performance, starter halus, bobot ringan, dek kaki lega, cocok untuk pengguna yang mencari motor harian praktis di bawah 20 juta."
+  },
+  {
+    "id": "suzuki-address-fi",
+    "nama": "Suzuki Address FI",
+    "merek": "Suzuki",
+    "tipe": "Matic",
+    "harga_otr": 20400000,
+    "cc": 113,
+    "konsumsi_bbm_kml": 53.0,
+    "kapasitas_tangki_l": 5.2,
+    "berat_kg": 97,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 20.6,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "bagasi luas",
+      "keluarga",
+      "murah"
+    ],
+    "fitur": [
+      "Bagasi Ekstra Luas 20.6L Muat Helm Full-Face",
+      "Tangki Besar 5.2L",
+      "Dek Rata"
+    ],
+    "deskripsi": "Skuter matik komuter super fungsional dengan harga terjangkau sekitar 20 juta namun memiliki bagasi jumbo 20.6 liter muat helm full-face dan tangki besar 5.2 liter, sangat irit untuk harian dan ojol."
+  },
+  {
+    "id": "suzuki-burgman-125ex",
+    "nama": "Suzuki Burgman Street 125EX",
+    "merek": "Suzuki",
+    "tipe": "Matic",
+    "harga_otr": 26200000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 56.8,
+    "kapasitas_tangki_l": 5.5,
+    "berat_kg": 111,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 21.5,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "nyaman",
+      "irit",
+      "bagasi luas",
+      "touring ringan",
+      "ojol"
+    ],
+    "fitur": [
+      "Engine Auto Stop-Start",
+      "Silent Starter",
+      "Pijakan Kaki Selonjoran",
+      "Bagasi 21.5L",
+      "USB Outlet"
+    ],
+    "deskripsi": "Skuter maxi bergaya elegan 125cc dengan harga lebih bersahabat dibanding maxi 150cc, posisi berkendara nyaman bisa selonjoran, dek tetap fungsional, bagasi 21.5 liter, dan konsumsi bensin sangat hemat."
+  },
+  {
+    "id": "suzuki-satria-f150",
+    "nama": "Suzuki All New Satria F150",
+    "merek": "Suzuki",
+    "tipe": "Bebek",
+    "harga_otr": 28900000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 40.0,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 109,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 1.0,
+    "transmisi": "Manual Kopling 6-Percepatan",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "sport",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Mesin DOHC 150cc Bertenaga 18.2 HP",
+      "Bobot Super Ringan 109 kg",
+      "Easy Start System",
+      "USB Charger"
+    ],
+    "deskripsi": "Motor ayam jago (hyper underbone) legendaris dengan rasio tenaga terhadap bobot tertinggi di kelas 150cc, tarikan sangat kencang dan lincah di jalanan kota bagi penyuka kecepatan."
+  },
+  {
+    "id": "suzuki-gsx-r150",
+    "nama": "Suzuki GSX-R150 ABS",
+    "merek": "Suzuki",
+    "tipe": "Sport",
+    "harga_otr": 38600000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 39.0,
+    "kapasitas_tangki_l": 11.0,
+    "berat_kg": 131,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual Kopling 6-Percepatan",
+    "kebutuhan": [
+      "kencang",
+      "sport",
+      "anak muda",
+      "hobi"
+    ],
+    "fitur": [
+      "Keyless Ignition System",
+      "ABS",
+      "Mesin DOHC 150cc 19 HP",
+      "Bobot Ringan"
+    ],
+    "deskripsi": "Motor sport full fairing 150cc dengan top speed kencang, bobot paling ringan di kelasnya, serta dilengkapi fitur keyless dan rem ABS dengan harga paling kompetitif di kelas sport fairing."
+  },
+  {
+    "id": "suzuki-vstrom-250sx",
+    "nama": "Suzuki V-Strom 250 SX",
+    "merek": "Suzuki",
+    "tipe": "Sport",
+    "harga_otr": 59500000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 36.0,
+    "kapasitas_tangki_l": 12.0,
+    "berat_kg": 167,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual Kopling 6-Percepatan",
+    "kebutuhan": [
+      "touring",
+      "petualang",
+      "nyaman",
+      "jalan rusak",
+      "hobi"
+    ],
+    "fitur": [
+      "ABS Dual Channel",
+      "Oil Cooled 250cc",
+      "Windscreen & Handguard",
+      "Rear Carrier Rack",
+      "Ground Clearance 205mm"
+    ],
+    "deskripsi": "Motor sport adventure touring 250cc berposisi duduk tegak sangat nyaman untuk perjalanan jarak jauh lintas kota dan jalan semi-offroad, dilengkapi rak bagasi belakang, windscreen, dan rem ABS."
+  },
+  {
+    "id": "kawasaki-klx-150s",
+    "nama": "Kawasaki KLX 150 S",
+    "merek": "Kawasaki",
+    "tipe": "Trail",
+    "harga_otr": 33700000,
+    "cc": 144,
+    "konsumsi_bbm_kml": 37.0,
+    "kapasitas_tangki_l": 6.9,
+    "berat_kg": 116,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual Kopling 5-Percepatan",
+    "kebutuhan": [
+      "offroad",
+      "petualang",
+      "jalan rusak",
+      "tanjakan",
+      "pemula"
+    ],
+    "fitur": [
+      "Jok Lebih Rendah Ramah Pemula",
+      "Bobot Ringan 116 kg",
+      "Lampu LED",
+      "Panel Digital"
+    ],
+    "deskripsi": "Motor trail ringan dan ramah tinggi badan orang Indonesia berkat velg 19/16 inci, sangat mudah dikendalikan di jalur tanah, perkebunan, dan jalan rusak dengan perawatan sederhana."
+  },
+  {
+    "id": "kawasaki-w175-se",
+    "nama": "Kawasaki W175 SE",
+    "merek": "Kawasaki",
+    "tipe": "Sport",
+    "harga_otr": 35100000,
+    "cc": 177,
+    "konsumsi_bbm_kml": 35.0,
+    "kapasitas_tangki_l": 13.5,
+    "berat_kg": 126,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual Kopling 5-Percepatan",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "hobi",
+      "harian",
+      "nyaman"
+    ],
+    "fitur": [
+      "Desain Retro Otentik",
+      "Tangki Besar 13.5L",
+      "Jok Empuk Bergaya Klasik",
+      "Mesin 177cc"
+    ],
+    "deskripsi": "Motor sport klasik retro otentik dengan tangki teardrops besar 13.5 liter, posisi duduk santai, sangat digemari pecinta modifikasi custom dan gaya berkendara kalcer klasik."
+  },
+  {
+    "id": "kawasaki-ninja-250",
+    "nama": "Kawasaki Ninja 250 ABS SE",
+    "merek": "Kawasaki",
+    "tipe": "Sport",
+    "harga_otr": 79900000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 25.0,
+    "kapasitas_tangki_l": 14.0,
+    "berat_kg": 166,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual Kopling 6-Percepatan",
+    "kebutuhan": [
+      "kencang",
+      "sport",
+      "premium",
+      "hobi",
+      "touring"
+    ],
+    "fitur": [
+      "Mesin 2 Silinder 250cc",
+      "ABS",
+      "KIPASS Keyless",
+      "Assist & Slipper Clutch",
+      "Tangki 14L"
+    ],
+    "deskripsi": "Motor sport fairing ikonik bermesin 2 silinder 250cc dengan suara khas dan performa tinggi, dilengkapi fitur keyless KIPASS dan rem ABS untuk pengalaman berkendara sport kelas menengah."
+  },
+  {
+    "id": "vespa-lx-125",
+    "nama": "Vespa LX 125 i-get",
+    "merek": "Vespa",
+    "tipe": "Matic",
+    "harga_otr": 45350000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 41.0,
+    "kapasitas_tangki_l": 7.0,
+    "berat_kg": 114,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 16.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "premium",
+      "harian",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Bodi Monokok Baja",
+      "Mesin i-get 125cc",
+      "Immobilizer Anti Maling",
+      "USB Port"
+    ],
+    "deskripsi": "Skuter retro Italia klasik ikonik dengan bodi pelat baja kokoh, desain elegan tak lekang waktu, lincah untuk gaya hidup urban dan berkendara santai di dalam kota."
+  },
+  {
+    "id": "vespa-sprint-150",
+    "nama": "Vespa Sprint S 150 i-get ABS",
+    "merek": "Vespa",
+    "tipe": "Matic",
+    "harga_otr": 59600000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 38.0,
+    "kapasitas_tangki_l": 8.0,
+    "berat_kg": 120,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 16.6,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "premium",
+      "anak muda",
+      "harian"
+    ],
+    "fitur": [
+      "Bodi Monokok Baja",
+      "Lampu Hexagonal Sporty",
+      "ABS Depan",
+      "Velg 12 Inci",
+      "Immobilizer"
+    ],
+    "deskripsi": "Skuter matik premium bergaya sporty-klasik khas Vespa dengan lampu depan hexagonal, mesin i-get 150cc bertenaga halus, rem ABS, dan prestise tinggi bagi pengguna urban."
+  },
+  {
+    "id": "tvs-callisto-110",
+    "nama": "TVS Callisto 110",
+    "merek": "TVS",
+    "tipe": "Matic",
+    "harga_otr": 19500000,
+    "cc": 110,
+    "konsumsi_bbm_kml": 54.0,
+    "kapasitas_tangki_l": 6.0,
+    "berat_kg": 107,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 21.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "retro",
+      "irit",
+      "murah",
+      "bagasi luas",
+      "keluarga"
+    ],
+    "fitur": [
+      "Bodi Metal Kokoh",
+      "Bagasi Besar 21L",
+      "Isi Bensin di Luar Belakang",
+      "Tangki 6L",
+      "SBT Rem Terintegrasi"
+    ],
+    "deskripsi": "Skuter matik bergaya retro klasik berharga ekonomis di bawah 20 juta dengan bodi metal, bagasi sangat lega 21 liter, tangki besar 6 liter, serta pengisian bensin eksternal yang praktis."
+  },
+  {
+    "id": "tvs-ronin-225",
+    "nama": "TVS Ronin 225 TD",
+    "merek": "TVS",
+    "tipe": "Sport",
+    "harga_otr": 38900000,
+    "cc": 225,
+    "konsumsi_bbm_kml": 38.0,
+    "kapasitas_tangki_l": 14.0,
+    "berat_kg": 160,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual Kopling 5-Percepatan",
+    "kebutuhan": [
+      "touring",
+      "retro",
+      "nyaman",
+      "harian",
+      "petualang"
+    ],
+    "fitur": [
+      "ABS Dual Channel Mode Rain & Urban",
+      "Upside Down Showa",
+      "Slipper Clutch",
+      "SmartXonnect Navigasi",
+      "Tangki 14L"
+    ],
+    "deskripsi": "Motor modern-retro cruiser 225cc dengan value for money sangat tinggi, fitur melimpah seperti ABS dua kanal mode hujan/kota, suspensi upside down, torsi bawah halus, nyaman untuk harian dan touring."
+  },
+  {
+    "id": "polytron-fox-r",
+    "nama": "Polytron Fox-R",
+    "merek": "Polytron",
+    "tipe": "Listrik",
+    "harga_otr": 20500000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 95.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 105,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 15.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "ramah lingkungan",
+      "irit",
+      "harian",
+      "ojol",
+      "perkotaan",
+      "nyaman"
+    ],
+    "fitur": [
+      "Jarak Tempuh 130 km",
+      "Top Speed 95 km/jam",
+      "Mode Mundur",
+      "Rem Cakram Depan Belakang",
+      "Tahan Air IP67"
+    ],
+    "deskripsi": "Skuter maxi listrik lokal berdesain modern dengan jarak tempuh jauh hingga 130 km sekali cas dan kecepatan hingga 95 km/jam, biaya harian super hemat tanpa bensin, cocok untuk komuter dan ojol."
+  },
+  {
+    "id": "alva-cervo",
+    "nama": "Alva Cervo",
+    "merek": "Alva",
+    "tipe": "Listrik",
+    "harga_otr": 42750000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 92.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 136,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 14.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "ramah lingkungan",
+      "kencang",
+      "stylish",
+      "harian",
+      "perkotaan",
+      "premium"
+    ],
+    "fitur": [
+      "Boost Mode 103 km/jam",
+      "Jarak Tempuh 125 km",
+      "Mode Mundur",
+      "Aplikasi MyAlva",
+      "Torsi Instan 53.5 Nm"
+    ],
+    "deskripsi": "Motor listrik sporty premium bergaya Italia dengan akselerasi sangat cepat berkat tombol Boost, jarak tempuh 125 km, fitur konektivitas aplikasi modern, bebas bensin dan ramah lingkungan."
+  },
+  {
+    "id": "honda-beat-deluxe",
+    "nama": "Honda BeAT Deluxe",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 19400000,
+    "cc": 110,
+    "konsumsi_bbm_kml": 60.6,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 87,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 12.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "pemula",
+      "perkotaan",
+      "murah"
+    ],
+    "fitur": [
+      "Idling Stop System",
+      "CBS",
+      "eSP",
+      "Power Charger",
+      "Rangka eSAF"
+    ],
+    "deskripsi": "Skuter matik entry-level varian elegan dengan warna matte dan fitur Idling Stop System yang super irit bahan bakar, ringan, serta nyaman untuk harian dan ojol."
+  },
+  {
+    "id": "honda-beat-deluxe-smartkey",
+    "nama": "Honda BeAT Deluxe Smart Key",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 19950000,
+    "cc": 110,
+    "konsumsi_bbm_kml": 60.6,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 87,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 12.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "pemula",
+      "perkotaan",
+      "murah"
+    ],
+    "fitur": [
+      "Smart Key Keyless",
+      "Idling Stop System",
+      "CBS",
+      "Power Charger",
+      "Rangka eSAF"
+    ],
+    "deskripsi": "Varian tertinggi Honda BeAT yang sudah dibekali Smart Key keyless anti maling, sangat irit BBM 60.6 km/L, ringan, dan ideal untuk mobilitas perkotaan budget dibawah 20 juta."
+  },
+  {
+    "id": "honda-genio-cbs",
+    "nama": "Honda Genio CBS",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 19600000,
+    "cc": 110,
+    "konsumsi_bbm_kml": 59.1,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 92,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 14.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "anak muda",
+      "retro",
+      "perkotaan",
+      "murah"
+    ],
+    "fitur": [
+      "CBS",
+      "Power Charger",
+      "Velg 12 Inci",
+      "Lampu LED",
+      "Bagasi 14L"
+    ],
+    "deskripsi": "Skuter matik casual bergaya klasik modern dengan bobot ringan, dek rata lega, konsumsi bensin irit 59.1 km/L, dan harga terjangkau dibawah 20 juta."
+  },
+  {
+    "id": "honda-scoopy-stylish",
+    "nama": "Honda Scoopy Stylish",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 23350000,
+    "cc": 110,
+    "konsumsi_bbm_kml": 59.0,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 94,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 15.4,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "retro",
+      "anak muda",
+      "stylish",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Smart Key Keyless",
+      "Idling Stop System",
+      "USB Charger",
+      "CBS",
+      "Velg Retro 12 Inci"
+    ],
+    "deskripsi": "Skuter matik retro premium dengan sentuhan jok coklat elegan, Smart Key keyless, dan konsumsi BBM hemat untuk pengendara urban."
+  },
+  {
+    "id": "honda-vario-125-cbs",
+    "nama": "Honda Vario 125 CBS",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 23300000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 51.7,
+    "kapasitas_tangki_l": 5.5,
+    "berat_kg": 111,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 18.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "keluarga",
+      "perkotaan",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "Bagasi 18L Muat Helm",
+      "USB Charger",
+      "Full Digital Panel",
+      "CBS",
+      "Liquid Cooled"
+    ],
+    "deskripsi": "Varian standar Honda Vario 125 berpendingin cairan dengan dek rata luas, bagasi 18 liter muat helm, irit BBM, dan tangguh untuk harian serta ojol."
+  },
+  {
+    "id": "honda-stylo-160-cbs",
+    "nama": "Honda Stylo 160 CBS",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 28050000,
+    "cc": 160,
+    "konsumsi_bbm_kml": 45.0,
+    "kapasitas_tangki_l": 5.0,
+    "berat_kg": 115,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 16.5,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "retro",
+      "stylish",
+      "anak muda",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Smart Key Keyless",
+      "Mesin eSP+ 160cc",
+      "CBS",
+      "USB Charger",
+      "Lampu Full LED"
+    ],
+    "deskripsi": "Skutik fashion retro modern bertenaga 160cc dengan desain elegan Eropa, sudah Smart Key keyless, dek rata lega, dan tarikan mesin bertenaga."
+  },
+  {
+    "id": "honda-pcx-160-roadsync",
+    "nama": "Honda PCX 160 RoadSync",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 40350000,
+    "cc": 160,
+    "konsumsi_bbm_kml": 45.0,
+    "kapasitas_tangki_l": 8.1,
+    "berat_kg": 133,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 30.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "touring",
+      "nyaman",
+      "bagasi luas",
+      "premium",
+      "harian"
+    ],
+    "fitur": [
+      "Honda RoadSync TFT 5 Inci",
+      "ABS",
+      "HSTC Traction Control",
+      "Smart Key Keyless",
+      "Sub-tank Rear Suspension",
+      "Bagasi 30L"
+    ],
+    "deskripsi": "Varian flagship Honda PCX 160 dengan layar TFT 5 inci konektivitas smartphone RoadSync, suspensi belakang subtank, rem ABS, dan bagasi jumbo 30 liter."
+  },
+  {
+    "id": "honda-forza-250",
+    "nama": "Honda Forza 250",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 90500000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 32.0,
+    "kapasitas_tangki_l": 11.7,
+    "berat_kg": 186,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 48.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "touring",
+      "nyaman",
+      "premium",
+      "bagasi luas",
+      "kencang"
+    ],
+    "fitur": [
+      "Electrically Adjustable Windscreen",
+      "ABS Dual Channel",
+      "HSTC",
+      "Smart Key Keyless",
+      "Bagasi 48L Muat 2 Helm"
+    ],
+    "deskripsi": "Big scooter premium 250cc kelas atas dengan windscreen elektrik, bagasi raksasa muat dua helm full face, ABS dual channel, dan kenyamanan touring jarak jauh."
+  },
+  {
+    "id": "honda-icon-e",
+    "nama": "Honda ICON e:",
+    "merek": "Honda",
+    "tipe": "Listrik",
+    "harga_otr": 28000000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 89,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 26.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ramah lingkungan",
+      "perkotaan",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "Baterai Direct Charge 48V",
+      "Bagasi 26L",
+      "USB Charger",
+      "Mode Econ & Standard",
+      "Lampu Full LED"
+    ],
+    "deskripsi": "Motor listrik kompak dari Honda yang bisa diisi daya langsung di rumah, memiliki bagasi besar 26 liter, bebas bensin, dan lincah untuk perkotaan."
+  },
+  {
+    "id": "honda-cuv-e",
+    "nama": "Honda CUV e:",
+    "merek": "Honda",
+    "tipe": "Listrik",
+    "harga_otr": 54450000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 117,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 12.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "ramah lingkungan",
+      "perkotaan",
+      "premium",
+      "stylish"
+    ],
+    "fitur": [
+      "Dual Honda Mobile Power Pack e:",
+      "Smart Key Keyless",
+      "Reverse Assist",
+      "3 Mode Berkendara",
+      "Panel TFT"
+    ],
+    "deskripsi": "Skuter listrik kelas menengah Honda bertenaga setara 110-125cc dengan dua baterai lepas pasang, fitur gigi mundur, Smart Key keyless, dan desain futuristik."
+  },
+  {
+    "id": "honda-revo-fit",
+    "nama": "Honda Revo Fit",
+    "merek": "Honda",
+    "tipe": "Bebek",
+    "harga_otr": 16550000,
+    "cc": 110,
+    "konsumsi_bbm_kml": 59.8,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 97,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 7.0,
+    "transmisi": "Manual 4-Percepatan Semi Otomatis",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "ojol",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Injeksi PGM-FI",
+      "Velg Jari-Jari Tangguh",
+      "Rem Cakram Depan",
+      "Perawatan Murah"
+    ],
+    "deskripsi": "Motor bebek paling ekonomis dari Honda dengan konsumsi bensin sangat hemat 59.8 km/L, mesin tangguh, dan biaya perawatan rendah untuk kerja harian."
+  },
+  {
+    "id": "honda-supra-x-125-spoke",
+    "nama": "Honda Supra X 125 Spoke FI",
+    "merek": "Honda",
+    "tipe": "Bebek",
+    "harga_otr": 19900000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 57.2,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 106,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 7.0,
+    "transmisi": "Manual 4-Percepatan Semi Otomatis",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "keluarga",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "PGM-FI 125cc",
+      "Power Charger",
+      "Velg Jari-Jari",
+      "Key Shutter",
+      "Gantungan Barang"
+    ],
+    "deskripsi": "Motor bebek legendaris bermesin 125cc tangguh dengan velg jari-jari tahan banting untuk jalan pedesaan, hemat BBM, dan banderol dibawah 20 juta."
+  },
+  {
+    "id": "honda-sonic-150r",
+    "nama": "Honda Sonic 150R",
+    "merek": "Honda",
+    "tipe": "Bebek",
+    "harga_otr": 27050000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 40.9,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 114,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "harian",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Mesin DOHC 150cc 6-Speed",
+      "Desain Ayam Jago",
+      "Lampu LED",
+      "Panel Digital",
+      "Bobot Ringan"
+    ],
+    "deskripsi": "Motor ayam jago kopling manual bermesin DOHC 150cc yang ringan dan akselerasinya sangat responsif untuk anak muda di perkotaan."
+  },
+  {
+    "id": "honda-super-cub-c125",
+    "nama": "Honda Super Cub C125",
+    "merek": "Honda",
+    "tipe": "Bebek",
+    "harga_otr": 77650000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 63.0,
+    "kapasitas_tangki_l": 3.7,
+    "berat_kg": 110,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 4-Percepatan Semi Otomatis",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "premium",
+      "harian",
+      "irit"
+    ],
+    "fitur": [
+      "Smart Key Keyless",
+      "ABS Depan",
+      "Desain Heritage Ikonik",
+      "Lampu Full LED",
+      "Jok Penumpang"
+    ],
+    "deskripsi": "Motor bebek retro kolektor ikonik dengan kualitas build premium, Smart Key keyless, rem ABS, dan konsumsi bensin super irit."
+  },
+  {
+    "id": "honda-ct125",
+    "nama": "Honda CT125 Hunter Cub",
+    "merek": "Honda",
+    "tipe": "Bebek",
+    "harga_otr": 81850000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 62.0,
+    "kapasitas_tangki_l": 5.3,
+    "berat_kg": 116,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 4-Percepatan Semi Otomatis",
+    "kebutuhan": [
+      "retro",
+      "petualang",
+      "premium",
+      "jalan rusak",
+      "touring"
+    ],
+    "fitur": [
+      "Knalpot Tinggi Scrambler",
+      "Rak Belakang Besar",
+      "ABS Depan",
+      "Engine Guard",
+      "Tangki 5.3L"
+    ],
+    "deskripsi": "Bebek trekking retro premium dengan knalpot tinggi dan rak kargo belakang kokoh untuk hobi touring santai, camping, dan jalan semi offroad."
+  },
+  {
+    "id": "honda-cb150-verza",
+    "nama": "Honda CB150 Verza",
+    "merek": "Honda",
+    "tipe": "Sport",
+    "harga_otr": 22150000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 43.5,
+    "kapasitas_tangki_l": 12.2,
+    "berat_kg": 129,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "touring",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Mesin SOHC 150cc Tangguh",
+      "Tangki Besar 12.2L",
+      "Lampu Bulat Klasik",
+      "Dual Shock Belakang"
+    ],
+    "deskripsi": "Motor sport naked paling terjangkau dan fungsional dengan mesin 150cc irit, perawatan mudah, serta tangki besar 12.2 liter untuk kerja dan luar kota."
+  },
+  {
+    "id": "honda-cb150x",
+    "nama": "Honda CB150X",
+    "merek": "Honda",
+    "tipe": "Sport",
+    "harga_otr": 34520000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 38.0,
+    "kapasitas_tangki_l": 12.0,
+    "berat_kg": 139,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "touring",
+      "petualang",
+      "nyaman",
+      "jalan rusak",
+      "harian"
+    ],
+    "fitur": [
+      "Upside Down Long Travel",
+      "Windscreen Tinggi",
+      "Undercowl",
+      "Mesin DOHC 150cc",
+      "Tangki 12L"
+    ],
+    "deskripsi": "Motor sport touring adventure 150cc pertama di kelasnya dengan posisi duduk tegak nyaman, suspensi depan panjang, dan windscreen pelindung angin."
+  },
+  {
+    "id": "honda-cbr150r-std",
+    "nama": "Honda CBR150R Standard",
+    "merek": "Honda",
+    "tipe": "Sport",
+    "harga_otr": 38570000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 39.5,
+    "kapasitas_tangki_l": 12.0,
+    "berat_kg": 137,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "stylish",
+      "harian"
+    ],
+    "fitur": [
+      "Assist & Slipper Clutch",
+      "Upside Down SFF-BP",
+      "Mesin DOHC 150cc",
+      "Full Fairing Aerodinamis"
+    ],
+    "deskripsi": "Motor sport full fairing 150cc dengan suspensi upside down SFF-BP dan kopling ringan Assist & Slipper Clutch yang nyaman dipakai harian maupun sunmori."
+  },
+  {
+    "id": "honda-cbr250rr-std",
+    "nama": "Honda CBR250RR Standard",
+    "merek": "Honda",
+    "tipe": "Sport",
+    "harga_otr": 64830000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 27.5,
+    "kapasitas_tangki_l": 14.5,
+    "berat_kg": 166,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "premium",
+      "stylish"
+    ],
+    "fitur": [
+      "Mesin 2 Silinder 250cc",
+      "Throttle By Wire",
+      "3 Riding Mode",
+      "Upside Down SFF-BP"
+    ],
+    "deskripsi": "Sportbike full fairing 250cc 2 silinder berperforma tinggi dengan Throttle By Wire dan tiga mode berkendara agresif."
+  },
+  {
+    "id": "honda-cbr250rr-sp-qs",
+    "nama": "Honda CBR250RR SP Quick Shifter",
+    "merek": "Honda",
+    "tipe": "Sport",
+    "harga_otr": 80500000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 27.0,
+    "kapasitas_tangki_l": 14.5,
+    "berat_kg": 168,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "premium",
+      "touring"
+    ],
+    "fitur": [
+      "Quick Shifter Up/Down",
+      "ABS Dual Channel",
+      "Assist & Slipper Clutch",
+      "Mesin 2 Silinder 42 PS",
+      "3 Riding Mode"
+    ],
+    "deskripsi": "Varian puncak Honda CBR250RR bermesin 250cc 2 silinder bertenaga 42 PS lengkap dengan Quick Shifter dua arah dan rem ABS dual channel."
+  },
+  {
+    "id": "honda-crf250l",
+    "nama": "Honda CRF250L",
+    "merek": "Honda",
+    "tipe": "Trail",
+    "harga_otr": 79925000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 32.0,
+    "kapasitas_tangki_l": 7.8,
+    "berat_kg": 140,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "offroad",
+      "petualang",
+      "jalan rusak",
+      "kencang"
+    ],
+    "fitur": [
+      "Mesin DOHC 250cc Liquid Cooled",
+      "Assist & Slipper Clutch",
+      "Upside Down Showa 43mm",
+      "Swingarm Aluminium"
+    ],
+    "deskripsi": "Motor trail dual-purpose 250cc berpendingin cairan dengan bobot ringan, suspensi panjang Showa, dan torsi kuat untuk trabas offroad ekstrem."
+  },
+  {
+    "id": "honda-crf250-rally",
+    "nama": "Honda CRF250 Rally",
+    "merek": "Honda",
+    "tipe": "Trail",
+    "harga_otr": 93345000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 32.0,
+    "kapasitas_tangki_l": 12.8,
+    "berat_kg": 152,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "offroad",
+      "petualang",
+      "touring",
+      "jalan rusak",
+      "premium"
+    ],
+    "fitur": [
+      "Fairing Dakar Style",
+      "Tangki Besar 12.8L",
+      "Upside Down Showa",
+      "Windscreen Rally",
+      "Assist & Slipper Clutch"
+    ],
+    "deskripsi": "Motor adventure rally 250cc terinspirasi reli Dakar dengan tangki 12.8 liter dan perlindungan angin optimal untuk jelajah aspal maupun tanah."
+  },
+  {
+    "id": "yamaha-gear-125-s",
+    "nama": "Yamaha Gear 125 S Version",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 19220000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 49.0,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 96,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 10.1,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "keluarga",
+      "murah",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Stop & Start System",
+      "Answer Back System",
+      "Pijakan Kaki Anak",
+      "Double Hook",
+      "Electric Power Socket"
+    ],
+    "deskripsi": "Skutik multiguna 125cc dengan fitur Stop & Start System hemat BBM, pijakan kaki anak, dek rata fungsional, dan harga dibawah 20 juta."
+  },
+  {
+    "id": "yamaha-gear-ultima-125",
+    "nama": "Yamaha Gear Ultima 125 Hybrid",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 19990000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 55.0,
+    "kapasitas_tangki_l": 5.1,
+    "berat_kg": 95,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 18.6,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "keluarga",
+      "murah",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "Blue Core Hybrid 125cc",
+      "Bagasi 18.6L",
+      "Tangki 5.1L",
+      "Y-Connect",
+      "Dek Rata Lega"
+    ],
+    "deskripsi": "Generasi terbaru skutik serba guna bermesin Blue Core Hybrid 125cc yang irit bensin, bagasi lega 18.6 liter, tangki besar 5.1 liter, dan harga dibawah 20 juta."
+  },
+  {
+    "id": "yamaha-fazzio-neo",
+    "nama": "Yamaha Fazzio Neo",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 23250000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 51.6,
+    "kapasitas_tangki_l": 5.1,
+    "berat_kg": 95,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 17.8,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "retro",
+      "anak muda",
+      "stylish",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Blue Core Hybrid",
+      "Smart Key Keyless",
+      "Y-Connect",
+      "Bagasi 17.8L",
+      "Warna Glossy Cerah"
+    ],
+    "deskripsi": "Skutik retro modern pilihan warna glossy ceria dengan Smart Key keyless, mesin Blue Core Hybrid irit bensin, dan konektivitas Y-Connect."
+  },
+  {
+    "id": "yamaha-grand-filano-neo",
+    "nama": "Yamaha Grand Filano Neo",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 27450000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 52.0,
+    "kapasitas_tangki_l": 4.4,
+    "berat_kg": 100,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 27.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "retro",
+      "stylish",
+      "bagasi luas",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Bagasi Jumbo 27L",
+      "Smart Key Keyless",
+      "TFT Sub Display",
+      "Pengisian BBM di Depan",
+      "Blue Core Hybrid"
+    ],
+    "deskripsi": "Skutik classy elegan dengan bagasi super luas 27 liter, lubang tangki bensin praktis di depan, Smart Key keyless, dan konsumsi BBM irit."
+  },
+  {
+    "id": "yamaha-freego-125-connected",
+    "nama": "Yamaha FreeGo 125 Connected",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 23600000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 49.0,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 102,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 25.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "keluarga",
+      "bagasi luas",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Smart Key Keyless",
+      "Bagasi Jumbo 25L",
+      "Y-Connect",
+      "Stop & Start System",
+      "Smart Front Refuel"
+    ],
+    "deskripsi": "Varian lengkap Yamaha FreeGo 125 dengan Smart Key keyless, bagasi 25 liter muat helm, isi BBM depan, dan konektivitas smartphone Y-Connect."
+  },
+  {
+    "id": "yamaha-fino-125-grande",
+    "nama": "Yamaha Fino 125 Grande",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 21610000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 47.6,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 98,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 8.7,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "retro",
+      "pemula",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Stop & Start System",
+      "Advance Key System",
+      "Jok Double Stitch",
+      "Lampu LED Klasik"
+    ],
+    "deskripsi": "Skutik retro ramping berlekuk klasik yang ringan dan ramah untuk pengendara bertubuh mungil, hemat BBM dengan Stop & Start System."
+  },
+  {
+    "id": "yamaha-x-ride-125",
+    "nama": "Yamaha X-Ride 125",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 20200000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 47.0,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 98,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 10.1,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "jalan rusak",
+      "anak muda",
+      "perkotaan",
+      "murah"
+    ],
+    "fitur": [
+      "Sub-Tank Rear Suspension",
+      "Setang Lebar Adventure",
+      "Answer Back System",
+      "Lampu Hazard"
+    ],
+    "deskripsi": "Skuter matik bergaya crossover ringan dengan suspensi belakang subtank dan setang lebar yang lincah melewati jalanan bergelombang."
+  },
+  {
+    "id": "yamaha-lexi-lx-155-s",
+    "nama": "Yamaha Lexi LX 155 S Version",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 27150000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 43.0,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 117,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 12.8,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "nyaman",
+      "ojol",
+      "keluarga",
+      "kencang"
+    ],
+    "fitur": [
+      "Smart Key Keyless",
+      "Sub-Tank Suspension",
+      "Mesin 155cc VVA",
+      "Dek Rata Luas",
+      "Y-Connect"
+    ],
+    "deskripsi": "Yamaha Lexi LX 155 kelas menengah yang sudah dilengkapi Smart Key keyless, suspensi subtank empuk, dan dek kaki rata praktis."
+  },
+  {
+    "id": "yamaha-aerox-155-cybercity",
+    "nama": "Yamaha Aerox 155 CyberCity",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 27980000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 42.0,
+    "kapasitas_tangki_l": 5.5,
+    "berat_kg": 122,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 25.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "stylish",
+      "harian",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "Mesin 155cc VVA",
+      "Sub-Tank Suspension",
+      "Bagasi 25L",
+      "Warna CyberCity Sporty",
+      "Y-Connect"
+    ],
+    "deskripsi": "Skutik sporty bertenaga 155cc VVA dengan warna atraktif, suspensi subtank, dan bagasi besar 25 liter untuk anak muda."
+  },
+  {
+    "id": "yamaha-aerox-alpha-turbo",
+    "nama": "Yamaha Aerox Alpha Turbo",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 39550000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 41.5,
+    "kapasitas_tangki_l": 5.5,
+    "berat_kg": 130,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 24.5,
+    "transmisi": "Otomatis YECVT",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "premium",
+      "stylish",
+      "touring"
+    ],
+    "fitur": [
+      "YECVT Turbo Y-Shift",
+      "ABS & Traction Control",
+      "Smart Key Keyless",
+      "TFT Infotainment Navigasi",
+      "Dual Disc Brake"
+    ],
+    "deskripsi": "Varian puncak Aerox Alpha berteknologi transmisi elektronik YECVT Turbo Y-Shift, rem ABS, kontrol traksi, dan layar TFT navigasi."
+  },
+  {
+    "id": "yamaha-nmax-turbo-techmax",
+    "nama": "Yamaha NMAX Turbo Tech MAX",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 43400000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 40.5,
+    "kapasitas_tangki_l": 7.1,
+    "berat_kg": 135,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 25.0,
+    "transmisi": "Otomatis YECVT",
+    "kebutuhan": [
+      "touring",
+      "nyaman",
+      "kencang",
+      "premium",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "YECVT Turbo Y-Shift",
+      "Dual Channel ABS",
+      "TCS Traction Control",
+      "TFT Navigasi Garmin",
+      "Performance Damper",
+      "Smart Key Keyless"
+    ],
+    "deskripsi": "Skutik maxi flagship 155cc dengan akselerasi YECVT Turbo, layar TFT navigasi Garmin, jok Tech MAX premium, dan ABS dual channel."
+  },
+  {
+    "id": "yamaha-xmax-250-techmax",
+    "nama": "Yamaha XMAX 250 Tech MAX",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 71750000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 31.0,
+    "kapasitas_tangki_l": 13.0,
+    "berat_kg": 181,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 44.9,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "touring",
+      "nyaman",
+      "premium",
+      "bagasi luas",
+      "kencang"
+    ],
+    "fitur": [
+      "ABS Dual Channel",
+      "TCS Traction Control",
+      "TFT Navigasi Garmin",
+      "Smart Key Keyless",
+      "Bagasi 44.9L Muat 2 Helm",
+      "Jok Kulit Eropa"
+    ],
+    "deskripsi": "Edisi spesial big scooter touring 250cc dengan jok kulit berkelas, dek pijakan aluminium, bagasi 44.9 liter, tangki 13 liter, dan navigasi TFT."
+  },
+  {
+    "id": "yamaha-vega-force",
+    "nama": "Yamaha Vega Force",
+    "merek": "Yamaha",
+    "tipe": "Bebek",
+    "harga_otr": 18175000,
+    "cc": 114,
+    "konsumsi_bbm_kml": 55.6,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 96,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 9.2,
+    "transmisi": "Manual 4-Percepatan Semi Otomatis",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "ojol",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Forged Piston",
+      "Injeksi FI",
+      "Bagasi 9.2L",
+      "Velg Racing Sporty"
+    ],
+    "deskripsi": "Motor bebek tangguh dan ekonomis bermesin 114cc forged piston yang bandel, irit bensin, dan memiliki bagasi 9.2 liter dibawah 19 juta."
+  },
+  {
+    "id": "yamaha-jupiter-z1",
+    "nama": "Yamaha Jupiter Z1",
+    "merek": "Yamaha",
+    "tipe": "Bebek",
+    "harga_otr": 20090000,
+    "cc": 114,
+    "konsumsi_bbm_kml": 53.0,
+    "kapasitas_tangki_l": 4.1,
+    "berat_kg": 102,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 7.0,
+    "transmisi": "Manual 4-Percepatan Semi Otomatis",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "anak muda",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Forged Piston & DiASil Cylinder",
+      "Injeksi FI",
+      "Desain Aerodinamis",
+      "Handling Lincah"
+    ],
+    "deskripsi": "Motor bebek legendaris yang lincah dan gesit dengan mesin awet Forged Piston, hemat BBM, cocok untuk harian maupun jalan menanjak."
+  },
+  {
+    "id": "yamaha-vixion-150",
+    "nama": "Yamaha Vixion 150",
+    "merek": "Yamaha",
+    "tipe": "Sport",
+    "harga_otr": 29525000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 40.5,
+    "kapasitas_tangki_l": 12.0,
+    "berat_kg": 132,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "harian",
+      "touring",
+      "nyaman",
+      "irit"
+    ],
+    "fitur": [
+      "Rangka Deltabox",
+      "Assist & Slipper Clutch",
+      "Liquid Cooled 150cc",
+      "Tangki 12L"
+    ],
+    "deskripsi": "Motor sport naked 150cc paling nyaman dengan rangka Deltabox stabil, posisi berkendara tegak, dan kopling ringan untuk harian serta luar kota."
+  },
+  {
+    "id": "yamaha-vixion-r-155",
+    "nama": "Yamaha Vixion R 155",
+    "merek": "Yamaha",
+    "tipe": "Sport",
+    "harga_otr": 33250000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 39.0,
+    "kapasitas_tangki_l": 11.0,
+    "berat_kg": 131,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "harian",
+      "touring",
+      "anak muda"
+    ],
+    "fitur": [
+      "Mesin 155cc VVA 6-Speed",
+      "Rangka Deltabox",
+      "Swingarm Aluminium",
+      "Assist & Slipper Clutch"
+    ],
+    "deskripsi": "Sport naked bermesin 155cc VVA milik R15 yang bertenaga dan ringan dengan rangka Deltabox serta swingarm aluminium stabil."
+  },
+  {
+    "id": "yamaha-r25-abs",
+    "nama": "Yamaha YZF-R25 ABS",
+    "merek": "Yamaha",
+    "tipe": "Sport",
+    "harga_otr": 71350000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 26.5,
+    "kapasitas_tangki_l": 14.3,
+    "berat_kg": 169,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "touring",
+      "anak muda",
+      "premium"
+    ],
+    "fitur": [
+      "Mesin 2 Silinder 250cc",
+      "ABS Dual Channel",
+      "Upside Down KYB",
+      "Tangki 14.3L",
+      "Lampu LED R-Series"
+    ],
+    "deskripsi": "Sportbike full fairing 250cc 2 silinder dengan ergonomi tidak terlalu menunduk sehingga tetap nyaman untuk touring dan kencang di jalan bebas hambatan."
+  },
+  {
+    "id": "yamaha-mt-25",
+    "nama": "Yamaha MT-25",
+    "merek": "Yamaha",
+    "tipe": "Sport",
+    "harga_otr": 57575000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 27.0,
+    "kapasitas_tangki_l": 14.0,
+    "berat_kg": 165,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "touring",
+      "nyaman",
+      "anak muda"
+    ],
+    "fitur": [
+      "Mesin 2 Silinder 250cc",
+      "Upside Down",
+      "Setang Lebar Streetfighter",
+      "Tangki 14L",
+      "Lampu Proyektor LED"
+    ],
+    "deskripsi": "Motor sport naked 250cc 2 silinder bertenaga besar dengan setang lebar ergonomis, cocok untuk harian cepat, sunmori, dan touring jarak jauh."
+  },
+  {
+    "id": "suzuki-nex-ii-elegant",
+    "nama": "Suzuki Nex II Elegant Premium",
+    "merek": "Suzuki",
+    "tipe": "Matic",
+    "harga_otr": 20500000,
+    "cc": 113,
+    "konsumsi_bbm_kml": 49.0,
+    "kapasitas_tangki_l": 3.6,
+    "berat_kg": 93,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 8.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "pemula",
+      "perkotaan",
+      "murah"
+    ],
+    "fitur": [
+      "USB Charger",
+      "Lampu LED",
+      "Floorboard Guard",
+      "Suzuki Easy Start System"
+    ],
+    "deskripsi": "Skutik ramping 113cc berwarna matte elegan yang ringan, irit bensin, dan sudah dilengkapi colokan USB charger untuk harian serta ojol."
+  },
+  {
+    "id": "suzuki-nex-crossover",
+    "nama": "Suzuki Nex Crossover",
+    "merek": "Suzuki",
+    "tipe": "Matic",
+    "harga_otr": 21025000,
+    "cc": 113,
+    "konsumsi_bbm_kml": 48.5,
+    "kapasitas_tangki_l": 3.6,
+    "berat_kg": 94,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 8.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "jalan rusak",
+      "anak muda",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Naked Handlebar",
+      "Ban Dual Purpose Tubeless",
+      "Ground Clearance 150mm",
+      "Panel Full Digital"
+    ],
+    "deskripsi": "Skutik kompak bergaya crossover dengan setang telanjang, ban semi dual-purpose, dan ground clearance tinggi untuk jalanan kurang mulus."
+  },
+  {
+    "id": "suzuki-address-playful",
+    "nama": "Suzuki Address Playful",
+    "merek": "Suzuki",
+    "tipe": "Matic",
+    "harga_otr": 21575000,
+    "cc": 113,
+    "konsumsi_bbm_kml": 50.0,
+    "kapasitas_tangki_l": 5.2,
+    "berat_kg": 97,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 20.6,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "bagasi luas",
+      "keluarga",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Bagasi Jumbo 20.6L Muat Helm",
+      "Tangki Besar 5.2L",
+      "Dek Rata Lega",
+      "Panel Warna Ceria"
+    ],
+    "deskripsi": "Skutik fungsional irit bensin dengan bagasi raksasa 20.6 liter dan tangki 5.2 liter yang sangat disukai pekerja harian serta driver ojol."
+  },
+  {
+    "id": "suzuki-avenis-125",
+    "nama": "Suzuki Avenis 125",
+    "merek": "Suzuki",
+    "tipe": "Matic",
+    "harga_otr": 30180000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 52.0,
+    "kapasitas_tangki_l": 5.2,
+    "berat_kg": 106,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 21.8,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "bagasi luas",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Bagasi 21.8L",
+      "Pengisian BBM Belakang Luar",
+      "USB Charger",
+      "Dek Rata",
+      "Suzuki Eco Performance"
+    ],
+    "deskripsi": "Skutik 125cc bergaya sporty dengan ruang bagasi 21.8 liter, tutup tangki bensin luar praktis tanpa buka jok, dan konsumsi BBM irit."
+  },
+  {
+    "id": "suzuki-smash-fi",
+    "nama": "Suzuki Smash FI",
+    "merek": "Suzuki",
+    "tipe": "Bebek",
+    "harga_otr": 17450000,
+    "cc": 113,
+    "konsumsi_bbm_kml": 62.0,
+    "kapasitas_tangki_l": 3.7,
+    "berat_kg": 94,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 8.0,
+    "transmisi": "Manual 4-Percepatan Semi Otomatis",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "ojol",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Mesin LEaP Super Irit",
+      "Bobot Ringan 94kg",
+      "Bagasi 8L",
+      "Perawatan Ekonomis"
+    ],
+    "deskripsi": "Motor bebek legendaris terkenal bandel, ringan, super irit bensin hingga 62 km/L, dan sangat terjangkau untuk kerja lapangan harian."
+  },
+  {
+    "id": "suzuki-satria-f150-se",
+    "nama": "Suzuki All New Satria F150 Special Edition",
+    "merek": "Suzuki",
+    "tipe": "Bebek",
+    "harga_otr": 30760000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 38.0,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 109,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "stylish",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Mesin DOHC 150cc 18.5 PS",
+      "Alarm System",
+      "USB Charger",
+      "1-Push Electric Starter",
+      "Livery Spesial"
+    ],
+    "deskripsi": "Edisi spesial hyper underbone 150cc paling bertenaga di kelasnya lengkap dengan alarm anti maling dan USB charger."
+  },
+  {
+    "id": "suzuki-gsx-s150-keyless",
+    "nama": "Suzuki GSX-S150 Keyless",
+    "merek": "Suzuki",
+    "tipe": "Sport",
+    "harga_otr": 31990000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 39.5,
+    "kapasitas_tangki_l": 11.0,
+    "berat_kg": 130,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "harian",
+      "anak muda",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Keyless Ignition System",
+      "Mesin DOHC 150cc 19.2 PS",
+      "Bobot Ringan 130kg",
+      "Lampu LED"
+    ],
+    "deskripsi": "Motor sport naked 150cc bermesin DOHC bertenaga tinggi dengan fitur Keyless Ignition dan bobot ringan yang lincah untuk harian serta sunmori."
+  },
+  {
+    "id": "suzuki-gsx150-bandit",
+    "nama": "Suzuki GSX150 Bandit",
+    "merek": "Suzuki",
+    "tipe": "Sport",
+    "harga_otr": 28500000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 40.0,
+    "kapasitas_tangki_l": 11.0,
+    "berat_kg": 135,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "harian",
+      "touring",
+      "nyaman",
+      "kencang"
+    ],
+    "fitur": [
+      "Jok Menyatu Nyaman Boncengan",
+      "Mesin DOHC 150cc",
+      "Tangki 11L",
+      "Full Digital Speedometer"
+    ],
+    "deskripsi": "Sport naked 150cc dengan jok tandem menyatu yang empuk untuk pengendara dan pembonceng, ideal untuk komuter harian dan touring."
+  },
+  {
+    "id": "suzuki-gixxer-sf-250",
+    "nama": "Suzuki Gixxer SF 250",
+    "merek": "Suzuki",
+    "tipe": "Sport",
+    "harga_otr": 55500000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 36.0,
+    "kapasitas_tangki_l": 12.0,
+    "berat_kg": 161,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "touring",
+      "kencang",
+      "nyaman",
+      "harian"
+    ],
+    "fitur": [
+      "Suzuki Oil Cooling System (SOCS)",
+      "Dual Channel ABS",
+      "Full Fairing Sport Touring",
+      "Posisi Stang Nyaman"
+    ],
+    "deskripsi": "Sport touring full fairing 250cc 1 silinder berpendingin oli SOCS yang halus, irit di kelas 250cc, sudah ABS dual channel, dan nyaman untuk perjalanan jauh."
+  },
+  {
+    "id": "kawasaki-klx-150-se",
+    "nama": "Kawasaki KLX 150 SE",
+    "merek": "Kawasaki",
+    "tipe": "Trail",
+    "harga_otr": 40300000,
+    "cc": 144,
+    "konsumsi_bbm_kml": 36.0,
+    "kapasitas_tangki_l": 6.9,
+    "berat_kg": 119,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "offroad",
+      "jalan rusak",
+      "petualang",
+      "anak muda"
+    ],
+    "fitur": [
+      "Hand Guard",
+      "Skid Plate Pelindung Mesin",
+      "Frame Cover",
+      "Upside Down",
+      "Velg Hitam 21-18 Inci"
+    ],
+    "deskripsi": "Varian Special Edition KLX 150 lengkap dengan hand guard, skid plate, dan stang fatbar siap langsung turun ke jalur trabas offroad."
+  },
+  {
+    "id": "kawasaki-klx-230-se",
+    "nama": "Kawasaki KLX 230 SE",
+    "merek": "Kawasaki",
+    "tipe": "Trail",
+    "harga_otr": 56800000,
+    "cc": 233,
+    "konsumsi_bbm_kml": 33.0,
+    "kapasitas_tangki_l": 7.6,
+    "berat_kg": 136,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "offroad",
+      "jalan rusak",
+      "petualang",
+      "kencang"
+    ],
+    "fitur": [
+      "Upside Down 37mm",
+      "Skid Plate & Hand Guard",
+      "Mesin 233cc Injeksi",
+      "Konektivitas Smartphone"
+    ],
+    "deskripsi": "Trail 233cc kelas atas dengan suspensi depan upside down, aksesoris pelindung lengkap, dan tenaga responsif untuk petualangan ekstrem."
+  },
+  {
+    "id": "kawasaki-klx-230sm",
+    "nama": "Kawasaki KLX 230SM Supermoto",
+    "merek": "Kawasaki",
+    "tipe": "Trail",
+    "harga_otr": 56300000,
+    "cc": 233,
+    "konsumsi_bbm_kml": 33.5,
+    "kapasitas_tangki_l": 7.6,
+    "berat_kg": 137,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "anak muda",
+      "harian",
+      "jalan rusak",
+      "stylish",
+      "kencang"
+    ],
+    "fitur": [
+      "Velg Supermoto 17 Inci",
+      "Upside Down 37mm",
+      "Rem Cakram Besar 300mm",
+      "Mesin 233cc Injeksi"
+    ],
+    "deskripsi": "Supermoto pabrikan bermesin 233cc injeksi bervelg 17 inci ban aspal yang lincah untuk perkotaan dan tetap tangguh di jalan bergelombang."
+  },
+  {
+    "id": "kawasaki-w175-tr",
+    "nama": "Kawasaki W175TR",
+    "merek": "Kawasaki",
+    "tipe": "Sport",
+    "harga_otr": 34300000,
+    "cc": 177,
+    "konsumsi_bbm_kml": 36.0,
+    "kapasitas_tangki_l": 7.5,
+    "berat_kg": 121,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "jalan rusak",
+      "harian"
+    ],
+    "fitur": [
+      "Gaya Street Scrambler",
+      "Setang Tinggi Lebar",
+      "Knalpot Upswept",
+      "Suspensi Panjang"
+    ],
+    "deskripsi": "Varian retro bergaya street scrambler ramping dengan setang tinggi santai dan ground clearance lebih jangkung untuk segala kondisi jalan kota."
+  },
+  {
+    "id": "kawasaki-w175-l-injeksi",
+    "nama": "Kawasaki W175 L Injeksi",
+    "merek": "Kawasaki",
+    "tipe": "Sport",
+    "harga_otr": 35900000,
+    "cc": 177,
+    "konsumsi_bbm_kml": 40.0,
+    "kapasitas_tangki_l": 12.0,
+    "berat_kg": 135,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "harian",
+      "touring"
+    ],
+    "fitur": [
+      "Fuel Injection",
+      "ABS Depan",
+      "Indikator Bensin Digital",
+      "Desain Klasik British"
+    ],
+    "deskripsi": "Pembaruan Kawasaki W175 yang kini sudah memakai sistem injeksi bahan bakar, rem ABS depan, dan indikator bensin lengkap."
+  },
+  {
+    "id": "kawasaki-ninja-zx-25r",
+    "nama": "Kawasaki Ninja ZX-25R Standard",
+    "merek": "Kawasaki",
+    "tipe": "Sport",
+    "harga_otr": 110090000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 21.0,
+    "kapasitas_tangki_l": 15.0,
+    "berat_kg": 182,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "premium",
+      "stylish"
+    ],
+    "fitur": [
+      "Mesin 4 Silinder Inline 250cc",
+      "KTRC Traction Control",
+      "Power Modes",
+      "Panel TFT Circuit Mode",
+      "ABS"
+    ],
+    "deskripsi": "Sportbike 250cc 4 silinder inline legendaris dengan raungan mesin hingga 17.000 rpm, kontrol traksi KTRC, dan layar TFT."
+  },
+  {
+    "id": "kawasaki-ninja-zx-25rr",
+    "nama": "Kawasaki Ninja ZX-25RR",
+    "merek": "Kawasaki",
+    "tipe": "Sport",
+    "harga_otr": 133500000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 21.0,
+    "kapasitas_tangki_l": 15.0,
+    "berat_kg": 183,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "premium"
+    ],
+    "fitur": [
+      "Mesin 4 Silinder 250cc",
+      "Quick Shifter Up/Down",
+      "Suspensi Belakang Showa BFRC Lite",
+      "ABS & KTRC",
+      "Livery KRT"
+    ],
+    "deskripsi": "Edisi sirkuit tertinggi Ninja ZX-25RR dilengkapi suspensi balap Showa BFRC Lite, Quick Shifter dua arah, dan knalpot sporty."
+  },
+  {
+    "id": "kawasaki-versys-x-250",
+    "nama": "Kawasaki Versys-X 250",
+    "merek": "Kawasaki",
+    "tipe": "Sport",
+    "harga_otr": 72100000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 28.0,
+    "kapasitas_tangki_l": 17.0,
+    "berat_kg": 175,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "touring",
+      "petualang",
+      "nyaman",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Mesin 2 Silinder 250cc",
+      "Tangki Jumbo 17L",
+      "Velg Jari-Jari 19-17 Inci",
+      "Windscreen Tinggi",
+      "Rak Belakang"
+    ],
+    "deskripsi": "Motor adventure touring 250cc 2 silinder dengan tangki besar 17 liter, posisi duduk super santai, dan kaki-kaki tinggi untuk lintas provinsi."
+  },
+  {
+    "id": "vespa-primavera-150",
+    "nama": "Vespa Primavera 150 i-get ABS",
+    "merek": "Vespa",
+    "tipe": "Matic",
+    "harga_otr": 54100000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 40.0,
+    "kapasitas_tangki_l": 8.0,
+    "berat_kg": 126,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 16.6,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "premium",
+      "harian",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Bodi Baja Monokok",
+      "ABS Depan",
+      "Lampu Bulat LED",
+      "Immobilizer",
+      "USB Port"
+    ],
+    "deskripsi": "Skuter Italia ikonik berlampu bulat elegan dengan rangka baja monokok kokoh, mesin i-get 150cc halus, dan rem ABS untuk gaya hidup urban."
+  },
+  {
+    "id": "vespa-sprint-std-150",
+    "nama": "Vespa Sprint 150 i-get ABS",
+    "merek": "Vespa",
+    "tipe": "Matic",
+    "harga_otr": 57100000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 40.0,
+    "kapasitas_tangki_l": 8.0,
+    "berat_kg": 128,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 16.6,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "premium",
+      "anak muda",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Lampu Heksagonal Sporty",
+      "Bodi Baja Monokok",
+      "ABS Depan",
+      "Velg 12 Inci",
+      "Immobilizer"
+    ],
+    "deskripsi": "Skuter Italia ikonik berlampu heksagonal elegan dengan bodi baja monokok kokoh, rem ABS depan, dan kenyamanan berkendara urban."
+  },
+  {
+    "id": "vespa-gts-classic-150",
+    "nama": "Vespa GTS Classic 150",
+    "merek": "Vespa",
+    "tipe": "Matic",
+    "harga_otr": 79800000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 38.0,
+    "kapasitas_tangki_l": 7.0,
+    "berat_kg": 144,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 20.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "premium",
+      "touring",
+      "nyaman"
+    ],
+    "fitur": [
+      "Keyless System",
+      "ABS Dual Channel",
+      "ASR Traction Control",
+      "Bodi Besar Monokok",
+      "Start & Stop"
+    ],
+    "deskripsi": "Vespa berbodi besar yang nyaman untuk perjalanan jauh maupun dalam kota, dilengkapi Keyless, ABS dual channel, dan kontrol traksi ASR."
+  },
+  {
+    "id": "tvs-dazz-prime",
+    "nama": "TVS Dazz Prime FI",
+    "merek": "TVS",
+    "tipe": "Matic",
+    "harga_otr": 15190000,
+    "cc": 110,
+    "konsumsi_bbm_kml": 54.0,
+    "kapasitas_tangki_l": 5.1,
+    "berat_kg": 93,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 10.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "ojol",
+      "pemula",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Tangki Besar 5.1L",
+      "Port Charger HP",
+      "Ban Tubeless",
+      "Harga Paling Terjangkau"
+    ],
+    "deskripsi": "Skuter matik injeksi paling ekonomis di Indonesia dibawah 16 juta dengan tangki bensin lega 5.1 liter, irit BBM, dan cocok untuk pelajar serta ojol."
+  },
+  {
+    "id": "tvs-callisto-125",
+    "nama": "TVS Callisto 125",
+    "merek": "TVS",
+    "tipe": "Matic",
+    "harga_otr": 22200000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 50.0,
+    "kapasitas_tangki_l": 5.1,
+    "berat_kg": 109,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 33.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "retro",
+      "bagasi luas",
+      "ojol",
+      "keluarga"
+    ],
+    "fitur": [
+      "Bagasi Super Jumbo 33L Muat 2 Helm",
+      "Isi Bensin di Depan",
+      "Bodi Metal Kokoh",
+      "IntelliGo Start-Stop"
+    ],
+    "deskripsi": "Skutik retro 125cc dengan bagasi terbesar di kelasnya (33 liter muat dua helm half-face), pengisian bensin di depan, dan dek rata lega."
+  },
+  {
+    "id": "tvs-ntorq-125-race-xp",
+    "nama": "TVS Ntorq 125 Race XP",
+    "merek": "TVS",
+    "tipe": "Matic",
+    "harga_otr": 21000000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 45.0,
+    "kapasitas_tangki_l": 5.8,
+    "berat_kg": 116,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 20.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "harian",
+      "bagasi luas",
+      "murah"
+    ],
+    "fitur": [
+      "2 Riding Mode Street & Race",
+      "Bluetooth Navigasi SmartXonnect",
+      "Bagasi 20L",
+      "Mesin 125cc 3 Katup 10.2 PS"
+    ],
+    "deskripsi": "Skutik 125cc sporty bertenaga besar dengan konektivitas Bluetooth navigasi, dua mode berkendara, dan bagasi luas 20 liter."
+  },
+  {
+    "id": "tvs-neo-xr-110",
+    "nama": "TVS Neo XR 110",
+    "merek": "TVS",
+    "tipe": "Bebek",
+    "harga_otr": 14700000,
+    "cc": 110,
+    "konsumsi_bbm_kml": 60.0,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 101,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 8.0,
+    "transmisi": "Manual 4-Percepatan Semi Otomatis",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "ojol",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Mesin Duralife 110cc",
+      "USB Port Charger",
+      "Harga Dibawah 15 Juta",
+      "Perawatan Mudah"
+    ],
+    "deskripsi": "Motor bebek paling terjangkau di pasar Indonesia yang bandel, irit bensin, dan cocok untuk operasional harian atau usaha kurir."
+  },
+  {
+    "id": "tvs-rockz-125",
+    "nama": "TVS Rockz 125",
+    "merek": "TVS",
+    "tipe": "Bebek",
+    "harga_otr": 16990000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 55.0,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 107,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 8.0,
+    "transmisi": "Manual 4-Percepatan Kopling Ganda",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Integrated Music System MP3",
+      "Dual Clutch Kopling Manual/Otomatis",
+      "Shock Gas Canister",
+      "USB Charger"
+    ],
+    "deskripsi": "Motor bebek unik 125cc berfitur kopling ganda fleksibel, suspensi tabung empuk, dan harga sangat terjangkau dibawah 17 juta."
+  },
+  {
+    "id": "tvs-apache-rtr-200",
+    "nama": "TVS Apache RTR 200 4V",
+    "merek": "TVS",
+    "tipe": "Sport",
+    "harga_otr": 30000000,
+    "cc": 198,
+    "konsumsi_bbm_kml": 37.0,
+    "kapasitas_tangki_l": 12.0,
+    "berat_kg": 152,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "harian",
+      "touring"
+    ],
+    "fitur": [
+      "Dual Channel ABS",
+      "3 Riding Mode",
+      "Assist & Slipper Clutch",
+      "SmartXonnect Bluetooth",
+      "Suspensi Showa Adjustable"
+    ],
+    "deskripsi": "Motor sport naked 200cc dengan fitur paling lengkap di harga 30 juta: rem ABS, tiga mode berkendara, suspensi Showa, dan kopling slipper."
+  },
+  {
+    "id": "polytron-fox-s",
+    "nama": "Polytron Fox-S",
+    "merek": "Polytron",
+    "tipe": "Listrik",
+    "harga_otr": 18500000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 108,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 15.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ramah lingkungan",
+      "murah",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Motor 3000W",
+      "Jarak Tempuh 70 km",
+      "Sewa Baterai Hemat",
+      "Mode Mundur",
+      "Lampu Full LED"
+    ],
+    "deskripsi": "Motor listrik maxi bergaya sporty dengan harga ekonomis dibawah 19 juta, bebas bensin, nyaman untuk komuter harian di dalam kota."
+  },
+  {
+    "id": "polytron-fox-500",
+    "nama": "Polytron Fox-500",
+    "merek": "Polytron",
+    "tipe": "Listrik",
+    "harga_otr": 43000000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 145,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 24.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "kencang",
+      "touring",
+      "ramah lingkungan",
+      "nyaman",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "Motor 5000W Top Speed 130 km/jam",
+      "Cruise Control",
+      "Regenerative Braking 3 Level",
+      "Smart Key Keyless",
+      "Jarak Tempuh 130 km"
+    ],
+    "deskripsi": "Skuter listrik maxi bertenaga buas 5000W berkecepatan hingga 130 km/jam, dilengkapi Cruise Control dan jarak tempuh 130 km untuk komuter lintas kota."
+  },
+  {
+    "id": "alva-one",
+    "nama": "Alva One",
+    "merek": "Alva",
+    "tipe": "Listrik",
+    "harga_otr": 34990000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 115,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 16.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "ramah lingkungan",
+      "perkotaan",
+      "nyaman",
+      "stylish"
+    ],
+    "fitur": [
+      "Smart Key Keyless",
+      "Aplikasi My Alva",
+      "3 Mode Berkendara",
+      "Reverse Button",
+      "Jarak Tempuh 70 km"
+    ],
+    "deskripsi": "Skuter listrik maxi lokal berdesain futuristik dengan jok lebar nyaman, konektivitas aplikasi My Alva, dan operasi super halus bebas bensin."
+  },
+  {
+    "id": "alva-cervo-q",
+    "nama": "Alva Cervo Q",
+    "merek": "Alva",
+    "tipe": "Listrik",
+    "harga_otr": 49500000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 134,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 16.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "kencang",
+      "ramah lingkungan",
+      "premium",
+      "stylish",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Dual Channel ABS",
+      "Boost Charge 25 Menit",
+      "Dual Battery 125 km",
+      "Top Speed 103 km/jam",
+      "Smart Key Keyless"
+    ],
+    "deskripsi": "Varian flagship Alva Cervo yang sudah dibekali rem ABS dual channel dan pengisian cepat Boost Charge untuk performa tinggi bebas emisi."
+  },
+  {
+    "id": "alva-n3",
+    "nama": "Alva N3",
+    "merek": "Alva",
+    "tipe": "Listrik",
+    "harga_otr": 28500000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 106,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 18.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ramah lingkungan",
+      "ojol",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Boost Charge",
+      "Dek Rata Lega",
+      "Jarak Tempuh hingga 140 km (2 Baterai)",
+      "USB Port",
+      "Bagasi 18L"
+    ],
+    "deskripsi": "Skuter listrik harian praktis dari Alva berdek rata dengan pengisian daya cepat, opsi baterai ganda jarak 140 km, dan harga terjangkau."
+  },
+  {
+    "id": "united-mx1200",
+    "nama": "United MX1200",
+    "merek": "United",
+    "tipe": "Listrik",
+    "harga_otr": 15800000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 88,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 18.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ramah lingkungan",
+      "murah",
+      "pemula",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Keyless Remote",
+      "Bagasi 18L",
+      "Reverse Mode",
+      "Dek Rata",
+      "Harga Sangat Terjangkau"
+    ],
+    "deskripsi": "Motor listrik harian paling ekonomis dari United dibawah 16 juta dengan dek rata, keyless remote, dan biaya operasional sangat rendah."
+  },
+  {
+    "id": "united-t1800",
+    "nama": "United T1800",
+    "merek": "United",
+    "tipe": "Listrik",
+    "harga_otr": 30500000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 99,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 16.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "ramah lingkungan",
+      "stylish",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Motor Bosch 1800W",
+      "Smart Key Keyless",
+      "Speaker Bluetooth",
+      "Reverse Mode",
+      "3 Speed Mode"
+    ],
+    "deskripsi": "Skuter listrik sporty bermotor Bosch dengan desain agresif, fitur speaker Bluetooth terintegrasi, keyless, dan akselerasi responsif."
+  },
+  {
+    "id": "united-tx1800",
+    "nama": "United TX1800",
+    "merek": "United",
+    "tipe": "Listrik",
+    "harga_otr": 33900000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 108,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 18.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "ramah lingkungan",
+      "nyaman",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Dual Battery Slot",
+      "Top Speed 75 km/jam",
+      "Rem Cakram Ganda",
+      "Keyless",
+      "Aplikasi U-Key"
+    ],
+    "deskripsi": "Skuter listrik all-terrain perkotaan dengan dua slot baterai lithium, pengereman cakram ganda, dan suspensi empuk untuk jalan bervariasi."
+  },
+  {
+    "id": "united-tx3000",
+    "nama": "United TX3000",
+    "merek": "United",
+    "tipe": "Listrik",
+    "harga_otr": 49900000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 120,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 18.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "kencang",
+      "ramah lingkungan",
+      "touring",
+      "nyaman",
+      "premium"
+    ],
+    "fitur": [
+      "Dual Lithium Battery 120 km",
+      "Top Speed 90 km/jam",
+      "Motor 3000W",
+      "Keyless & U-Key App",
+      "Dual Disc Brake"
+    ],
+    "deskripsi": "Skuter listrik kelas atas dari United bertenaga 3000W dan dua baterai lithium jarak tempuh 120 km, tangguh menanjak dan nyaman untuk jarak menengah."
+  },
+  {
+    "id": "united-c2000",
+    "nama": "United C2000",
+    "merek": "United",
+    "tipe": "Listrik",
+    "harga_otr": 23900000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 102,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 17.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "retro",
+      "stylish",
+      "ramah lingkungan",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Desain Retro Klasik",
+      "Dual Lithium Slot",
+      "Smart Key Keyless",
+      "Reverse Mode",
+      "Lampu LED Bulat"
+    ],
+    "deskripsi": "Skuter listrik bergaya retro Eropa dengan harga kompetitif, mendukung dua baterai untuk jarak tempuh hingga 130 km."
+  },
+  {
+    "id": "gesits-g1",
+    "nama": "Gesits G1",
+    "merek": "Gesits",
+    "tipe": "Listrik",
+    "harga_otr": 28970000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 95,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 12.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "ramah lingkungan",
+      "ojol",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Motor Mid-Drive 5 kW",
+      "Transmisi Belt",
+      "Dual Battery Slot (100 km)",
+      "Reverse Mode",
+      "Produk Nasional"
+    ],
+    "deskripsi": "Motor listrik karya anak bangsa bermotor mid-drive bertorsi kuat untuk tanjakan, memiliki dua slot baterai hingga 100 km, dan perawatan mudah."
+  },
+  {
+    "id": "gesits-raya-g",
+    "nama": "Gesits Raya G",
+    "merek": "Gesits",
+    "tipe": "Listrik",
+    "harga_otr": 27990000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 92,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 12.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "ramah lingkungan",
+      "perkotaan",
+      "anak muda"
+    ],
+    "fitur": [
+      "Setang Telanjang Sporty",
+      "Motor 3.3 kW",
+      "3 Mode Berkendara",
+      "Reverse Mode",
+      "Rem Cakram Ganda"
+    ],
+    "deskripsi": "Skuter listrik kompak berdesain setang terbuka yang lincah untuk mobilitas urban dengan jarak tempuh 60 km per baterai."
+  },
+  {
+    "id": "yadea-t9",
+    "nama": "Yadea T9",
+    "merek": "Yadea",
+    "tipe": "Listrik",
+    "harga_otr": 21500000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 106,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 16.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ramah lingkungan",
+      "murah",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Baterai Graphene TTFAR 100 km",
+      "Keyless",
+      "Rem Cakram Ganda",
+      "Lampu LED Tajam"
+    ],
+    "deskripsi": "Skuter listrik bergaya modern dengan baterai Graphene TTFAR jarak tempuh 100 km, bebas bensin, dan harga terjangkau di kisaran 21 juta."
+  },
+  {
+    "id": "yadea-e8s-pro",
+    "nama": "Yadea E8S Pro",
+    "merek": "Yadea",
+    "tipe": "Listrik",
+    "harga_otr": 23900000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 114,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 32.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ramah lingkungan",
+      "bagasi luas",
+      "ojol",
+      "keluarga"
+    ],
+    "fitur": [
+      "Baterai Graphene 150 km",
+      "Bagasi Super Luas 32L",
+      "Keyless",
+      "Dek Rata Lega",
+      "USB Port"
+    ],
+    "deskripsi": "Skuter listrik harian berdaya jelajah hingga 150 km dan bagasi raksasa 32 liter, sangat ideal untuk komuter jarak menengah serta ojol."
+  },
+  {
+    "id": "yadea-g6",
+    "nama": "Yadea G6",
+    "merek": "Yadea",
+    "tipe": "Listrik",
+    "harga_otr": 27500000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 112,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 26.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "ramah lingkungan",
+      "stylish",
+      "bagasi luas",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Desain Minimalis Modern",
+      "Jarak Tempuh 100 km",
+      "Bagasi 26L",
+      "Keyless NFC",
+      "Motor 2000W"
+    ],
+    "deskripsi": "Motor listrik urban berdesain bersih elegan dengan akses kartu NFC keyless, bagasi luas 26 liter, dan suspensi empuk."
+  },
+  {
+    "id": "benelli-panarea-125",
+    "nama": "Benelli Panarea 125",
+    "merek": "Benelli",
+    "tipe": "Matic",
+    "harga_otr": 24800000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 44.0,
+    "kapasitas_tangki_l": 4.6,
+    "berat_kg": 104,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 15.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "harian",
+      "anak muda",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Desain Retro Italia",
+      "Lampu Full LED",
+      "Engine Cut-Off",
+      "Hazard Lamp",
+      "Injeksi EFI"
+    ],
+    "deskripsi": "Skutik retro bergaya klasik Italia dengan harga bersahabat dibawah 25 juta, bodi ramping elegan, dan lampu full LED."
+  },
+  {
+    "id": "benelli-patagonian-eagle-250",
+    "nama": "Benelli Patagonian Eagle 250 EFI",
+    "merek": "Benelli",
+    "tipe": "Sport",
+    "harga_otr": 49500000,
+    "cc": 250,
+    "konsumsi_bbm_kml": 29.0,
+    "kapasitas_tangki_l": 14.0,
+    "berat_kg": 145,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "retro",
+      "touring",
+      "nyaman",
+      "stylish"
+    ],
+    "fitur": [
+      "Mesin 2 Silinder Inline 250cc",
+      "Suara Moge Merdu",
+      "Gaya Cruiser Klasik",
+      "Tangki 14L",
+      "Jok Rendah"
+    ],
+    "deskripsi": "Motor cruiser 250cc 2 silinder paling populer di bawah 50 juta dengan suara knalpot khas moge dan posisi berkendara santai untuk touring."
+  },
+  {
+    "id": "benelli-motobi-200-evo",
+    "nama": "Benelli Motobi 200 Evo",
+    "merek": "Benelli",
+    "tipe": "Sport",
+    "harga_otr": 33200000,
+    "cc": 197,
+    "konsumsi_bbm_kml": 34.0,
+    "kapasitas_tangki_l": 11.8,
+    "berat_kg": 156,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "touring",
+      "nyaman"
+    ],
+    "fitur": [
+      "Gaya Cruiser Modern",
+      "Injeksi EFI",
+      "Oil Cooled",
+      "Rem Cakram Ganda",
+      "Jok Rendah"
+    ],
+    "deskripsi": "Motor cruiser retro 200cc berharga dibawah 35 juta dengan ergonomi santai, desain kekar, dan cocok untuk nongkrong maupun touring santai."
+  },
+  {
+    "id": "benelli-leoncino-250",
+    "nama": "Benelli Leoncino 250",
+    "merek": "Benelli",
+    "tipe": "Sport",
+    "harga_otr": 54800000,
+    "cc": 249,
+    "konsumsi_bbm_kml": 31.0,
+    "kapasitas_tangki_l": 12.5,
+    "berat_kg": 162,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "kencang",
+      "anak muda"
+    ],
+    "fitur": [
+      "Gaya Scrambler Neo-Retro",
+      "ABS Dual Channel",
+      "Upside Down 41mm",
+      "Mesin DOHC 250cc",
+      "Lampu LED"
+    ],
+    "deskripsi": "Motor scrambler neo-retro 250cc berdesain Italia dengan ornamen singa di spakbor depan, suspensi upside down, dan rem ABS."
+  },
+  {
+    "id": "benelli-trk-251",
+    "nama": "Benelli TRK 251",
+    "merek": "Benelli",
+    "tipe": "Sport",
+    "harga_otr": 55800000,
+    "cc": 249,
+    "konsumsi_bbm_kml": 30.0,
+    "kapasitas_tangki_l": 18.0,
+    "berat_kg": 164,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "touring",
+      "petualang",
+      "nyaman",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Tangki Raksasa 18L",
+      "ABS Dual Channel",
+      "Upside Down 41mm",
+      "Windscreen Touring",
+      "Mesin DOHC 250cc"
+    ],
+    "deskripsi": "Motor adventure touring 250cc berkapasitas tangki jumbo 18 liter dan rem ABS dual channel untuk perjalanan jauh antarkota."
+  },
+  {
+    "id": "royal-enfield-hunter-350",
+    "nama": "Royal Enfield Hunter 350",
+    "merek": "Royal Enfield",
+    "tipe": "Sport",
+    "harga_otr": 106400000,
+    "cc": 349,
+    "konsumsi_bbm_kml": 36.0,
+    "kapasitas_tangki_l": 13.0,
+    "berat_kg": 181,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "harian",
+      "anak muda",
+      "premium"
+    ],
+    "fitur": [
+      "Mesin J-Series 349cc",
+      "ABS Dual Channel",
+      "Velg 17 Inci Lincah",
+      "USB Charger",
+      "Desain Roadster"
+    ],
+    "deskripsi": "Motor roadster klasik paling ringan dan lincah dari Royal Enfield bermesin 349cc bertorsi santai, cocok untuk harian dan gaya hidup urban."
+  },
+  {
+    "id": "royal-enfield-classic-350",
+    "nama": "Royal Enfield Classic 350",
+    "merek": "Royal Enfield",
+    "tipe": "Sport",
+    "harga_otr": 118900000,
+    "cc": 349,
+    "konsumsi_bbm_kml": 36.0,
+    "kapasitas_tangki_l": 13.0,
+    "berat_kg": 195,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "premium",
+      "touring",
+      "nyaman"
+    ],
+    "fitur": [
+      "Mesin J-Series 349cc Halus",
+      "ABS Dual Channel",
+      "Bodi Metal Autentik",
+      "USB Port",
+      "Desain British Klasik"
+    ],
+    "deskripsi": "Ikon motor klasik sejati bermesin 349cc dengan karakter getaran minim, bodi besi penuh, dan kenyamanan riding santai."
+  },
+  {
+    "id": "royal-enfield-meteor-350",
+    "nama": "Royal Enfield Meteor 350",
+    "merek": "Royal Enfield",
+    "tipe": "Sport",
+    "harga_otr": 116500000,
+    "cc": 349,
+    "konsumsi_bbm_kml": 36.0,
+    "kapasitas_tangki_l": 15.0,
+    "berat_kg": 191,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "retro",
+      "touring",
+      "nyaman",
+      "premium"
+    ],
+    "fitur": [
+      "Navigasi Tripper",
+      "Tangki 15L",
+      "ABS Dual Channel",
+      "Posisi Kaki Cruiser Santai",
+      "Mesin J-Series 349cc"
+    ],
+    "deskripsi": "Cruiser klasik 350cc yang dirancang khusus untuk touring nyaman dengan posisi kaki rileks, tangki 15 liter, dan penunjuk arah Tripper."
+  },
+  {
+    "id": "royal-enfield-himalayan-450",
+    "nama": "Royal Enfield Himalayan 450",
+    "merek": "Royal Enfield",
+    "tipe": "Trail",
+    "harga_otr": 151500000,
+    "cc": 452,
+    "konsumsi_bbm_kml": 29.0,
+    "kapasitas_tangki_l": 17.0,
+    "berat_kg": 196,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "petualang",
+      "offroad",
+      "touring",
+      "jalan rusak",
+      "premium"
+    ],
+    "fitur": [
+      "Mesin Sherpa 452cc Liquid Cooled",
+      "Layar Bulat TFT Google Maps",
+      "Switchable Rear ABS",
+      "Tangki 17L",
+      "Upside Down Showa"
+    ],
+    "deskripsi": "Motor adventure penjelajah segala medan bermesin 452cc bertenaga 40 PS dengan navigasi Google Maps langsung di panel TFT bulat."
+  },
+  {
+    "id": "ktm-duke-200",
+    "nama": "KTM 200 Duke",
+    "merek": "KTM",
+    "tipe": "Sport",
+    "harga_otr": 54500000,
+    "cc": 200,
+    "konsumsi_bbm_kml": 34.0,
+    "kapasitas_tangki_l": 13.4,
+    "berat_kg": 159,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "harian",
+      "stylish"
+    ],
+    "fitur": [
+      "Rangka Trellis Baja",
+      "Upside Down WP Apex",
+      "ABS Dual Channel",
+      "Mesin DOHC 200cc 25 PS"
+    ],
+    "deskripsi": "Streetfighter kompak bertenaga agresif dengan suspensi WP Apex, rangka trellis tajam, dan kelincahan luar biasa di jalan kota."
+  },
+  {
+    "id": "ktm-duke-250",
+    "nama": "KTM 250 Duke",
+    "merek": "KTM",
+    "tipe": "Sport",
+    "harga_otr": 68500000,
+    "cc": 249,
+    "konsumsi_bbm_kml": 32.0,
+    "kapasitas_tangki_l": 15.0,
+    "berat_kg": 165,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "touring",
+      "harian"
+    ],
+    "fitur": [
+      "Mesin 249cc 31 PS",
+      "Supermoto ABS",
+      "Assist & Slipper Clutch",
+      "Upside Down WP Apex",
+      "Tangki 15L"
+    ],
+    "deskripsi": "Motor sport naked 250cc dengan tenaga responsif 31 PS, kopling slipper ringan, dan pengereman Supermoto ABS."
+  },
+  {
+    "id": "ktm-rc-200",
+    "nama": "KTM RC 200",
+    "merek": "KTM",
+    "tipe": "Sport",
+    "harga_otr": 56500000,
+    "cc": 200,
+    "konsumsi_bbm_kml": 34.0,
+    "kapasitas_tangki_l": 13.7,
+    "berat_kg": 151,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "stylish"
+    ],
+    "fitur": [
+      "Full Fairing MotoGP Inspired",
+      "Supermoto ABS",
+      "Upside Down WP Apex",
+      "Rangka Trellis",
+      "Tangki 13.7L"
+    ],
+    "deskripsi": "Sportbike full fairing 200cc ringan berhandling tajam dengan suspensi WP Apex dan rem Supermoto ABS."
+  },
+  {
+    "id": "ktm-250-adventure",
+    "nama": "KTM 250 Adventure",
+    "merek": "KTM",
+    "tipe": "Trail",
+    "harga_otr": 79000000,
+    "cc": 249,
+    "konsumsi_bbm_kml": 31.0,
+    "kapasitas_tangki_l": 14.5,
+    "berat_kg": 177,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "petualang",
+      "touring",
+      "offroad",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Offroad ABS",
+      "Suspensi WP Apex Long Travel",
+      "Tangki 14.5L",
+      "Windscreen Adventure",
+      "Slipper Clutch"
+    ],
+    "deskripsi": "Motor adventure serba bisa 250cc dengan karakter suspensi rally KTM, tangki 14.5 liter, dan mode ABS Offroad."
+  },
+  {
+    "id": "piaggio-medley-s-150",
+    "nama": "Piaggio Medley S 150 i-get ABS",
+    "merek": "Piaggio",
+    "tipe": "Matic",
+    "harga_otr": 54900000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 41.0,
+    "kapasitas_tangki_l": 7.0,
+    "berat_kg": 136,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 36.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "bagasi luas",
+      "nyaman",
+      "premium",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Bagasi Raksasa 36L Muat 2 Helm",
+      "ABS Dual Channel",
+      "Velg Besar 16-14 Inci",
+      "Start & Stop",
+      "Piaggio MIA"
+    ],
+    "deskripsi": "Skuter roda besar asal Italia dengan stabilitas mantap di jalan berlubang, bagasi super luas 36 liter muat dua helm full face, dan ABS dual channel."
+  },
+  {
+    "id": "aprilia-sr-gt-200",
+    "nama": "Aprilia SR-GT 200 Sport",
+    "merek": "Aprilia",
+    "tipe": "Matic",
+    "harga_otr": 60000000,
+    "cc": 174,
+    "konsumsi_bbm_kml": 38.5,
+    "kapasitas_tangki_l": 9.0,
+    "berat_kg": 148,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 25.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "touring",
+      "jalan rusak",
+      "kencang",
+      "anak muda",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "Urban Adventure 174cc",
+      "Suspensi Showa Long Travel",
+      "ABS Depan",
+      "Tangki 9L",
+      "Bagasi 25L"
+    ],
+    "deskripsi": "Skutik urban adventure bergaya balap Italia dengan suspensi panjang Showa, tenaga 174cc responsif, dan tangki 9 liter."
+  },
+  {
+    "id": "kymco-like-150i",
+    "nama": "Kymco Like 150i",
+    "merek": "Kymco",
+    "tipe": "Matic",
+    "harga_otr": 35500000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 40.0,
+    "kapasitas_tangki_l": 6.8,
+    "berat_kg": 129,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 16.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "harian",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Noodoe Navigasi TFT",
+      "ABS Dual Channel",
+      "Isi Bensin Depan",
+      "Desain Retro Modern",
+      "USB Port"
+    ],
+    "deskripsi": "Skutik retro modern 150cc yang sudah dibekali ABS dual channel dan sistem navigasi pintar Noodoe pada panel instrumen."
+  },
+  {
+    "id": "kymco-racing-king-150i",
+    "nama": "Kymco Racing King 150i",
+    "merek": "Kymco",
+    "tipe": "Matic",
+    "harga_otr": 34000000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 39.0,
+    "kapasitas_tangki_l": 7.1,
+    "berat_kg": 133,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 24.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "kencang",
+      "harian",
+      "ojol",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "Dek Rata Luas",
+      "Bagasi 24L",
+      "Rem Cakram Ganda",
+      "Tangki 7.1L",
+      "Isi Bensin Depan"
+    ],
+    "deskripsi": "Skutik sport 150cc berdek rata yang lincah dan bertenaga dengan bagasi 24 liter serta pengisian bensin praktis di depan."
+  },
+  {
+    "id": "kymco-downtown-250i",
+    "nama": "Kymco Downtown 250i",
+    "merek": "Kymco",
+    "tipe": "Matic",
+    "harga_otr": 76500000,
+    "cc": 246,
+    "konsumsi_bbm_kml": 30.0,
+    "kapasitas_tangki_l": 12.5,
+    "berat_kg": 178,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 40.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "touring",
+      "nyaman",
+      "bagasi luas",
+      "premium"
+    ],
+    "fitur": [
+      "ABS Dual Channel",
+      "Bagasi Jumbo 40L Muat 2 Helm",
+      "Tangki 12.5L",
+      "Jok Lebar Empuk"
+    ],
+    "deskripsi": "Big scooter touring 250cc asal Taiwan yang terkenal nyaman dengan bagasi ekstra luas muat dua helm full face dan rem ABS."
+  },
+  {
+    "id": "kymco-xtown-250i",
+    "nama": "Kymco X-Town 250i",
+    "merek": "Kymco",
+    "tipe": "Matic",
+    "harga_otr": 65500000,
+    "cc": 249,
+    "konsumsi_bbm_kml": 30.5,
+    "kapasitas_tangki_l": 12.5,
+    "berat_kg": 195,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 38.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "touring",
+      "nyaman",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "ABS Dual Channel",
+      "Bagasi 38L Muat 2 Helm",
+      "Tangki 12.5L",
+      "Windscreen Tinggi",
+      "Harga Kompetitif 250cc"
+    ],
+    "deskripsi": "Skutik maxi 250cc paling bernilai untuk touring jarak jauh dengan jok lebar, rem ABS, dan ruang bagasi besar."
+  },
+  {
+    "id": "viar-q1-l",
+    "nama": "Viar Q1 L",
+    "merek": "Viar",
+    "tipe": "Listrik",
+    "harga_otr": 21520000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 78,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 12.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ramah lingkungan",
+      "pemula",
+      "murah",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Motor Bosch 800W",
+      "Dual Battery Slot (120 km)",
+      "Bobot Super Ringan 78kg",
+      "Keyless Alarm"
+    ],
+    "deskripsi": "Skuter listrik legendaris super ringan bermotor Bosch dengan dua slot baterai yang sangat mudah dikendarai pemula di area perkotaan."
+  },
+  {
+    "id": "viar-n1",
+    "nama": "Viar N1",
+    "merek": "Viar",
+    "tipe": "Listrik",
+    "harga_otr": 25870000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 100,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 15.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "ramah lingkungan",
+      "perkotaan",
+      "nyaman"
+    ],
+    "fitur": [
+      "Motor Bosch 1500W",
+      "Speaker Bluetooth",
+      "Keyless Alarm",
+      "Jarak Tempuh 60 km"
+    ],
+    "deskripsi": "Skuter listrik harian modern bermotor Bosch 1500W dengan dek kaki lega dan fitur speaker Bluetooth."
+  },
+  {
+    "id": "viar-n2",
+    "nama": "Viar N2",
+    "merek": "Viar",
+    "tipe": "Listrik",
+    "harga_otr": 34000000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 112,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 15.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "ramah lingkungan",
+      "ojol",
+      "nyaman",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Dual Lithium Battery (110 km)",
+      "Motor Bosch 2000W",
+      "Speaker Bluetooth",
+      "Keyless Alarm",
+      "Rem Cakram Ganda"
+    ],
+    "deskripsi": "Versi baterai ganda dari seri Viar N dengan jarak tempuh 110 km dan tenaga Bosch 2000W untuk aktivitas harian intensif."
+  },
+  {
+    "id": "viar-cross-x-150",
+    "nama": "Viar Cross X 150",
+    "merek": "Viar",
+    "tipe": "Trail",
+    "harga_otr": 22950000,
+    "cc": 149,
+    "konsumsi_bbm_kml": 37.0,
+    "kapasitas_tangki_l": 5.5,
+    "berat_kg": 108,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "offroad",
+      "jalan rusak",
+      "murah",
+      "petualang"
+    ],
+    "fitur": [
+      "Upside Down",
+      "Harga Trail Paling Terjangkau",
+      "Bobot Ringan 108kg",
+      "Monoshock Unitrack"
+    ],
+    "deskripsi": "Motor trail 150cc paling ekonomis dibawah 23 juta dengan bobot ringan dan suspensi upside down untuk jalur desa maupun latihan trabas."
+  },
+  {
+    "id": "volta-401",
+    "nama": "Volta 401 Reguler",
+    "merek": "Volta",
+    "tipe": "Listrik",
+    "harga_otr": 16950000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 86,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 14.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ramah lingkungan",
+      "murah",
+      "ojol",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Sistem Ganti Baterai SGB",
+      "Dual Battery Slot (120 km)",
+      "3 Speed Mode & Reverse",
+      "Harga Terjangkau"
+    ],
+    "deskripsi": "Motor listrik populer kalangan ojol dengan jaringan tukar baterai SGB luas, slot baterai ganda 120 km, dan harga sangat ekonomis."
+  },
+  {
+    "id": "volta-virgo",
+    "nama": "Volta Virgo",
+    "merek": "Volta",
+    "tipe": "Listrik",
+    "harga_otr": 18100000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 88,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 15.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ramah lingkungan",
+      "murah",
+      "stylish",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Sistem Ganti Baterai SGB",
+      "Keyless",
+      "Speaker Bluetooth",
+      "Dual Battery Slot",
+      "Desain Futuristik"
+    ],
+    "deskripsi": "Skuter listrik perkotaan bergaya modern dengan opsi tukar baterai cepat SGB, fitur keyless, dan harga ramah kantong dibawah 19 juta."
+  },
+  {
+    "id": "volta-mandala",
+    "nama": "Volta Mandala",
+    "merek": "Volta",
+    "tipe": "Listrik",
+    "harga_otr": 18950000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 90,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 15.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "retro",
+      "ramah lingkungan",
+      "murah",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Desain Retro Klasik",
+      "Sistem Ganti Baterai SGB",
+      "Dual Battery Slot (130 km)",
+      "Keyless"
+    ],
+    "deskripsi": "Skuter listrik bergaya klasik Eropa berharga dibawah 19 juta dengan dukungan swap baterai SGB dan jarak tempuh panjang."
+  },
+  {
+    "id": "honda-beat-karbu",
+    "nama": "Honda BeAT Karbu (2008-2012)",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 7500000,
+    "cc": 108,
+    "konsumsi_bbm_kml": 48.0,
+    "kapasitas_tangki_l": 3.5,
+    "berat_kg": 89,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 8.5,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "pemula",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Karburator Mudah Dirawat",
+      "Rangka Tubular Kuat",
+      "Bobot Ringan 89kg",
+      "Suku Cadang Melimpah"
+    ],
+    "deskripsi": "Skutik keluaran lama legendaris Indonesia bermesin karburator 108cc yang sangat ringan, mudah diservis di bengkel mana saja, dan harga bekas terjangkau."
+  },
+  {
+    "id": "honda-beat-fi-esp-old",
+    "nama": "Honda BeAT FI eSP (2015-2019)",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 11800000,
+    "cc": 108,
+    "konsumsi_bbm_kml": 59.0,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 92,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 11.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "murah",
+      "pemula",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Rangka Tubular Non-eSAF",
+      "ACG Starter Halus",
+      "Injeksi PGM-FI",
+      "Idling Stop System"
+    ],
+    "deskripsi": "Generasi Honda BeAT injeksi paling banyak diburu di pasar bekas Indonesia berkat rangka pipa baja awet, mesin super irit 59 km/L, dan sangat handal untuk ojol."
+  },
+  {
+    "id": "honda-vario-110-techno",
+    "nama": "Honda Vario 110 Techno / Karbu",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 8500000,
+    "cc": 108,
+    "konsumsi_bbm_kml": 46.0,
+    "kapasitas_tangki_l": 3.6,
+    "berat_kg": 101,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 10.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "murah",
+      "keluarga",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Pendingin Cairan Radiator",
+      "Combi Brake System",
+      "Dek Rata",
+      "Bodi Kokoh"
+    ],
+    "deskripsi": "Skutik keluaran lama 110cc berpendingin cairan yang terkenal halus, stabil, dan awet dipakai harian di jalanan Indonesia."
+  },
+  {
+    "id": "honda-vario-125-old-led",
+    "nama": "Honda Vario 125 Old LED (2015-2018)",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 13800000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 51.0,
+    "kapasitas_tangki_l": 5.5,
+    "berat_kg": 109,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 18.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "keluarga",
+      "bagasi luas",
+      "murah"
+    ],
+    "fitur": [
+      "Bagasi 18L Helm-In",
+      "Lampu LED",
+      "Tangki 5.5L",
+      "Rangka Tubular Kokoh",
+      "ACG Starter"
+    ],
+    "deskripsi": "Vario 125 generasi lama lampu LED yang sangat populer untuk harian dan ojol karena bagasi lega 18 liter, dek rata luas, serta mesin 125cc irit nan bandel."
+  },
+  {
+    "id": "honda-vario-150-esp",
+    "nama": "Honda Vario 150 eSP (2018-2021)",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 18500000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 46.9,
+    "kapasitas_tangki_l": 5.5,
+    "berat_kg": 112,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 18.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "kencang",
+      "ojol",
+      "bagasi luas",
+      "anak muda",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Smart Key Keyless",
+      "Mesin 150cc eSP",
+      "Dek Rata Lega",
+      "Bagasi 18L",
+      "Full Digital Panel"
+    ],
+    "deskripsi": "Salah satu skutik keluaran lama paling dicari di Indonesia bermesin 150cc bertenaga, dek rata fungsional, sudah Smart Key keyless, dan desain tajam timeless."
+  },
+  {
+    "id": "honda-scoopy-fi-old",
+    "nama": "Honda Scoopy FI Old (2013-2016)",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 11200000,
+    "cc": 108,
+    "konsumsi_bbm_kml": 56.0,
+    "kapasitas_tangki_l": 3.7,
+    "berat_kg": 96,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 15.4,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "retro",
+      "murah",
+      "pemula",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Velg 14 Inci Nyaman",
+      "Bagasi 15.4L",
+      "Lampu Proyektor",
+      "Injeksi PGM-FI"
+    ],
+    "deskripsi": "Honda Scoopy injeksi generasi awal bervelg 14 inci yang empuk melewati polisi tidur, tampilan retro imut, irit bensin, dan harga bekas ramah kantong."
+  },
+  {
+    "id": "honda-spacy-fi",
+    "nama": "Honda Spacy Helm-In FI",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 8200000,
+    "cc": 108,
+    "konsumsi_bbm_kml": 50.0,
+    "kapasitas_tangki_l": 5.5,
+    "berat_kg": 99,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 18.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ojol",
+      "keluarga",
+      "bagasi luas",
+      "murah"
+    ],
+    "fitur": [
+      "Bagasi Helm-In 18L",
+      "Tangki Besar 5.5L",
+      "Jok Lebar Empuk",
+      "Dek Rata Luas"
+    ],
+    "deskripsi": "Skutik keluaran lama Honda dengan bagasi super lega muat helm full face dan tangki bensin besar 5.5 liter, sangat praktis untuk kurir, ojol, dan belanja."
+  },
+  {
+    "id": "honda-pcx-150-lokal",
+    "nama": "Honda PCX 150 Lokal ABS (2018-2020)",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 23500000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 45.0,
+    "kapasitas_tangki_l": 8.0,
+    "berat_kg": 132,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 28.8,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "touring",
+      "nyaman",
+      "harian",
+      "bagasi luas",
+      "premium"
+    ],
+    "fitur": [
+      "Smart Key Keyless",
+      "ABS Depan",
+      "Bagasi Jumbo 28.8L",
+      "Tangki 8L",
+      "Cakram Ganda"
+    ],
+    "deskripsi": "Maxi skutik PCX produksi lokal generasi pertama yang menawarkan kenyamanan selonjoran, bagasi 28.8 liter, rem ABS, dan harga bekas kini sangat menarik."
+  },
+  {
+    "id": "honda-adv-150-abs",
+    "nama": "Honda ADV 150 ABS (2019-2022)",
+    "merek": "Honda",
+    "tipe": "Matic",
+    "harga_otr": 25500000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 46.6,
+    "kapasitas_tangki_l": 8.0,
+    "berat_kg": 133,
+    "rem_abs": true,
+    "keyless": true,
+    "bagasi_liter": 28.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "touring",
+      "nyaman",
+      "jalan rusak",
+      "petualang",
+      "bagasi luas"
+    ],
+    "fitur": [
+      "Suspensi Subtank Showa",
+      "ABS Depan",
+      "Windscreen Adjustable",
+      "Smart Key Keyless",
+      "Bagasi 28L"
+    ],
+    "deskripsi": "Generasi pertama skutik petualang urban Honda ADV bermesin 150cc yang gagah, suspensi empuk di jalan berlubang, dan bagasi lega 28 liter."
+  },
+  {
+    "id": "honda-supra-x-125-karbu",
+    "nama": "Honda Supra X 125 Karbu (Batman)",
+    "merek": "Honda",
+    "tipe": "Bebek",
+    "harga_otr": 7800000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 55.0,
+    "kapasitas_tangki_l": 3.7,
+    "berat_kg": 105,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 7.0,
+    "transmisi": "Manual 4-Percepatan Semi Otomatis",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "keluarga",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Mesin 125cc Legendaris Awet",
+      "Cakram Depan Belakang",
+      "Karburator Mudah Diservis",
+      "Suku Cadang Murah"
+    ],
+    "deskripsi": "Motor bebek keluaran lama paling legendaris di Indonesia yang terkenal sangat awet, irit bensin, tangguh menanjak, dan mudah perawatannya."
+  },
+  {
+    "id": "honda-karisma-125d",
+    "nama": "Honda Karisma 125D",
+    "merek": "Honda",
+    "tipe": "Bebek",
+    "harga_otr": 6500000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 54.0,
+    "kapasitas_tangki_l": 3.7,
+    "berat_kg": 102,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 7.0,
+    "transmisi": "Manual 4-Percepatan Semi Otomatis",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "keluarga",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Mesin 125cc Halus",
+      "Speedometer Digital Pertama di Masanya",
+      "Jok Lebar Nyaman",
+      "Perawatan Ekonomis"
+    ],
+    "deskripsi": "Bebek klasik 125cc generasi awal pelopor mesin 125cc Honda di Indonesia yang terkenal halus, irit bahan bakar, dan bandel untuk kerja harian."
+  },
+  {
+    "id": "honda-blade-125-fi",
+    "nama": "Honda Blade 125 FI",
+    "merek": "Honda",
+    "tipe": "Bebek",
+    "harga_otr": 9500000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 56.0,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 106,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 7.3,
+    "transmisi": "Manual 4-Percepatan Semi Otomatis",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "anak muda",
+      "murah"
+    ],
+    "fitur": [
+      "Injeksi PGM-FI 125cc",
+      "Desain Sporty Repsol",
+      "Cakram Ganda",
+      "Handling Lincah"
+    ],
+    "deskripsi": "Motor bebek sporty 125cc injeksi dengan handling lincah, konsumsi BBM hemat, dan biaya operasional sangat rendah."
+  },
+  {
+    "id": "honda-megapro-primus",
+    "nama": "Honda New MegaPro FI",
+    "merek": "Honda",
+    "tipe": "Sport",
+    "harga_otr": 10800000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 44.0,
+    "kapasitas_tangki_l": 12.3,
+    "berat_kg": 135,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "harian",
+      "touring",
+      "nyaman",
+      "irit",
+      "murah"
+    ],
+    "fitur": [
+      "Monoshock Empuk",
+      "Tangki 12.3L",
+      "Injeksi PGM-FI",
+      "Posisi Stang Tegak Nyaman"
+    ],
+    "deskripsi": "Motor sport naked touring keluaran lama favorit pekerja dan pengendara jarak jauh berkat jok lebar empuk, mesin 150cc bandel, dan harga bekas murah."
+  },
+  {
+    "id": "honda-tiger-revo",
+    "nama": "Honda Tiger Revo 200 (Tirev)",
+    "merek": "Honda",
+    "tipe": "Sport",
+    "harga_otr": 14500000,
+    "cc": 196,
+    "konsumsi_bbm_kml": 35.0,
+    "kapasitas_tangki_l": 13.2,
+    "berat_kg": 138,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "touring",
+      "retro",
+      "nyaman",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Mesin 200cc 6-Percepatan",
+      "Tangki Besar 13.2L",
+      "Lampu Asimetris Ikonik",
+      "Legenda Cruiser Indonesia"
+    ],
+    "deskripsi": "Ikon motor sport touring 200cc Indonesia yang legendaris dengan torsi kuat, posisi berkendara gagah nyaman lintas kota, dan komunitas luas."
+  },
+  {
+    "id": "honda-astrea-grand",
+    "nama": "Honda Astrea Grand / Legenda",
+    "merek": "Honda",
+    "tipe": "Bebek",
+    "harga_otr": 7200000,
+    "cc": 97,
+    "konsumsi_bbm_kml": 65.0,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 93,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 4.0,
+    "transmisi": "Manual 4-Percepatan Semi Otomatis",
+    "kebutuhan": [
+      "retro",
+      "irit",
+      "harian",
+      "murah",
+      "stylish"
+    ],
+    "fitur": [
+      "Mesin 97cc Super Irit",
+      "Desain Klasik 90-an Kolektor",
+      "Bobot Ringan",
+      "Sangat Mudah Dirawat"
+    ],
+    "deskripsi": "Motor bebek lawas paling ikonik di Indonesia dengan konsumsi bensin sangat irit dan kini banyak diburu penggemar motor klasik retro."
+  },
+  {
+    "id": "yamaha-mio-sporty",
+    "nama": "Yamaha Mio Sporty / Smile (Karbu)",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 7200000,
+    "cc": 113,
+    "konsumsi_bbm_kml": 42.0,
+    "kapasitas_tangki_l": 3.7,
+    "berat_kg": 92,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 8.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "murah",
+      "pemula",
+      "anak muda",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Bodi Ramping Sangat Lincah",
+      "Karburator Mudah Dimodifikasi",
+      "Bobot Ringan 92kg",
+      "Suku Cadang Melimpah"
+    ],
+    "deskripsi": "Skutik keluaran lama paling ikonik yang mempopulerkan motor matik di Indonesia, sangat ringan, gesit di gang sempit, dan mudah perawatannya."
+  },
+  {
+    "id": "yamaha-mio-soul-gt-125",
+    "nama": "Yamaha Mio Soul GT 125 Blue Core",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 10500000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 48.0,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 96,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 14.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Mesin Blue Core 125cc",
+      "Lampu Depan LED Gagah",
+      "Bagasi 14L",
+      "Eco Indicator"
+    ],
+    "deskripsi": "Skutik 125cc bertampilan gagah maskulin dengan teknologi Blue Core hemat bensin, bagasi 14 liter, dan harga bekas terjangkau."
+  },
+  {
+    "id": "yamaha-mio-j",
+    "nama": "Yamaha Mio J Teen FI",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 7500000,
+    "cc": 113,
+    "konsumsi_bbm_kml": 50.0,
+    "kapasitas_tangki_l": 4.8,
+    "berat_kg": 92,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 10.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "pemula",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Injeksi YMJET-FI",
+      "DiASil Cylinder & Forged Piston",
+      "Tangki 4.8L",
+      "Bobot Ringan"
+    ],
+    "deskripsi": "Generasi awal Mio injeksi yang terkenal lebih irit 30 persen dibanding karbu, bobot ringan, dan sangat ramah kantong untuk harian."
+  },
+  {
+    "id": "yamaha-xeon-rc-125",
+    "nama": "Yamaha Xeon RC 125",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 8500000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 44.0,
+    "kapasitas_tangki_l": 3.8,
+    "berat_kg": 101,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 12.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "kencang",
+      "murah",
+      "anak muda"
+    ],
+    "fitur": [
+      "Mesin 125cc Liquid Cooled",
+      "Injeksi YMJET-FI",
+      "Smart Lock System",
+      "Tarikan Responsif"
+    ],
+    "deskripsi": "Skutik keluaran lama 125cc berpendingin cairan yang terkenal punya akselerasi gesit, rangka stabil, dan harga bekas ekonomis."
+  },
+  {
+    "id": "yamaha-nmax-155-old",
+    "nama": "Yamaha NMAX 155 Old Gen 1 (2015-2019)",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 19500000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 42.0,
+    "kapasitas_tangki_l": 6.6,
+    "berat_kg": 127,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 24.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "touring",
+      "nyaman",
+      "bagasi luas",
+      "ojol"
+    ],
+    "fitur": [
+      "Mesin 155cc VVA",
+      "Dual Disc Brake ABS",
+      "Bagasi 24L Muat Helm",
+      "Posisi Kaki Selonjoran"
+    ],
+    "deskripsi": "Pelopor skutik maxi 155cc paling fenomenal di Indonesia yang tetap sangat diminati di pasar bekas karena nyaman touring, bertenaga, dan lega."
+  },
+  {
+    "id": "yamaha-aerox-155-old",
+    "nama": "Yamaha Aerox 155 Old Gen 1 (2017-2020)",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 18500000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 42.0,
+    "kapasitas_tangki_l": 4.6,
+    "berat_kg": 118,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 25.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "stylish",
+      "bagasi luas",
+      "harian"
+    ],
+    "fitur": [
+      "Mesin 155cc VVA",
+      "Smart Key Keyless (Varian S)",
+      "Bagasi Jumbo 25L",
+      "Ban Lebar Sporty"
+    ],
+    "deskripsi": "Generasi pertama Aerox 155 yang menjadi favorit anak muda Indonesia berkat desain sporty tajam, tarikan kencang, dan bagasi besar 25 liter."
+  },
+  {
+    "id": "yamaha-lexi-125-old",
+    "nama": "Yamaha Lexi 125 VVA (Gen 1)",
+    "merek": "Yamaha",
+    "tipe": "Matic",
+    "harga_otr": 15500000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 45.0,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 112,
+    "rem_abs": false,
+    "keyless": true,
+    "bagasi_liter": 12.8,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "nyaman",
+      "ojol",
+      "keluarga",
+      "murah"
+    ],
+    "fitur": [
+      "Mesin 125cc VVA Liquid Cooled",
+      "Dek Rata Super Lega",
+      "Jok Panjang Empuk",
+      "Smart Key (Tipe S)"
+    ],
+    "deskripsi": "Skutik maxi entry-level keluaran lama dengan dek rata sangat lega untuk galon atau barang kurir, nyaman dipakai ojol dan keluarga."
+  },
+  {
+    "id": "yamaha-jupiter-mx-135",
+    "nama": "Yamaha Jupiter MX 135 LC",
+    "merek": "Yamaha",
+    "tipe": "Bebek",
+    "harga_otr": 9800000,
+    "cc": 135,
+    "konsumsi_bbm_kml": 43.0,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 109,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "harian",
+      "anak muda",
+      "murah"
+    ],
+    "fitur": [
+      "Mesin 135cc Liquid Cooled",
+      "Monoshock Stabil",
+      "Kopling Manual 5-Speed",
+      "Cakram Ganda"
+    ],
+    "deskripsi": "Motor bebek sport legendaris 135cc berpendingin radiator dengan monoshock dan kopling manual yang sangat digemari anak muda Indonesia."
+  },
+  {
+    "id": "yamaha-jupiter-z-burhan",
+    "nama": "Yamaha Jupiter Z Burhan (2006-2009)",
+    "merek": "Yamaha",
+    "tipe": "Bebek",
+    "harga_otr": 8000000,
+    "cc": 110,
+    "konsumsi_bbm_kml": 50.0,
+    "kapasitas_tangki_l": 4.2,
+    "berat_kg": 98,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 6.0,
+    "transmisi": "Manual 4-Percepatan Semi Otomatis",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "anak muda",
+      "retro"
+    ],
+    "fitur": [
+      "Desain Lampu Burung Hantu Ikonik",
+      "Mesin Bandel Kencang di Kelasnya",
+      "Handling Lincah"
+    ],
+    "deskripsi": "Generasi Jupiter Z paling dicari kolektor dan pengguna harian Indonesia berkat desain lampu khas burung hantu dan ketangguhan mesinnya."
+  },
+  {
+    "id": "yamaha-rx-king-135",
+    "nama": "Yamaha RX-King 135 (2-Tak)",
+    "merek": "Yamaha",
+    "tipe": "Sport",
+    "harga_otr": 24000000,
+    "cc": 132,
+    "konsumsi_bbm_kml": 24.0,
+    "kapasitas_tangki_l": 9.5,
+    "berat_kg": 100,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "retro",
+      "kencang",
+      "stylish",
+      "anak muda"
+    ],
+    "fitur": [
+      "Mesin 2-Tak 132cc YCLS",
+      "Akselerasi Spontan Legendaris",
+      "Bobot Ringan 100kg",
+      "Ikon Kolektor Indonesia"
+    ],
+    "deskripsi": "Raja jalanan legendaris bermesin 2-tak 132cc yang memiliki akselerasi legendaris, suara knalpot khas, dan nilai koleksi tinggi di Indonesia."
+  },
+  {
+    "id": "yamaha-scorpio-z-225",
+    "nama": "Yamaha Scorpio Z 225",
+    "merek": "Yamaha",
+    "tipe": "Sport",
+    "harga_otr": 13500000,
+    "cc": 223,
+    "konsumsi_bbm_kml": 33.0,
+    "kapasitas_tangki_l": 13.0,
+    "berat_kg": 141,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "touring",
+      "kencang",
+      "retro",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Mesin 223cc Torsi Kuat",
+      "Monocross Suspension",
+      "Tangki 13L",
+      "Bahan Custom Japstyle Favorit"
+    ],
+    "deskripsi": "Motor sport naked 225cc keluaran lama bertenaga besar yang terkenal tangguh di tanjakan touring dan favorit basis motor custom klasik."
+  },
+  {
+    "id": "yamaha-byson-150",
+    "nama": "Yamaha Byson 150",
+    "merek": "Yamaha",
+    "tipe": "Sport",
+    "harga_otr": 9500000,
+    "cc": 153,
+    "konsumsi_bbm_kml": 41.0,
+    "kapasitas_tangki_l": 12.0,
+    "berat_kg": 137,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "harian",
+      "nyaman",
+      "murah",
+      "touring"
+    ],
+    "fitur": [
+      "Sok Depan Besar 41mm",
+      "Tangki Kekar Berotot",
+      "Stang Lebar Nyaman",
+      "Ban Lebar"
+    ],
+    "deskripsi": "Streetfighter keluaran lama bertampilan kekar layaknya moge dengan sok depan besar 41mm dan posisi riding santai untuk harian."
+  },
+  {
+    "id": "yamaha-vixion-nvl",
+    "nama": "Yamaha New Vixion Lightning (NVL)",
+    "merek": "Yamaha",
+    "tipe": "Sport",
+    "harga_otr": 11500000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 42.0,
+    "kapasitas_tangki_l": 12.0,
+    "berat_kg": 129,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "touring",
+      "nyaman",
+      "murah"
+    ],
+    "fitur": [
+      "Rangka Deltabox",
+      "Injeksi FI Liquid Cooled",
+      "Cakram Ganda",
+      "Suku Cadang Murah"
+    ],
+    "deskripsi": "Varian Vixion keluaran lama paling populer di Indonesia yang memadukan rangka Deltabox stabil, irit BBM, dan kenyamanan harian."
+  },
+  {
+    "id": "suzuki-satria-fu-150-karbu",
+    "nama": "Suzuki Satria FU 150 Karbu",
+    "merek": "Suzuki",
+    "tipe": "Bebek",
+    "harga_otr": 10500000,
+    "cc": 147,
+    "konsumsi_bbm_kml": 36.0,
+    "kapasitas_tangki_l": 4.9,
+    "berat_kg": 107,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "murah",
+      "stylish"
+    ],
+    "fitur": [
+      "Mesin DOHC 150cc Oil Cooled",
+      "Karburator Responsif",
+      "Bobot Ringan 107kg",
+      "Cakram Ganda"
+    ],
+    "deskripsi": "Ikon motor ayam jago keluaran lama paling fenomenal di kalangan anak muda Indonesia dengan performa DOHC 150cc yang ringan dan cepat."
+  },
+  {
+    "id": "suzuki-shogun-125-sp",
+    "nama": "Suzuki Shogun 125 SP",
+    "merek": "Suzuki",
+    "tipe": "Bebek",
+    "harga_otr": 7800000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 50.0,
+    "kapasitas_tangki_l": 4.3,
+    "berat_kg": 103,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 7.0,
+    "transmisi": "Manual 4-Percepatan Kopling",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "kencang"
+    ],
+    "fitur": [
+      "Kopling Manual Sporty",
+      "Rem Cakram Depan Belakang",
+      "Mesin 125cc Halus Bandel",
+      "Stabil di Kecepatan Tinggi"
+    ],
+    "deskripsi": "Motor bebek kopling manual keluaran lama andalan Suzuki Indonesia yang terkenal mesinnya halus, bertenaga, dan dilengkapi rem cakram ganda."
+  },
+  {
+    "id": "suzuki-skywave-125",
+    "nama": "Suzuki Skywave 125",
+    "merek": "Suzuki",
+    "tipe": "Matic",
+    "harga_otr": 7500000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 42.0,
+    "kapasitas_tangki_l": 4.7,
+    "berat_kg": 113,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 17.7,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "nyaman",
+      "bagasi luas",
+      "murah",
+      "touring"
+    ],
+    "fitur": [
+      "Dual Shock Belakang Empuk",
+      "Velg 16 Inci Stabil",
+      "Bagasi Jumbo 17.7L Muat Helm",
+      "Mesin 125cc SCEM"
+    ],
+    "deskripsi": "Skutik bongsor keluaran lama legendaris dengan velg 16 inci dan suspensi ganda super nyaman melewati jalan rusak serta bagasi luas."
+  },
+  {
+    "id": "suzuki-spin-125",
+    "nama": "Suzuki Spin 125",
+    "merek": "Suzuki",
+    "tipe": "Matic",
+    "harga_otr": 6000000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 43.0,
+    "kapasitas_tangki_l": 4.7,
+    "berat_kg": 93,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 10.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "murah",
+      "pemula",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Mesin 125cc Kompak",
+      "Bobot Ringan 93kg",
+      "Tarikan Bawah Kuat",
+      "Harga Bekas Sangat Murah"
+    ],
+    "deskripsi": "Skutik 125cc bertubuh ramping keluaran lama yang ringan dikendarai di perkotaan padat dengan harga bekas sangat terjangkau."
+  },
+  {
+    "id": "suzuki-skydrive-125",
+    "nama": "Suzuki Skydrive 125",
+    "merek": "Suzuki",
+    "tipe": "Matic",
+    "harga_otr": 6800000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 43.0,
+    "kapasitas_tangki_l": 3.9,
+    "berat_kg": 108,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 11.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "murah",
+      "anak muda",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Desain Sporty Tajam",
+      "Mesin 125cc SCEM",
+      "Bodi Kokoh",
+      "Handling Stabil"
+    ],
+    "deskripsi": "Skutik 125cc bergaya sporty keluaran lama dari Suzuki Indonesia yang kokoh, lincah, dan ekonomis untuk aktivitas sehari-hari."
+  },
+  {
+    "id": "suzuki-hayate-125",
+    "nama": "Suzuki Hayate 125",
+    "merek": "Suzuki",
+    "tipe": "Matic",
+    "harga_otr": 8200000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 43.0,
+    "kapasitas_tangki_l": 4.7,
+    "berat_kg": 114,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 17.7,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "nyaman",
+      "bagasi luas",
+      "murah",
+      "keluarga"
+    ],
+    "fitur": [
+      "Dual Shock Empuk",
+      "Bagasi 17.7L Muat Helm",
+      "Velg 16 Inci",
+      "Lampu Ganda Terang"
+    ],
+    "deskripsi": "Penerus Skywave dengan desain lebih elegan, suspensi belakang ganda nyaman untuk boncengan, dan bagasi besar 17.7 liter."
+  },
+  {
+    "id": "suzuki-thunder-125",
+    "nama": "Suzuki Thunder 125",
+    "merek": "Suzuki",
+    "tipe": "Sport",
+    "harga_otr": 7500000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 45.0,
+    "kapasitas_tangki_l": 14.0,
+    "berat_kg": 130,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "touring"
+    ],
+    "fitur": [
+      "Tangki Super Besar 14L",
+      "Dual Shock Belakang",
+      "Mesin 125cc Irit",
+      "Favorit Modifikasi Klasik"
+    ],
+    "deskripsi": "Motor sport naked 125cc keluaran lama paling ikonik dengan kapasitas tangki bensin raksasa 14 liter yang irit untuk jarak jauh."
+  },
+  {
+    "id": "suzuki-inazuma-250",
+    "nama": "Suzuki Inazuma 250",
+    "merek": "Suzuki",
+    "tipe": "Sport",
+    "harga_otr": 26500000,
+    "cc": 248,
+    "konsumsi_bbm_kml": 29.0,
+    "kapasitas_tangki_l": 13.3,
+    "berat_kg": 182,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "touring",
+      "nyaman",
+      "harian",
+      "kencang"
+    ],
+    "fitur": [
+      "Mesin 2 Silinder Inline 250cc Halus",
+      "Knalpot Ganda Kiri-Kanan",
+      "Jok Super Empuk",
+      "Stabilitas Touring"
+    ],
+    "deskripsi": "Motor sport touring 250cc 2 silinder resmi Suzuki Indonesia yang terkenal paling empuk dan halus getarannya untuk perjalanan luar kota."
+  },
+  {
+    "id": "kawasaki-ninja-150-rr",
+    "nama": "Kawasaki Ninja 150 RR (2-Tak)",
+    "merek": "Kawasaki",
+    "tipe": "Sport",
+    "harga_otr": 29000000,
+    "cc": 148,
+    "konsumsi_bbm_kml": 25.0,
+    "kapasitas_tangki_l": 10.8,
+    "berat_kg": 134,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "retro",
+      "anak muda",
+      "stylish"
+    ],
+    "fitur": [
+      "Mesin 2-Tak 148cc Super KIPS 28.5 PS",
+      "Full Fairing Aerodinamis",
+      "HSAS",
+      "Ikon 2-Tak Kolektor Indonesia"
+    ],
+    "deskripsi": "Legenda sport full fairing 2-tak resmi Kawasaki Indonesia berteknologi Super KIPS yang tenaganya jauh melampaui motor 150cc 4-tak."
+  },
+  {
+    "id": "kawasaki-ninja-150-r",
+    "nama": "Kawasaki Ninja 150 R / SS (2-Tak)",
+    "merek": "Kawasaki",
+    "tipe": "Sport",
+    "harga_otr": 24500000,
+    "cc": 148,
+    "konsumsi_bbm_kml": 25.0,
+    "kapasitas_tangki_l": 10.8,
+    "berat_kg": 124,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "retro",
+      "anak muda"
+    ],
+    "fitur": [
+      "Mesin 2-Tak Super KIPS",
+      "Bobot Super Ringan 124kg",
+      "Lampu Bulat SS / Kotak R",
+      "Performa Spontan"
+    ],
+    "deskripsi": "Versi naked ringan dari Ninja 2-tak resmi KMI Indonesia yang terkenal sangat kencang, ramping, dan menjadi buruan kolektor."
+  },
+  {
+    "id": "kawasaki-ninja-250r-karbu",
+    "nama": "Kawasaki Ninja 250R Karbu (2008-2012)",
+    "merek": "Kawasaki",
+    "tipe": "Sport",
+    "harga_otr": 23000000,
+    "cc": 249,
+    "konsumsi_bbm_kml": 24.0,
+    "kapasitas_tangki_l": 17.0,
+    "berat_kg": 169,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "touring",
+      "anak muda",
+      "retro"
+    ],
+    "fitur": [
+      "Mesin 2 Silinder 250cc",
+      "Tangki Besar 17L",
+      "Pelopor Sport 250cc Indonesia",
+      "Suara 2 Silinder Merdu"
+    ],
+    "deskripsi": "Pelopor motor sport 250cc 2 silinder di Indonesia yang kini memiliki harga bekas terjangkau setara skutik baru namun tetap bergengsi."
+  },
+  {
+    "id": "kawasaki-ninja-250sl",
+    "nama": "Kawasaki Ninja 250SL (RR Mono)",
+    "merek": "Kawasaki",
+    "tipe": "Sport",
+    "harga_otr": 24000000,
+    "cc": 249,
+    "konsumsi_bbm_kml": 32.0,
+    "kapasitas_tangki_l": 11.0,
+    "berat_kg": 151,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "anak muda",
+      "harian"
+    ],
+    "fitur": [
+      "Mesin 250cc 1 Silinder DOHC 28 PS",
+      "Rangka Trellis Ramping",
+      "Bobot Ringan 151kg",
+      "Handling Lincah"
+    ],
+    "deskripsi": "Sportbike full fairing 250cc 1 silinder resmi Kawasaki Indonesia yang sangat ramping dan ringan untuk menembus kemacetan maupun cornering."
+  },
+  {
+    "id": "kawasaki-dtracker-150",
+    "nama": "Kawasaki D-Tracker 150 SE",
+    "merek": "Kawasaki",
+    "tipe": "Trail",
+    "harga_otr": 37300000,
+    "cc": 144,
+    "konsumsi_bbm_kml": 36.0,
+    "kapasitas_tangki_l": 6.9,
+    "berat_kg": 118,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "anak muda",
+      "harian",
+      "jalan rusak",
+      "stylish"
+    ],
+    "fitur": [
+      "Supermoto Velg 17 Inci",
+      "Upside Down 35mm",
+      "Hand Guard & Skid Plate",
+      "Posisi Duduk Gagah"
+    ],
+    "deskripsi": "Supermoto pabrikan paling populer resmi Kawasaki Indonesia bervelg 17 inci ban aspal yang lincah di perkotaan dan tangguh di jalan rusak."
+  },
+  {
+    "id": "kawasaki-z250-fi",
+    "nama": "Kawasaki Z250 FI (2 Silinder)",
+    "merek": "Kawasaki",
+    "tipe": "Sport",
+    "harga_otr": 29500000,
+    "cc": 249,
+    "konsumsi_bbm_kml": 26.0,
+    "kapasitas_tangki_l": 17.0,
+    "berat_kg": 168,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 6-Percepatan Kopling",
+    "kebutuhan": [
+      "kencang",
+      "touring",
+      "nyaman",
+      "anak muda"
+    ],
+    "fitur": [
+      "Mesin 2 Silinder 250cc Injeksi",
+      "Desain Sugomi Streetfighter",
+      "Tangki Besar 17L",
+      "Stang Lebar"
+    ],
+    "deskripsi": "Versi naked streetfighter dari Ninja 250 FI resmi KMI Indonesia yang nyaman untuk harian maupun touring berkat stang lebar dan tangki 17 liter."
+  },
+  {
+    "id": "vespa-px-150",
+    "nama": "Vespa PX 150 (Klasik 2-Tak)",
+    "merek": "Vespa",
+    "tipe": "Matic",
+    "harga_otr": 28000000,
+    "cc": 150,
+    "konsumsi_bbm_kml": 32.0,
+    "kapasitas_tangki_l": 8.0,
+    "berat_kg": 112,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 10.0,
+    "transmisi": "Manual 4-Percepatan Tangan",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "harian",
+      "touring"
+    ],
+    "fitur": [
+      "Bodi Baja Klasik Penuh",
+      "Transmisi Gigi Tangan 4-Speed",
+      "Ban Serep Samping",
+      "Ikon Vespa Klasik Indonesia"
+    ],
+    "deskripsi": "Vespa klasik keluaran lama paling legendaris di Indonesia dengan transmisi tangan 4 percepatan, ban serep bawaan, dan pesona vintage tak lekang waktu."
+  },
+  {
+    "id": "vespa-s-125-iget",
+    "nama": "Vespa S 125 i-get",
+    "merek": "Vespa",
+    "tipe": "Matic",
+    "harga_otr": 45500000,
+    "cc": 125,
+    "konsumsi_bbm_kml": 42.0,
+    "kapasitas_tangki_l": 7.0,
+    "berat_kg": 115,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 15.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "retro",
+      "stylish",
+      "anak muda",
+      "premium",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Lampu Kotak Sporty Klasik",
+      "Bodi Baja Monokok",
+      "Mesin i-get 125cc Halus",
+      "Immobilizer"
+    ],
+    "deskripsi": "Varian Vespa 125cc resmi Piaggio Indonesia berlampu kotak maskulin dengan bodi ramping dan harga paling terjangkau di jajaran Vespa modern."
+  },
+  {
+    "id": "piaggio-liberty-s-150",
+    "nama": "Piaggio Liberty S 150 i-get ABS",
+    "merek": "Piaggio",
+    "tipe": "Matic",
+    "harga_otr": 49500000,
+    "cc": 155,
+    "konsumsi_bbm_kml": 42.0,
+    "kapasitas_tangki_l": 6.0,
+    "berat_kg": 124,
+    "rem_abs": true,
+    "keyless": false,
+    "bagasi_liter": 17.0,
+    "transmisi": "Otomatis CVT",
+    "kebutuhan": [
+      "harian",
+      "nyaman",
+      "stylish",
+      "premium",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Roda Besar 16-14 Inci",
+      "ABS Depan",
+      "Mesin i-get 155cc",
+      "Lincah & Stabil"
+    ],
+    "deskripsi": "Skuter roda besar resmi Piaggio Indonesia yang ringan dan stabil di jalan kota bergelombang dengan pengereman ABS serta desain Eropa elegan."
+  },
+  {
+    "id": "tvs-xl100-heavy-duty",
+    "nama": "TVS XL100 Heavy Duty",
+    "merek": "TVS",
+    "tipe": "Bebek",
+    "harga_otr": 14720000,
+    "cc": 100,
+    "konsumsi_bbm_kml": 67.0,
+    "kapasitas_tangki_l": 4.0,
+    "berat_kg": 89,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Otomatis Sentrifugal",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "murah",
+      "ojol",
+      "jalan rusak"
+    ],
+    "fitur": [
+      "Jok Belakang Lepas Pasang Kargo",
+      "Dek Depan Super Luas",
+      "Super Irit 67 km/L",
+      "Daya Angkut 130kg"
+    ],
+    "deskripsi": "Motor niaga serba guna resmi TVS Indonesia berharga dibawah 15 juta dengan konsumsi bensin 67 km/L dan rak kargo belakang kokoh untuk usaha harian."
+  },
+  {
+    "id": "gesits-raya-e",
+    "nama": "Gesits Raya E",
+    "merek": "Gesits",
+    "tipe": "Listrik",
+    "harga_otr": 24990000,
+    "cc": 0,
+    "konsumsi_bbm_kml": 99.0,
+    "kapasitas_tangki_l": 0.0,
+    "berat_kg": 90,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 12.0,
+    "transmisi": "Otomatis Listrik",
+    "kebutuhan": [
+      "harian",
+      "irit",
+      "ramah lingkungan",
+      "murah",
+      "perkotaan"
+    ],
+    "fitur": [
+      "Setang Telanjang",
+      "3 Mode Berkendara",
+      "Rem Cakram Ganda",
+      "Bobot Ringan 90kg",
+      "Produk Nasional WIKA"
+    ],
+    "deskripsi": "Varian resmi ekonomis dari seri Gesits Raya buatan Indonesia dengan bobot ringan 90 kg, nol emisi, dan cocok untuk perjalanan kampus atau kantor."
+  },
+  {
+    "id": "viar-cross-x-200-gt",
+    "nama": "Viar Cross X 200 GT",
+    "merek": "Viar",
+    "tipe": "Trail",
+    "harga_otr": 25500000,
+    "cc": 200,
+    "konsumsi_bbm_kml": 35.0,
+    "kapasitas_tangki_l": 6.5,
+    "berat_kg": 118,
+    "rem_abs": false,
+    "keyless": false,
+    "bagasi_liter": 0.0,
+    "transmisi": "Manual 5-Percepatan Kopling",
+    "kebutuhan": [
+      "offroad",
+      "jalan rusak",
+      "murah",
+      "petualang"
+    ],
+    "fitur": [
+      "Mesin 200cc Torsi Kuat",
+      "Upside Down",
+      "Velg 21-18 Inci",
+      "Trail 200cc Paling Terjangkau"
+    ],
+    "deskripsi": "Motor trail 200cc resmi Viar Indonesia berharga paling ekonomis dibawah 26 juta, bertenaga kuat di tanjakan tanah dan jalur kebun."
+  }
+]

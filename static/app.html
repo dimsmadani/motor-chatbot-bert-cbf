@@ -1,0 +1,2145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MotoRec: Pencarian Sepeda Motor IndoBERT &amp; CBF</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Graphite neutral ramp (Light) */
+      --bg-page: #fafafa;
+      --bg-sidebar: #f4f4f5;
+      --bg-card: #ffffff;
+      --bg-raised: #f4f4f5;
+      --bg-hover: #ececee;
+
+      /* Hairlines (primary text at 8% / 14%) */
+      --border: rgba(23, 23, 23, 0.08);
+      --border-strong: rgba(23, 23, 23, 0.14);
+
+      /* Three text roles (WCAG AA verified >= 5.2:1 on #f4f4f5 and #ffffff) */
+      --text-primary: #171717;
+      --text-secondary: #525252;
+      --text-muted: #666666;
+
+      /* Single automotive vermilion accent (contrast 5.66:1 on white) */
+      --accent: #c8231c;
+      --accent-hover: #a81c16;
+      --accent-tint: rgba(200, 35, 28, 0.08);
+
+      /* Toned semantic (WCAG AA verified >= 5.0:1 on white) */
+      --positive: #15803d;
+      --negative: #dc2626;
+
+      /* Type */
+      --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+      /* Radii (nested scale) */
+      --r-panel: 16px;
+      --r-card: 12px;
+      --r-control: 8px;
+      --r-tag: 6px;
+
+      /* Depth */
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+
+      /* Motion */
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      height: 100%;
+      background: var(--bg-page);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 20px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+    a[href], button:not(:disabled), select:not(:disabled), label[for] { cursor: pointer; }
+    button:disabled, input:disabled, select:disabled { cursor: not-allowed; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+    .field-group { display: flex; flex-direction: column; gap: 4px; }
+    .field-label { font-size: 12px; font-weight: 500; color: var(--text-secondary); }
+    .form-err { font-size: 12px; color: var(--negative); }
+    .state-card {
+      background: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--r-card);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      color: var(--text-secondary);
+    }
+    .sidebar-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(23, 23, 23, 0.32);
+      z-index: 30;
+    }
+    .sidebar-backdrop.open { display: block; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: 2px solid rgba(200, 35, 28, 0.35);
+      outline-offset: 2px;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+    .num {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Icons: uniform 16px stroke 1.5 */
+    .ico {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* App Shell */
+    .app-shell {
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      background: var(--bg-sidebar);
+      border-right: 1px solid var(--border);
+      padding: 20px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0 8px 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand-glyph {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: var(--text-primary);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .brand-name {
+      font-size: 16px;
+      line-height: 1;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .brand-sub {
+      font-size: 12px;
+      line-height: 16px;
+      color: var(--text-muted);
+    }
+
+    .nav-section-label {
+      font-size: 12px;
+      line-height: 16px;
+      font-weight: 500;
+      color: var(--text-muted);
+      padding: 24px 8px 8px;
+    }
+
+    .nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .nav-item {
+      height: 36px;
+      padding: 0 8px;
+      border: 1px solid transparent;
+      border-radius: var(--r-control);
+      background: transparent;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      text-align: left;
+      font-size: 14px;
+      font-weight: 400;
+      transition: background-color 140ms var(--ease), color 140ms var(--ease), border-color 140ms var(--ease);
+    }
+    .nav-item:hover {
+      background: var(--bg-hover);
+      color: var(--text-primary);
+    }
+    .nav-item.active {
+      background: var(--bg-card);
+      border-color: var(--border);
+      color: var(--text-primary);
+      font-weight: 500;
+      box-shadow: var(--shadow-sm);
+    }
+    .nav-item.active .ico {
+      color: var(--accent);
+    }
+    .nav-count {
+      margin-left: auto;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Algorithm Mode Control in Sidebar */
+    .mode-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .mode-option {
+      padding: 8px 10px;
+      border: 1px solid transparent;
+      border-radius: var(--r-control);
+      background: transparent;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      transition: background-color 140ms var(--ease), border-color 140ms var(--ease);
+    }
+    .mode-option:hover {
+      background: var(--bg-hover);
+    }
+    .mode-option.active {
+      background: var(--bg-card);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-sm);
+    }
+    .mode-option-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+    .mode-radio {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      border: 1.5px solid var(--text-muted);
+    }
+    .mode-option.active .mode-radio {
+      border-color: var(--accent);
+      background: var(--accent);
+    }
+    .mode-option-desc {
+      font-size: 12px;
+      line-height: 16px;
+      color: var(--text-muted);
+    }
+
+    /* Sidebar Footer Telemetry */
+    .sidebar-footer {
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .engine-card {
+      padding: 12px;
+      border-radius: var(--r-control);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .engine-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+    .live-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--positive);
+      flex-shrink: 0;
+    }
+    .live-dot.warn { background: var(--negative); }
+    .engine-meta {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      line-height: 16px;
+      color: var(--text-muted);
+      overflow-wrap: break-word;
+    }
+
+    /* Main Content Shell */
+    .main-area {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+      background: var(--bg-page);
+    }
+
+    .topbar {
+      height: 56px;
+      padding: 0 24px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-card);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-shrink: 0;
+    }
+    .topbar-left {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      min-width: 0;
+    }
+    .page-heading {
+      font-size: 16px;
+      line-height: 20px;
+      font-weight: 500;
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+    .page-context {
+      font-size: 13px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 12px;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+    .telemetry-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .telemetry-item strong {
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      width: 36px;
+      height: 36px;
+      border-radius: var(--r-control);
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Panels */
+    .view-panel {
+      display: none;
+      flex: 1;
+      min-height: 0;
+    }
+    .view-panel.active {
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* VIEW 1: CHAT WORKBENCH */
+    .chat-workbench {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 320px;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .chat-column {
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      background: var(--bg-page);
+    }
+
+    .chat-stream {
+      flex: 1;
+      overflow-y: auto;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .msg-block {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: 920px;
+      width: 100%;
+      animation: msgEnter 260ms var(--ease) both;
+    }
+    @keyframes msgEnter {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .msg-block.user {
+      align-self: flex-end;
+      align-items: flex-end;
+    }
+    .msg-block.bot {
+      align-self: flex-start;
+      align-items: flex-start;
+    }
+
+    .msg-bubble-user {
+      background: var(--text-primary);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: var(--r-card);
+      border-bottom-right-radius: 4px;
+      font-size: 14px;
+      line-height: 20px;
+      max-width: 560px;
+    }
+
+    .msg-card-bot {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      padding: 20px;
+      width: 100%;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .bot-prose {
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--text-primary);
+      white-space: pre-line;
+      max-width: 68ch;
+    }
+    .bot-prose strong {
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .msg-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Spec-Sheet Recommendation Cards (Moment 1) */
+    .rec-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(264px, 1fr));
+      gap: 12px;
+    }
+    .spec-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: border-color 140ms var(--ease), background-color 140ms var(--ease);
+    }
+    .spec-card:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-card);
+    }
+    .spec-card.rank-1 {
+      border-color: rgba(200, 35, 28, 0.28);
+      background: var(--bg-card);
+    }
+
+    .spec-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .spec-rank {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+    .spec-card.rank-1 .spec-rank {
+      color: var(--accent);
+      font-weight: 500;
+    }
+    .spec-name {
+      font-size: 15px;
+      line-height: 20px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+    .spec-score {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-primary);
+      padding: 2px 8px;
+      border-radius: var(--r-tag);
+      background: var(--bg-raised);
+      border: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    .spec-card.rank-1 .spec-score {
+      background: var(--accent-tint);
+      border-color: rgba(200, 35, 28, 0.2);
+      color: var(--accent);
+    }
+
+    .spec-price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .spec-price {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+    .spec-type {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .spec-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .spec-metric {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .spec-metric-label {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+    .spec-metric-val {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .spec-features-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+    .quiet-tag {
+      font-size: 11px;
+      line-height: 16px;
+      padding: 2px 6px;
+      border-radius: var(--r-tag);
+      background: var(--bg-raised);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+
+    /* 3-Axis Telemetry Score Bars inside Card */
+    .score-axes {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 10px 12px;
+      border-radius: var(--r-control);
+      background: var(--bg-raised);
+    }
+    .axis-row {
+      display: grid;
+      grid-template-columns: 76px 1fr 34px;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      color: var(--text-secondary);
+    }
+    .axis-track {
+      height: 4px;
+      background: rgba(23, 23, 23, 0.08);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .axis-fill {
+      height: 100%;
+      background: var(--text-secondary);
+      border-radius: 2px;
+    }
+    .axis-fill.primary {
+      background: var(--accent);
+    }
+    .axis-val {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+      color: var(--text-primary);
+    }
+
+    .reason-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 12px;
+      line-height: 18px;
+      color: var(--text-secondary);
+    }
+    .reason-list li {
+      position: relative;
+      padding-left: 12px;
+    }
+    .reason-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--text-muted);
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 4px;
+    }
+
+    /* Buttons */
+    .btn {
+      height: 36px;
+      padding: 0 16px;
+      border-radius: var(--r-control);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1px solid transparent;
+      transition: background-color 140ms var(--ease), border-color 140ms var(--ease), color 140ms var(--ease), transform 120ms var(--ease);
+    }
+    .btn:active:not(:disabled) { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      background: var(--bg-raised);
+    }
+
+    .btn-sm {
+      height: 32px;
+      padding: 0 12px;
+      font-size: 12px;
+      border-radius: var(--r-tag);
+    }
+
+    /* Comparison Table */
+    .table-box {
+      border: 1px solid var(--border);
+      border-radius: var(--r-control);
+      overflow-x: auto;
+      background: var(--bg-card);
+    }
+    table.clean-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    table.clean-table th,
+    table.clean-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    table.clean-table tr:last-child td {
+      border-bottom: none;
+    }
+    table.clean-table thead th {
+      background: var(--bg-raised);
+      color: var(--text-secondary);
+      font-weight: 500;
+      font-size: 12px;
+    }
+    table.clean-table tbody tr {
+      transition: background-color 120ms var(--ease);
+    }
+    table.clean-table tbody tr:hover {
+      background: var(--bg-page);
+    }
+    table.clean-table td.num-col,
+    table.clean-table th.num-col {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+    table.clean-table.compact th,
+    table.clean-table.compact td {
+      padding: 8px 8px;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+    .val-win {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /* UAT Feedback Bar */
+    .feedback-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .rating-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .rate-btn {
+      height: 28px;
+      padding: 0 8px;
+      border: 1px solid var(--border);
+      border-radius: var(--r-tag);
+      background: var(--bg-page);
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      cursor: pointer;
+      transition: background-color 140ms var(--ease), border-color 140ms var(--ease), color 140ms var(--ease);
+    }
+    .rate-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+    .rate-btn.selected {
+      background: var(--text-primary);
+      border-color: var(--text-primary);
+      color: #ffffff;
+    }
+    .rate-btn .ico {
+      width: 12px;
+      height: 12px;
+    }
+
+    /* Composer Area */
+    .composer-wrap {
+      border-top: 1px solid var(--border);
+      background: var(--bg-card);
+      padding: 12px 24px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .prompt-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .prompt-btn {
+      height: 28px;
+      padding: 0 10px;
+      border-radius: var(--r-tag);
+      border: 1px solid var(--border);
+      background: var(--bg-page);
+      color: var(--text-secondary);
+      font-size: 12px;
+      cursor: pointer;
+      transition: background-color 140ms var(--ease), border-color 140ms var(--ease), color 140ms var(--ease);
+    }
+    .prompt-btn:hover {
+      background: var(--bg-raised);
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+
+    .composer-form {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .input-shell {
+      flex: 1;
+      height: 40px;
+      padding: 0 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--r-control);
+      background: var(--bg-page);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: border-color 140ms var(--ease), background-color 140ms var(--ease);
+    }
+    .input-shell:focus-within {
+      border-color: var(--text-primary);
+      background: var(--bg-card);
+    }
+    .input-shell input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      outline: none;
+      font-size: 14px;
+      color: var(--text-primary);
+    }
+    .input-shell input::placeholder {
+      color: var(--text-muted);
+    }
+    .keycap {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      line-height: 16px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    /* Right Pipeline Inspector Panel */
+    .inspector-pane {
+      border-left: 1px solid var(--border);
+      background: var(--bg-card);
+      padding: 20px 16px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .insp-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .insp-title {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+    .insp-latency {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .insp-block {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .insp-label {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+    .intent-readout {
+      padding: 10px 12px;
+      border-radius: var(--r-control);
+      background: var(--bg-raised);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .intent-name {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+    .intent-conf {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--accent);
+    }
+    .prob-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .prob-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .prob-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+    .prob-track {
+      height: 4px;
+      border-radius: 2px;
+      background: var(--bg-raised);
+      overflow: hidden;
+    }
+    .prob-fill {
+      height: 100%;
+      background: var(--text-primary);
+      border-radius: 2px;
+    }
+    .prob-row:first-child .prob-fill {
+      background: var(--accent);
+    }
+
+    .slot-table {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--border);
+      border-radius: var(--r-control);
+      overflow: hidden;
+    }
+    .slot-row {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 8px;
+      padding: 8px 10px;
+      font-size: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .slot-row:last-child { border-bottom: none; }
+    .slot-key { color: var(--text-muted); }
+    .slot-val { color: var(--text-primary); font-weight: 500; text-align: right; }
+
+    .quiet-note {
+      font-size: 12px;
+      line-height: 18px;
+      color: var(--text-muted);
+    }
+
+    /* SCROLLABLE PAGES (CATALOG & EVAL) */
+    .scroll-page {
+      flex: 1;
+      overflow-y: auto;
+      padding: 24px;
+    }
+    .page-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* Filter Bar */
+    .filter-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      padding: 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+    }
+    .field-input, .field-select {
+      height: 36px;
+      padding: 0 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--r-control);
+      background: var(--bg-page);
+      font-size: 13px;
+      color: var(--text-primary);
+    }
+    .field-input { min-width: 240px; }
+    .filter-count {
+      margin-left: auto;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(292px, 1fr));
+      gap: 16px;
+    }
+    .catalog-desc {
+      font-size: 13px;
+      line-height: 20px;
+      color: var(--text-secondary);
+    }
+
+    /* VIEW 3: EVALUATION */
+    .eval-top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .eval-top h2 {
+      font-size: 20px;
+      line-height: 28px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+    .eval-top p {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    /* Stat Cards: numbers only, uniform height */
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .kpi-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: var(--shadow-sm);
+    }
+    .kpi-label {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .kpi-val {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 28px;
+      line-height: 32px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+    .kpi-val.accent { color: var(--accent); }
+    .kpi-delta {
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+    .kpi-delta.pos { color: var(--positive); }
+
+    /* Asymmetric Grid: Primary Benchmark Chart + Per-Class Table */
+    .eval-main-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+    .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .section-title {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+    .section-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .chart-legend {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .legend-swatch {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+    }
+
+    .chart-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    /* Responsive */
+    @media (max-width: 1120px) {
+      .chat-workbench { grid-template-columns: minmax(0, 1fr) 280px; }
+      .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .eval-main-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 880px) {
+      .app-shell { grid-template-columns: 1fr; }
+      .sidebar {
+        position: fixed;
+        inset: 0 auto 0 0;
+        width: 264px;
+        z-index: 40;
+        transform: translateX(-100%);
+        transition: transform 220ms var(--ease);
+      }
+      .sidebar.open { transform: translateX(0); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); }
+      .mobile-menu-btn { display: inline-flex; min-width: 44px; min-height: 44px; }
+      .chat-workbench { grid-template-columns: 1fr; }
+      .inspector-pane { display: none; }
+      .page-context { display: none; }
+      .topbar { padding: 0 12px; gap: 8px; }
+      .topbar-right .telemetry-item { display: none; }
+      .page-heading { font-size: 15px; overflow: hidden; text-overflow: ellipsis; }
+      .prompt-btn, .rate-btn, .btn-sm, .nav-item { min-height: 44px; }
+      .prompt-row, .rating-group { gap: 8px; }
+      .composer-wrap { padding: 12px 16px 16px; }
+      .chat-stream { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar-backdrop" id="sidebarBackdrop" onclick="closeSidebar()"></div>
+  <div class="app-shell">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-glyph" aria-hidden="true">
+          <svg class="ico" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 12l4-4"></path>
+            <path d="M7.5 16.5A6.5 6.5 0 0 1 12 6"></path>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">MotoRec</div>
+          <div class="brand-sub">IndoBERT &amp; CBF</div>
+        </div>
+      </div>
+
+      <div class="nav-section-label">Ruang kerja</div>
+      <nav class="nav-list" aria-label="Navigasi utama">
+        <button class="nav-item active" id="nav-chat" onclick="switchView('chat')">
+          <svg class="ico" viewBox="0 0 24 24">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span>Percakapan</span>
+        </button>
+        <button class="nav-item" id="nav-catalog" onclick="switchView('catalog')">
+          <svg class="ico" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+          </svg>
+          <span>Katalog motor</span>
+          <span class="nav-count" id="navMotorCount">200</span>
+        </button>
+        <button class="nav-item" id="nav-eval" onclick="switchView('eval')">
+          <svg class="ico" viewBox="0 0 24 24">
+            <path d="M3 3v18h18"></path>
+            <path d="M7 16v-5"></path>
+            <path d="M12 16V8"></path>
+            <path d="M17 16v-9"></path>
+          </svg>
+          <span>Evaluasi model</span>
+          <span class="nav-count">30</span>
+        </button>
+      </nav>
+
+      <div class="nav-section-label">Mesin rekomendasi</div>
+      <div class="mode-group" role="radiogroup" aria-label="Pilih metode rekomendasi">
+        <button class="mode-option active" id="modeBert" onclick="setMode('bert_cbf')">
+          <div class="mode-option-head">
+            <span>Hybrid BERT + CBF</span>
+            <span class="mode-radio"></span>
+          </div>
+          <div class="mode-option-desc">Semantik IndoBERT, fitur CBF, dan constraint harga/CC</div>
+        </button>
+        <button class="mode-option" id="modeTfidf" onclick="setMode('tfidf_cbf')">
+          <div class="mode-option-head">
+            <span>Baseline TF-IDF</span>
+            <span class="mode-radio"></span>
+          </div>
+          <div class="mode-option-desc">Cosine similarity teks murni untuk pembanding</div>
+        </button>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="engine-card">
+          <div class="engine-row" id="engineStatusTitle">
+            <span class="live-dot"></span>
+            <span>Memuat model</span>
+          </div>
+          <div class="engine-meta" id="engineModelMeta">Menghubungkan API...</div>
+        </div>
+        <div class="quiet-note" id="uatSidebarSummary">Log UAT sesi: belum ada penilaian</div>
+      </div>
+    </aside>
+
+    <!-- MAIN AREA -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobileMenuBtn" onclick="toggleSidebar()" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="sidebar">
+            <svg class="ico" viewBox="0 0 24 24">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+          <h1 class="page-heading" id="topbarTitle">Percakapan rekomendasi</h1>
+          <span class="page-context" id="topbarContext">Preferensi motor berbasis IndoBERT &amp; CBF</span>
+        </div>
+        <div class="topbar-right">
+          <div class="telemetry-item">
+            <span>Mode</span>
+            <strong id="topbarModeLabel">Hybrid BERT + CBF</strong>
+          </div>
+          <div class="telemetry-item">
+            <span>Latensi</span>
+            <strong class="mono" id="topbarLatency">0 ms</strong>
+          </div>
+          <a href="/" class="btn btn-secondary btn-sm" style="text-decoration:none;">Beranda</a>
+        </div>
+      </header>
+
+      <!-- VIEW 1: CHAT -->
+      <section class="view-panel active" id="view-chat">
+        <div class="chat-workbench">
+          <div class="chat-column">
+            <div class="chat-stream" id="chatMessages"></div>
+
+            <div class="composer-wrap">
+              <div class="prompt-row" aria-label="Contoh pertanyaan cepat">
+                <button class="prompt-btn" onclick="sendQuick('Cari motor matic irit budget dibawah 20 juta buat harian')">Matic irit &lt; 20 jt</button>
+                <button class="prompt-btn" onclick="sendQuick('Rekomendasi motor maxi matic nyaman touring ada ABS dan bagasi besar')">Maxi touring ABS</button>
+                <button class="prompt-btn" onclick="sendQuick('Butuh motor buat ojol hemat bensin dan dek rata dibawah 26 juta')">Ojol dek rata</button>
+                <button class="prompt-btn" onclick="sendQuick('Cari motor yang mirip dengan Honda Scoopy')">Mirip Scoopy</button>
+                <button class="prompt-btn" onclick="sendQuick('Bandingkan Honda PCX 160 vs Yamaha NMAX Turbo')">PCX 160 vs NMAX Turbo</button>
+                <button class="prompt-btn" onclick="sendQuick('Spesifikasi dan harga Honda CRF150L')">Spek CRF150L</button>
+                <button class="prompt-btn" onclick="sendQuick('Resep nasi goreng enak gimana?')">Uji out-of-scope</button>
+              </div>
+              <form class="composer-form" onsubmit="handleSubmit(event)" novalidate>
+                <label for="chatInput" class="sr-only">Preferensi sepeda motor</label>
+                <div class="input-shell">
+                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" style="color: var(--text-muted);">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                  <input id="chatInput" type="text" placeholder="Tulis preferensi motor, mis. matic 150cc keyless budget 30 juta" autocomplete="off" aria-describedby="chatInputErr" />
+                  <span class="keycap">Enter</span>
+                </div>
+                <button class="btn btn-primary" id="sendBtn" type="submit">Kirim</button>
+              </form>
+              <div class="form-err" id="chatInputErr" role="alert" hidden></div>
+            </div>
+          </div>
+
+          <aside class="inspector-pane" aria-label="Inspeksi pipeline NLU dan CBF">
+            <div class="insp-header">
+              <div class="insp-title">Pipeline NLU &amp; CBF</div>
+              <div class="insp-latency" id="inspLatency">0 ms</div>
+            </div>
+
+            <div class="insp-block">
+              <div class="insp-label">Klasifikasi intent (IndoBERT)</div>
+              <div id="inspIntent">
+                <div class="quiet-note">Kirim satu pertanyaan untuk memeriksa distribusi probabilitas intent dari model IndoBERT.</div>
+              </div>
+            </div>
+
+            <div class="insp-block">
+              <div class="insp-label">Ekstraksi slot preferensi</div>
+              <div id="inspSlots">
+                <div class="quiet-note">Belum ada entitas tipe, merek, budget, atau kapasitas mesin yang diekstrak.</div>
+              </div>
+            </div>
+
+            <div class="insp-block">
+              <div class="insp-label">Komposisi scoring aktif</div>
+              <div id="inspFormula" class="quiet-note">
+                Skor total menggabungkan kemiripan semantik IndoBERT (25%), kecocokan fitur CBF (30%), dan kepatuhan constraint harga/CC/tipe (45%).
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- VIEW 2: CATALOG -->
+      <section class="view-panel" id="view-catalog">
+        <div class="scroll-page">
+          <div class="page-inner">
+            <div class="filter-toolbar">
+              <div class="field-group">
+                <label class="field-label" for="catSearch">Cari model atau kebutuhan</label>
+                <input class="field-input" id="catSearch" type="text" placeholder="Mis. vario, touring, irit" oninput="loadCatalog()" />
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="catTipe">Tipe</label>
+                <select class="field-select" id="catTipe" onchange="loadCatalog()">
+                  <option value="Semua">Semua tipe</option>
+                  <option value="Matic">Matic</option>
+                  <option value="Sport">Sport</option>
+                  <option value="Bebek">Bebek</option>
+                  <option value="Trail">Trail</option>
+                  <option value="Listrik">Listrik</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="catMerek">Merek</label>
+                <select class="field-select" id="catMerek" onchange="loadCatalog()">
+                  <option value="Semua">Semua merek (19)</option>
+                  <option value="Honda">Honda</option>
+                  <option value="Yamaha">Yamaha</option>
+                  <option value="Suzuki">Suzuki</option>
+                  <option value="Kawasaki">Kawasaki</option>
+                  <option value="Vespa">Vespa</option>
+                  <option value="Piaggio">Piaggio</option>
+                  <option value="Aprilia">Aprilia</option>
+                  <option value="TVS">TVS</option>
+                  <option value="Polytron">Polytron</option>
+                  <option value="Alva">Alva</option>
+                  <option value="United">United</option>
+                  <option value="Gesits">Gesits</option>
+                  <option value="Yadea">Yadea</option>
+                  <option value="Volta">Volta</option>
+                  <option value="Viar">Viar</option>
+                  <option value="Benelli">Benelli</option>
+                  <option value="Royal Enfield">Royal Enfield</option>
+                  <option value="KTM">KTM</option>
+                  <option value="Kymco">Kymco</option>
+                </select>
+              </div>
+              <span class="filter-count" id="catCountInfo">200 unit</span>
+            </div>
+            <div class="catalog-grid" id="catalogGrid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 3: EVALUATION -->
+      <section class="view-panel" id="view-eval">
+        <div class="scroll-page">
+          <div class="page-inner">
+            <div class="eval-top">
+              <div>
+                <h2>Evaluasi kuantitatif NLU dan rekomendasi</h2>
+                <p>Stratified 5-Fold Cross Validation untuk klasifikasi intent IndoBERT serta perbandingan Top-5 ranking pada 30 skenario uji</p>
+              </div>
+              <button class="btn btn-secondary" id="runEvalBtn" onclick="loadEvaluation(true)">
+                <svg class="ico" viewBox="0 0 24 24">
+                  <path d="M21 12a9 9 0 1 1-2.64-6.36"></path>
+                  <polyline points="21 3 21 9 15 9"></polyline>
+                </svg>
+                <span>Hitung ulang</span>
+              </button>
+            </div>
+            <div id="evalContent">
+              <div class="section-card"><p class="quiet-note">Memuat hasil benchmark...</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    let currentMode = 'bert_cbf';
+    let evalLoaded = false;
+    let catalogLoaded = false;
+
+    const VIEW_META = {
+      chat: {
+        title: 'Percakapan rekomendasi',
+        context: 'Preferensi motor berbasis IndoBERT & CBF'
+      },
+      catalog: {
+        title: 'Katalog sepeda motor',
+        context: '200 varian spesifikasi pasar Indonesia'
+      },
+      eval: {
+        title: 'Evaluasi model',
+        context: 'Benchmark NLU IndoBERT dan Top-5 CBF'
+      }
+    };
+
+    function fmtRp(num) {
+      return 'Rp ' + Number(num).toLocaleString('id-ID');
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, m => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[m]));
+    }
+
+    function renderMarkdownLite(text) {
+      return escapeHtml(text)
+        .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+        .replace(/\*(.+?)\*/g, '$1');
+    }
+
+    function toggleSidebar() {
+      const sb = document.getElementById('sidebar');
+      const open = sb.classList.toggle('open');
+      document.getElementById('sidebarBackdrop').classList.toggle('open', open);
+      const btn = document.getElementById('mobileMenuBtn');
+      if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+
+    function closeSidebar() {
+      document.getElementById('sidebar').classList.remove('open');
+      document.getElementById('sidebarBackdrop').classList.remove('open');
+      const btn = document.getElementById('mobileMenuBtn');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeSidebar();
+    });
+
+    function setMode(mode) {
+      currentMode = mode;
+      document.getElementById('modeBert').classList.toggle('active', mode === 'bert_cbf');
+      document.getElementById('modeTfidf').classList.toggle('active', mode === 'tfidf_cbf');
+      document.getElementById('topbarModeLabel').textContent =
+        mode === 'bert_cbf' ? 'Hybrid BERT + CBF' : 'Baseline TF-IDF';
+      document.getElementById('inspFormula').textContent = mode === 'bert_cbf'
+        ? 'Skor total menggabungkan kemiripan semantik IndoBERT (25%), kecocokan fitur CBF (30%), dan kepatuhan constraint harga/CC/tipe (45%).'
+        : 'Baseline menghitung Cosine Similarity TF-IDF teks murni tanpa representasi IndoBERT dan tanpa filter constraint angka.';
+    }
+
+    function switchView(viewId) {
+      document.querySelectorAll('.view-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.nav-item').forEach(b => b.classList.remove('active'));
+      document.getElementById('view-' + viewId).classList.add('active');
+      document.getElementById('nav-' + viewId).classList.add('active');
+      document.getElementById('topbarTitle').textContent = VIEW_META[viewId].title;
+      document.getElementById('topbarContext').textContent = VIEW_META[viewId].context;
+      closeSidebar();
+
+      if (viewId === 'catalog' && !catalogLoaded) { loadCatalog(); catalogLoaded = true; }
+      if (viewId === 'eval' && !evalLoaded) { loadEvaluation(false); evalLoaded = true; }
+    }
+
+    async function checkHealth() {
+      try {
+        const res = await fetch('/api/health');
+        const d = await res.json();
+        const ok = d.backend_mode === 'indobert';
+        document.getElementById('navMotorCount').textContent = d.total_motors;
+        document.getElementById('engineStatusTitle').innerHTML = ok
+          ? `<span class="live-dot"></span><span>IndoBERT aktif</span>`
+          : `<span class="live-dot warn"></span><span>Mode fallback</span>`;
+        document.getElementById('engineModelMeta').innerHTML = ok
+          ? `${escapeHtml(d.model_name)}<br/>Device: ${escapeHtml(d.device.toUpperCase())}`
+          : 'TF-IDF fallback encoder';
+      } catch (e) {
+        document.getElementById('engineStatusTitle').innerHTML =
+          `<span class="live-dot warn"></span><span>Server terputus</span>`;
+        document.getElementById('engineModelMeta').textContent = 'Jalankan uvicorn di port 8000';
+      }
+    }
+
+    function appendUserMessage(text) {
+      const stream = document.getElementById('chatMessages');
+      const wrap = document.createElement('div');
+      wrap.className = 'msg-block user';
+      wrap.innerHTML = `<div class="msg-bubble-user">${escapeHtml(text)}</div>`;
+      stream.appendChild(wrap);
+      stream.scrollTop = stream.scrollHeight;
+    }
+
+    function appendBotMessage(innerHtml, metaHtml = '') {
+      const stream = document.getElementById('chatMessages');
+      const wrap = document.createElement('div');
+      wrap.className = 'msg-block bot';
+      wrap.innerHTML = `<div class="msg-card-bot">${innerHtml}</div>` +
+        (metaHtml ? `<div class="msg-meta">${metaHtml}</div>` : '');
+      stream.appendChild(wrap);
+      stream.scrollTop = stream.scrollHeight;
+    }
+
+    function buildMotorCardsHtml(recs, mode) {
+      if (!recs || !recs.length) return '';
+      const cards = recs.map((r, i) => {
+        const m = r.motor;
+        const rankNum = String(i + 1).padStart(2, '0');
+        const ccVal = m.cc > 0 ? `${m.cc} cc` : 'Listrik';
+        const bbmVal = m.cc > 0 ? `${m.konsumsi_bbm_kml} km/L` : 'EV';
+        const pct = Math.round(r.total_score * 100);
+        const reasons = (r.reasons || []).map(rs => `<li>${escapeHtml(rs)}</li>`).join('');
+
+        const tags = [];
+        if (m.rem_abs) tags.push('ABS');
+        if (m.keyless) tags.push('Keyless');
+        tags.push(m.transmisi);
+
+        const axesHtml = mode === 'bert_cbf'
+          ? `<div class="score-axes">
+               <div class="axis-row">
+                 <span>BERT sem</span>
+                 <div class="axis-track"><div class="axis-fill" style="width:${Math.round(r.bert_semantic_score * 100)}%"></div></div>
+                 <span class="axis-val">${Math.round(r.bert_semantic_score * 100)}%</span>
+               </div>
+               <div class="axis-row">
+                 <span>CBF fitur</span>
+                 <div class="axis-track"><div class="axis-fill" style="width:${Math.round(r.cbf_feature_score * 100)}%"></div></div>
+                 <span class="axis-val">${Math.round(r.cbf_feature_score * 100)}%</span>
+               </div>
+               <div class="axis-row">
+                 <span>Constraint</span>
+                 <div class="axis-track"><div class="axis-fill primary" style="width:${Math.round(r.constraint_score * 100)}%"></div></div>
+                 <span class="axis-val">${Math.round(r.constraint_score * 100)}%</span>
+               </div>
+             </div>`
+          : `<div class="score-axes">
+               <div class="axis-row">
+                 <span>TF-IDF cos</span>
+                 <div class="axis-track"><div class="axis-fill primary" style="width:${Math.min(100, Math.round(r.total_score * 100))}%"></div></div>
+                 <span class="axis-val">${(r.total_score * 100).toFixed(1)}%</span>
+               </div>
+             </div>`;
+
+        return `
+          <article class="spec-card ${i === 0 ? 'rank-1' : ''}">
+            <div class="spec-head">
+              <div>
+                <div class="spec-rank">#${rankNum} · ${escapeHtml(m.merek)}</div>
+                <div class="spec-name">${escapeHtml(m.nama)}</div>
+              </div>
+              <div class="spec-score">${pct}%</div>
+            </div>
+            <div class="spec-price-row">
+              <div class="spec-price">${fmtRp(m.harga_otr)}</div>
+              <div class="spec-type">${escapeHtml(m.tipe)}</div>
+            </div>
+            <div class="spec-metrics">
+              <div class="spec-metric">
+                <span class="spec-metric-label">Mesin</span>
+                <span class="spec-metric-val">${ccVal}</span>
+              </div>
+              <div class="spec-metric">
+                <span class="spec-metric-label">Efisiensi</span>
+                <span class="spec-metric-val">${bbmVal}</span>
+              </div>
+              <div class="spec-metric">
+                <span class="spec-metric-label">Bagasi</span>
+                <span class="spec-metric-val">${m.bagasi_liter} L</span>
+              </div>
+            </div>
+            <div class="spec-features-line">
+              ${tags.map(t => `<span class="quiet-tag">${escapeHtml(t)}</span>`).join('')}
+            </div>
+            ${axesHtml}
+            <ul class="reason-list">${reasons}</ul>
+            <div class="card-actions">
+              <button class="btn btn-secondary btn-sm" onclick="sendQuick('Spesifikasi lengkap ${escapeHtml(m.nama)}')">Detail spek</button>
+              <button class="btn btn-secondary btn-sm" onclick="sendQuick('Cari motor yang mirip dengan ${escapeHtml(m.nama)}')">Cari mirip</button>
+            </div>
+          </article>`;
+      }).join('');
+      return `<div class="rec-grid">${cards}</div>`;
+    }
+
+    function buildComparisonHtml(cmp) {
+      if (!cmp) return '';
+      const a = cmp.motor_a, b = cmp.motor_b;
+      const rows = [
+        ['Merek dan tipe', `${a.merek} (${a.tipe})`, `${b.merek} (${b.tipe})`],
+        ['Harga OTR', fmtRp(a.harga_otr), fmtRp(b.harga_otr)],
+        ['Kapasitas mesin', a.cc > 0 ? a.cc + ' cc' : 'Listrik', b.cc > 0 ? b.cc + ' cc' : 'Listrik'],
+        ['Transmisi', a.transmisi, b.transmisi],
+        ['Konsumsi BBM', a.cc > 0 ? a.konsumsi_bbm_kml + ' km/L' : 'EV', b.cc > 0 ? b.konsumsi_bbm_kml + ' km/L' : 'EV'],
+        ['Tangki / Bagasi', `${a.kapasitas_tangki_l} L / ${a.bagasi_liter} L`, `${b.kapasitas_tangki_l} L / ${b.bagasi_liter} L`],
+        ['Berat isi', `${a.berat_kg} kg`, `${b.berat_kg} kg`],
+        ['ABS / Keyless', `${a.rem_abs ? 'Ya' : 'Tidak'} / ${a.keyless ? 'Ya' : 'Tidak'}`, `${b.rem_abs ? 'Ya' : 'Tidak'} / ${b.keyless ? 'Ya' : 'Tidak'}`],
+        ['Fitur utama', a.fitur.join(', '), b.fitur.join(', ')],
+      ];
+      return `
+        <div class="table-box">
+          <table class="clean-table">
+            <thead>
+              <tr>
+                <th>Parameter</th>
+                <th>${escapeHtml(a.nama)}</th>
+                <th>${escapeHtml(b.nama)}</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${rows.map(r => `<tr><td style="color:var(--text-secondary);">${r[0]}</td><td class="num">${escapeHtml(r[1])}</td><td class="num">${escapeHtml(r[2])}</td></tr>`).join('')}
+            </tbody>
+          </table>
+        </div>`;
+    }
+
+    function updateInspector(data) {
+      const latStr = `${data.latency_ms} ms`;
+      document.getElementById('inspLatency').textContent = latStr;
+      document.getElementById('topbarLatency').textContent = latStr;
+
+      const nlu = data.nlu;
+      const probRows = (nlu.top_intents || []).map(item => `
+        <div class="prob-row">
+          <div class="prob-head">
+            <span class="mono">${escapeHtml(item.intent)}</span>
+            <span class="mono">${(item.confidence * 100).toFixed(1)}%</span>
+          </div>
+          <div class="prob-track"><div class="prob-fill" style="width:${Math.round(item.confidence * 100)}%"></div></div>
+        </div>`).join('');
+
+      const guardNote = nlu.raw_intent !== nlu.final_intent
+        ? `<div class="quiet-note" style="margin-top:6px;">Penyelarasan slot: ${escapeHtml(nlu.raw_intent)} → ${escapeHtml(nlu.final_intent)}</div>`
+        : '';
+
+      document.getElementById('inspIntent').innerHTML = `
+        <div class="intent-readout">
+          <span class="intent-name">${escapeHtml(nlu.final_intent)}</span>
+          <span class="intent-conf">${(nlu.confidence * 100).toFixed(1)}%</span>
+        </div>
+        ${guardNote}
+        <div class="prob-list">${probRows}</div>`;
+
+      const s = data.slots || {};
+      const rows = [];
+      if (s.tipe && s.tipe.length) rows.push(['Tipe', s.tipe.join(', ')]);
+      if (s.merek && s.merek.length) rows.push(['Merek', s.merek.join(', ')]);
+      if (s.budget_min) rows.push(['Budget min', fmtRp(s.budget_min)]);
+      if (s.budget_max) rows.push(['Budget maks', fmtRp(s.budget_max)]);
+      if (s.cc_min || s.cc_max) rows.push(['Kapasitas', `${s.cc_min || 0}–${s.cc_max || '∞'} cc`]);
+      if (s.want_abs) rows.push(['Rem ABS', 'Diinginkan']);
+      if (s.want_keyless) rows.push(['Keyless', 'Diinginkan']);
+      if (s.want_kopling) rows.push(['Transmisi', 'Manual kopling']);
+      if (s.kebutuhan && s.kebutuhan.length) rows.push(['Kebutuhan', s.kebutuhan.join(', ')]);
+      if (s.mentioned_motors && s.mentioned_motors.length) {
+        rows.push(['Model', s.mentioned_motors.map(x => x.nama).join(', ')]);
+      }
+
+      document.getElementById('inspSlots').innerHTML = rows.length
+        ? `<div class="slot-table">${rows.map(r =>
+            `<div class="slot-row"><span class="slot-key">${escapeHtml(r[0])}</span><span class="slot-val num">${escapeHtml(r[1])}</span></div>`
+          ).join('')}</div>`
+        : '<div class="quiet-note">Tidak ada slot eksplisit; pencarian menggunakan kesamaan semantik penuh.</div>';
+    }
+
+    async function sendRating(logId, rating, btnEl) {
+      const parent = btnEl.parentElement;
+      parent.querySelectorAll('.rate-btn').forEach(b => b.classList.remove('selected'));
+      btnEl.classList.add('selected');
+      try {
+        const res = await fetch('/api/feedback', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ chat_log_id: logId, rating })
+        });
+        const d = await res.json();
+        document.getElementById('uatSidebarSummary').innerHTML =
+          `Log UAT sesi: <span class="mono">${d.avg_rating} / 5.0</span> (${d.total_feedback} respon)`;
+      } catch (e) {}
+    }
+
+    function buildStarIconSvg() {
+      return `<svg class="ico" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>`;
+    }
+
+    async function sendMessage(text) {
+      const clean = text.trim();
+      const errEl = document.getElementById('chatInputErr');
+      if (!clean) {
+        errEl.textContent = 'Tulis preferensi sepeda motor terlebih dahulu sebelum mengirim.';
+        errEl.hidden = false;
+        document.getElementById('chatInput').focus();
+        return;
+      }
+      errEl.hidden = true;
+      appendUserMessage(clean);
+      const input = document.getElementById('chatInput');
+      const btn = document.getElementById('sendBtn');
+      input.value = '';
+      btn.disabled = true;
+
+      const stream = document.getElementById('chatMessages');
+      const loadingWrap = document.createElement('div');
+      loadingWrap.className = 'msg-block bot';
+      loadingWrap.innerHTML = '<div class="msg-card-bot"><div class="quiet-note" role="status">Memproses kalimat dengan IndoBERT dan menghitung skor CBF...</div></div>';
+      stream.appendChild(loadingWrap);
+      stream.scrollTop = stream.scrollHeight;
+
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: clean, mode: currentMode, top_k: 5 })
+        });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        loadingWrap.remove();
+        updateInspector(data);
+
+        let bodyHtml = `<div class="bot-prose">${renderMarkdownLite(data.reply)}</div>`;
+        if (data.comparison) bodyHtml += buildComparisonHtml(data.comparison);
+        if (data.recommendations && data.recommendations.length) {
+          bodyHtml += buildMotorCardsHtml(data.recommendations, data.mode);
+        }
+
+        bodyHtml += `
+          <div class="feedback-bar">
+            <span>Penilaian kesesuaian (log UAT)</span>
+            <div class="rating-group">
+              ${[1, 2, 3, 4, 5].map(n =>
+                `<button class="rate-btn" onclick="sendRating(${data.chat_log_id}, ${n}, this)">${n}${buildStarIconSvg()}</button>`
+              ).join('')}
+            </div>
+          </div>`;
+
+        const modeName = data.mode === 'bert_cbf' ? 'Hybrid BERT + CBF' : 'Baseline TF-IDF';
+        const meta = `<span class="mono">${escapeHtml(data.nlu.final_intent)} (${(data.nlu.confidence * 100).toFixed(0)}%)</span>` +
+          `<span>${modeName}</span>` +
+          `<span class="mono">${data.latency_ms} ms</span>`;
+        appendBotMessage(bodyHtml, meta);
+      } catch (err) {
+        loadingWrap.remove();
+        appendBotMessage(`<div class="bot-prose" role="alert">Gagal menghubungi server API di port 8000. Pastikan server FastAPI sedang berjalan.</div><div><button class="btn btn-secondary btn-sm" onclick="sendMessage(${JSON.stringify(clean)})">Coba lagi</button></div>`);
+      } finally {
+        btn.disabled = false;
+        input.focus();
+      }
+    }
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      sendMessage(document.getElementById('chatInput').value);
+    }
+
+    function sendQuick(text) {
+      if (!document.getElementById('view-chat').classList.contains('active')) {
+        switchView('chat');
+      }
+      sendMessage(text);
+    }
+
+    function resetCatalogFilters() {
+      document.getElementById('catSearch').value = '';
+      document.getElementById('catTipe').value = 'Semua';
+      document.getElementById('catMerek').value = 'Semua';
+      loadCatalog();
+    }
+
+    async function loadCatalog() {
+      const grid = document.getElementById('catalogGrid');
+      const q = document.getElementById('catSearch').value;
+      const tipe = document.getElementById('catTipe').value;
+      const merek = document.getElementById('catMerek').value;
+      const params = new URLSearchParams();
+      if (q) params.set('q', q);
+      if (tipe !== 'Semua') params.set('tipe', tipe);
+      if (merek !== 'Semua') params.set('merek', merek);
+
+      grid.innerHTML = '<div class="state-card" role="status">Memuat katalog sepeda motor...</div>';
+      try {
+        const res = await fetch('/api/motors?' + params.toString());
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        document.getElementById('catCountInfo').textContent = `${data.total} unit`;
+        if (!data.motors.length) {
+          grid.innerHTML = `
+            <div class="state-card" role="status">
+              <div>Tidak ada sepeda motor yang cocok dengan kriteria pencarian tersebut.</div>
+              <button class="btn btn-secondary btn-sm" onclick="resetCatalogFilters()">Reset filter</button>
+            </div>`;
+          return;
+        }
+        grid.innerHTML = data.motors.map(m => {
+          const tags = [];
+          if (m.rem_abs) tags.push('ABS');
+          if (m.keyless) tags.push('Keyless');
+          tags.push(m.transmisi);
+          return `
+            <article class="spec-card" style="background: var(--bg-card);">
+              <div class="spec-head">
+                <div>
+                  <div class="spec-rank">${escapeHtml(m.merek)} · ${escapeHtml(m.tipe)}</div>
+                  <div class="spec-name">${escapeHtml(m.nama)}</div>
+                </div>
+                <div class="spec-price" style="font-size:14px;">${fmtRp(m.harga_otr)}</div>
+              </div>
+              <div class="spec-metrics">
+                <div class="spec-metric">
+                  <span class="spec-metric-label">Mesin</span>
+                  <span class="spec-metric-val">${m.cc > 0 ? m.cc + ' cc' : 'Listrik'}</span>
+                </div>
+                <div class="spec-metric">
+                  <span class="spec-metric-label">Efisiensi</span>
+                  <span class="spec-metric-val">${m.cc > 0 ? m.konsumsi_bbm_kml + ' km/L' : 'EV'}</span>
+                </div>
+                <div class="spec-metric">
+                  <span class="spec-metric-label">Bagasi</span>
+                  <span class="spec-metric-val">${m.bagasi_liter} L</span>
+                </div>
+              </div>
+              <div class="spec-features-line">
+                ${tags.map(t => `<span class="quiet-tag">${escapeHtml(t)}</span>`).join('')}
+              </div>
+              <p class="catalog-desc">${escapeHtml(m.deskripsi)}</p>
+              <div class="card-actions">
+                <button class="btn btn-secondary btn-sm" onclick="sendQuick('Spesifikasi lengkap ${escapeHtml(m.nama)}')">Detail spek</button>
+                <button class="btn btn-secondary btn-sm" onclick="sendQuick('Cari motor yang mirip dengan ${escapeHtml(m.nama)}')">Cari mirip</button>
+              </div>
+            </article>`;
+        }).join('');
+      } catch (e) {
+        grid.innerHTML = `
+          <div class="state-card" role="alert">
+            <div>Gagal memuat data katalog sepeda motor dari server.</div>
+            <button class="btn btn-secondary btn-sm" onclick="loadCatalog()">Coba lagi</button>
+          </div>`;
+      }
+    }
+
+    function buildBenchmarkSvgChart(tf, bc, k) {
+      const series = [
+        { label: `Precision@${k}`, base: tf[`precision_at_${k}`] * 100, hybrid: bc[`precision_at_${k}`] * 100 },
+        { label: `Recall@${k}`, base: tf[`recall_at_${k}`] * 100, hybrid: bc[`recall_at_${k}`] * 100 },
+        { label: `MAP@${k}`, base: tf[`map_at_${k}`] * 100, hybrid: bc[`map_at_${k}`] * 100 },
+        { label: `NDCG@${k}`, base: tf[`ndcg_at_${k}`] * 100, hybrid: bc[`ndcg_at_${k}`] * 100 },
+      ];
+
+      const W = 640, H = 280;
+      const padL = 44, padR = 20, padT = 24, padB = 40;
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+      const ticks = [0, 25, 50, 75, 100];
+
+      const gridLines = ticks.map(t => {
+        const y = padT + plotH - (t / 100) * plotH;
+        return `
+          <line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="rgba(23,23,23,0.08)" stroke-width="1" />
+          <text x="${padL - 8}" y="${y + 4}" text-anchor="end" fill="#737373" font-family="IBM Plex Mono, monospace" font-size="11">${t}%</text>`;
+      }).join('');
+
+      const groupW = plotW / series.length;
+      const barW = 34;
+      const barGap = 8;
+
+      const bars = series.map((s, idx) => {
+        const cx = padL + groupW * idx + groupW / 2;
+        const hBase = (s.base / 100) * plotH;
+        const hHyb = (s.hybrid / 100) * plotH;
+        const yBase = padT + plotH - hBase;
+        const yHyb = padT + plotH - hHyb;
+        const xBase = cx - barW - barGap / 2;
+        const xHyb = cx + barGap / 2;
+
+        return `
+          <rect x="${xBase}" y="${yBase}" width="${barW}" height="${hBase}" rx="4" fill="#d4d4d8" />
+          <text x="${xBase + barW / 2}" y="${yBase - 6}" text-anchor="middle" fill="#525252" font-family="IBM Plex Mono, monospace" font-size="11">${s.base.toFixed(1)}</text>
+          <rect x="${xHyb}" y="${yHyb}" width="${barW}" height="${hHyb}" rx="4" fill="#c8231c" />
+          <text x="${xHyb + barW / 2}" y="${yHyb - 6}" text-anchor="middle" fill="#c8231c" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="500">${s.hybrid.toFixed(1)}</text>
+          <text x="${cx}" y="${H - 14}" text-anchor="middle" fill="#171717" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="500">${s.label}</text>`;
+      }).join('');
+
+      return `
+        <svg viewBox="0 0 ${W} ${H}" width="100%" height="280" role="img" aria-label="Perbandingan metrik Baseline TF-IDF dan Hybrid BERT + CBF">
+          ${gridLines}
+          ${bars}
+        </svg>`;
+    }
+
+    async function loadEvaluation(refresh) {
+      const btn = document.getElementById('runEvalBtn');
+      const box = document.getElementById('evalContent');
+      btn.disabled = true;
+      box.innerHTML = '<div class="section-card"><p class="quiet-note">Menjalankan Stratified 5-Fold Cross Validation dan pengujian 30 skenario query...</p></div>';
+
+      try {
+        const res = await fetch('/api/evaluate?refresh=' + (refresh ? 'true' : 'false'));
+        const d = await res.json();
+        const tf = d.recommender_summary.tfidf_cbf;
+        const bc = d.recommender_summary.bert_cbf;
+        const k = d.k;
+        const mapDiff = ((bc[`map_at_${k}`] - tf[`map_at_${k}`]) * 100).toFixed(1);
+        const ndcgDiff = ((bc[`ndcg_at_${k}`] - tf[`ndcg_at_${k}`]) * 100).toFixed(1);
+
+        const perClassRows = d.nlu.per_class.map(r => `
+          <tr>
+            <td class="mono" style="font-size:12px;">${escapeHtml(r.intent)}</td>
+            <td class="num-col">${(r.precision * 100).toFixed(1)}%</td>
+            <td class="num-col">${(r.recall * 100).toFixed(1)}%</td>
+            <td class="num-col" style="font-weight:500;">${(r.f1_score * 100).toFixed(1)}%</td>
+            <td class="num-col">${r.support}</td>
+          </tr>`).join('');
+
+        const queryRows = d.per_query.map(q => {
+          const better = q.bert_cbf.ap >= q.tfidf_cbf.ap;
+          return `
+            <tr>
+              <td class="mono" style="color:var(--text-muted);">${q.id}</td>
+              <td>${escapeHtml(q.query)}</td>
+              <td>
+                <div class="mono" style="color:var(--text-secondary);">${(q.tfidf_cbf.ap * 100).toFixed(1)}%</div>
+                <div class="quiet-note">${escapeHtml(q.tfidf_cbf.top_names.join(', '))}</div>
+              </td>
+              <td>
+                <div class="mono ${better ? 'val-win' : ''}">${(q.bert_cbf.ap * 100).toFixed(1)}%</div>
+                <div class="quiet-note">${escapeHtml(q.bert_cbf.top_names.join(', '))}</div>
+              </td>
+            </tr>`;
+        }).join('');
+
+        box.innerHTML = `
+          <div class="kpi-row">
+            <div class="kpi-card">
+              <div class="kpi-label">Akurasi NLU (5-Fold CV)</div>
+              <div class="kpi-val">${(d.nlu.accuracy * 100).toFixed(2)}%</div>
+              <div class="kpi-delta">${d.nlu.total_samples} sampel intent</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Macro F1-Score NLU</div>
+              <div class="kpi-val">${(d.nlu.macro_f1 * 100).toFixed(2)}%</div>
+              <div class="kpi-delta">P ${(d.nlu.macro_precision * 100).toFixed(1)}% · R ${(d.nlu.macro_recall * 100).toFixed(1)}%</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">MAP@${k} (Hybrid BERT + CBF)</div>
+              <div class="kpi-val accent">${(bc[`map_at_${k}`] * 100).toFixed(2)}%</div>
+              <div class="kpi-delta pos">+${mapDiff} poin vs TF-IDF</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">NDCG@${k} (Hybrid BERT + CBF)</div>
+              <div class="kpi-val">${(bc[`ndcg_at_${k}`] * 100).toFixed(2)}%</div>
+              <div class="kpi-delta pos">+${ndcgDiff} poin vs TF-IDF · ${bc.avg_latency_ms} ms</div>
+            </div>
+          </div>
+
+          <div class="eval-main-grid">
+            <div class="section-card">
+              <div class="section-head">
+                <div>
+                  <div class="section-title">Perbandingan performa Top-${k} ranking</div>
+                  <div class="section-sub">Rata-rata dari ${d.total_eval_queries} skenario query uji</div>
+                </div>
+                <div class="chart-legend">
+                  <span class="legend-item"><span class="legend-swatch" style="background:#d4d4d8;"></span>Baseline TF-IDF</span>
+                  <span class="legend-item"><span class="legend-swatch" style="background:#c8231c;"></span>Hybrid BERT + CBF</span>
+                </div>
+              </div>
+              <div class="chart-wrap">${buildBenchmarkSvgChart(tf, bc, k)}</div>
+              <div class="table-box">
+                <table class="clean-table">
+                  <thead>
+                    <tr>
+                      <th>Metrik</th>
+                      <th class="num-col">Baseline TF-IDF</th>
+                      <th class="num-col">Hybrid BERT + CBF</th>
+                      <th class="num-col">Selisih</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Precision@${k}</td>
+                      <td class="num-col">${(tf[`precision_at_${k}`] * 100).toFixed(2)}%</td>
+                      <td class="num-col val-win">${(bc[`precision_at_${k}`] * 100).toFixed(2)}%</td>
+                      <td class="num-col">+${((bc[`precision_at_${k}`] - tf[`precision_at_${k}`]) * 100).toFixed(2)}</td>
+                    </tr>
+                    <tr>
+                      <td>Recall@${k}</td>
+                      <td class="num-col">${(tf[`recall_at_${k}`] * 100).toFixed(2)}%</td>
+                      <td class="num-col val-win">${(bc[`recall_at_${k}`] * 100).toFixed(2)}%</td>
+                      <td class="num-col">+${((bc[`recall_at_${k}`] - tf[`recall_at_${k}`]) * 100).toFixed(2)}</td>
+                    </tr>
+                    <tr>
+                      <td>MAP@${k}</td>
+                      <td class="num-col">${(tf[`map_at_${k}`] * 100).toFixed(2)}%</td>
+                      <td class="num-col val-win">${(bc[`map_at_${k}`] * 100).toFixed(2)}%</td>
+                      <td class="num-col">+${((bc[`map_at_${k}`] - tf[`map_at_${k}`]) * 100).toFixed(2)}</td>
+                    </tr>
+                    <tr>
+                      <td>NDCG@${k}</td>
+                      <td class="num-col">${(tf[`ndcg_at_${k}`] * 100).toFixed(2)}%</td>
+                      <td class="num-col val-win">${(bc[`ndcg_at_${k}`] * 100).toFixed(2)}%</td>
+                      <td class="num-col">+${((bc[`ndcg_at_${k}`] - tf[`ndcg_at_${k}`]) * 100).toFixed(2)}</td>
+                    </tr>
+                    <tr>
+                      <td>Rata-rata latensi</td>
+                      <td class="num-col">${tf.avg_latency_ms} ms</td>
+                      <td class="num-col">${bc.avg_latency_ms} ms</td>
+                      <td class="num-col">+${(bc.avg_latency_ms - tf.avg_latency_ms).toFixed(2)} ms</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="section-card">
+              <div class="section-head">
+                <div>
+                  <div class="section-title">Kinerja per kelas intent</div>
+                  <div class="section-sub">${escapeHtml(d.nlu.model)}</div>
+                </div>
+              </div>
+              <div class="table-box">
+                <table class="clean-table compact">
+                  <thead>
+                    <tr>
+                      <th>Intent</th>
+                      <th class="num-col">P</th>
+                      <th class="num-col">R</th>
+                      <th class="num-col">F1</th>
+                      <th class="num-col">N</th>
+                    </tr>
+                  </thead>
+                  <tbody>${perClassRows}</tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-card">
+            <div class="section-head">
+              <div>
+                <div class="section-title">Rincian AP@${k} per skenario query</div>
+                <div class="section-sub">Membandingkan tiga rekomendasi teratas dari kedua metode</div>
+              </div>
+            </div>
+            <div class="table-box">
+              <table class="clean-table">
+                <thead>
+                  <tr>
+                    <th style="width:56px;">ID</th>
+                    <th>Query uji</th>
+                    <th>Baseline TF-IDF (AP@${k})</th>
+                    <th>Hybrid BERT + CBF (AP@${k})</th>
+                  </tr>
+                </thead>
+                <tbody>${queryRows}</tbody>
+              </table>
+            </div>
+          </div>`;
+      } catch (e) {
+        box.innerHTML = '<div class="state-card" role="alert"><div>Gagal memuat data evaluasi dari server.</div><button class="btn btn-secondary btn-sm" onclick="loadEvaluation(true)">Coba lagi</button></div>';
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    // Initial state
+    checkHealth();
+    appendBotMessage(
+      `<div class="bot-prose">Asisten pencarian sepeda motor aktif menggunakan <strong>IndoBERT</strong> dan <strong>Content-Based Filtering</strong>. Sebutkan kriteria seperti tipe kendaraan, batas budget OTR, kapasitas mesin, atau kebutuhan harian, atau pilih salah satu contoh di bawah.</div>`
+    );
+  </script>
+</body>
+</html>

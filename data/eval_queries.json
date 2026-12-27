@@ -1,0 +1,553 @@
+[
+  {
+    "id": "Q01",
+    "query": "cari motor matic super irit budget dibawah 20 juta buat harian",
+    "relevant_ids": [
+      "honda-beat-cbs",
+      "honda-beat-street",
+      "yamaha-mio-m3",
+      "yamaha-gear-125",
+      "suzuki-nex-ii",
+      "tvs-callisto-110",
+      "honda-beat-deluxe",
+      "honda-beat-deluxe-smartkey",
+      "honda-genio-cbs",
+      "yamaha-gear-125-s",
+      "yamaha-gear-ultima-125",
+      "tvs-dazz-prime",
+      "honda-beat-karbu",
+      "honda-beat-fi-esp-old",
+      "honda-vario-125-old-led",
+      "honda-scoopy-fi-old",
+      "honda-spacy-fi",
+      "yamaha-mio-soul-gt-125",
+      "yamaha-mio-j"
+    ]
+  },
+  {
+    "id": "Q02",
+    "query": "rekomendasi motor matic retro stylish yang irit dibawah 28 juta",
+    "relevant_ids": [
+      "honda-scoopy-prestige",
+      "yamaha-fazzio-lux",
+      "yamaha-grand-filano",
+      "honda-genio",
+      "tvs-callisto-110",
+      "honda-genio-cbs",
+      "honda-scoopy-stylish",
+      "yamaha-fazzio-neo",
+      "yamaha-grand-filano-neo",
+      "yamaha-fino-125-grande",
+      "tvs-callisto-125",
+      "honda-scoopy-fi-old"
+    ]
+  },
+  {
+    "id": "Q03",
+    "query": "motor maxi matic nyaman untuk touring jarak jauh tangki dan bagasi besar ada ABS",
+    "relevant_ids": [
+      "honda-pcx-160-abs",
+      "honda-adv-160-abs",
+      "yamaha-nmax-turbo",
+      "yamaha-xmax-250",
+      "honda-pcx-160-roadsync",
+      "honda-forza-250",
+      "yamaha-nmax-turbo-techmax",
+      "yamaha-xmax-250-techmax",
+      "aprilia-sr-gt-200",
+      "kymco-downtown-250i",
+      "kymco-xtown-250i",
+      "honda-pcx-150-lokal",
+      "honda-adv-150-abs",
+      "yamaha-nmax-155-old"
+    ]
+  },
+  {
+    "id": "Q04",
+    "query": "butuh motor buat ojol yang irit bensin dek rata dan bagasi lega dibawah 27 juta",
+    "relevant_ids": [
+      "honda-vario-125",
+      "suzuki-address-fi",
+      "suzuki-burgman-125ex",
+      "yamaha-gear-125",
+      "honda-beat-cbs",
+      "honda-vario-125-cbs",
+      "yamaha-gear-125-s",
+      "yamaha-gear-ultima-125",
+      "yamaha-freego-125-connected",
+      "suzuki-address-playful",
+      "tvs-callisto-125",
+      "honda-vario-125-old-led",
+      "honda-vario-150-esp",
+      "honda-spacy-fi",
+      "yamaha-nmax-155-old",
+      "yamaha-lexi-125-old"
+    ]
+  },
+  {
+    "id": "Q05",
+    "query": "motor sport full fairing 150cc kencang yang sudah ada rem ABS",
+    "relevant_ids": [
+      "honda-cbr150r-abs",
+      "yamaha-r15-connected",
+      "suzuki-gsx-r150"
+    ]
+  },
+  {
+    "id": "Q06",
+    "query": "cari motor trail buat jalur tanah offroad dan jalan desa rusak",
+    "relevant_ids": [
+      "honda-crf150l",
+      "yamaha-wr155r",
+      "kawasaki-klx-150s",
+      "honda-crf250l",
+      "honda-crf250-rally",
+      "kawasaki-klx-150-se",
+      "kawasaki-klx-230-se",
+      "royal-enfield-himalayan-450",
+      "ktm-250-adventure",
+      "viar-cross-x-150",
+      "viar-cross-x-200-gt"
+    ]
+  },
+  {
+    "id": "Q07",
+    "query": "rekomendasi motor bebek murah hemat bensin dibawah 22 juta untuk kerja harian",
+    "relevant_ids": [
+      "honda-revo-x",
+      "honda-supra-x-125",
+      "honda-revo-fit",
+      "honda-supra-x-125-spoke",
+      "yamaha-vega-force",
+      "yamaha-jupiter-z1",
+      "suzuki-smash-fi",
+      "tvs-neo-xr-110",
+      "tvs-rockz-125",
+      "honda-supra-x-125-karbu",
+      "honda-karisma-125d",
+      "honda-blade-125-fi",
+      "honda-astrea-grand",
+      "yamaha-jupiter-z-burhan",
+      "suzuki-shogun-125-sp",
+      "tvs-xl100-heavy-duty"
+    ]
+  },
+  {
+    "id": "Q08",
+    "query": "mau cari motor listrik ramah lingkungan bebas bensin untuk perkotaan",
+    "relevant_ids": [
+      "polytron-fox-r",
+      "honda-em1-e",
+      "alva-cervo",
+      "honda-icon-e",
+      "honda-cuv-e",
+      "polytron-fox-s",
+      "polytron-fox-500",
+      "alva-one",
+      "alva-cervo-q",
+      "alva-n3",
+      "united-mx1200",
+      "united-t1800",
+      "united-tx1800",
+      "united-tx3000",
+      "united-c2000",
+      "gesits-g1",
+      "gesits-raya-g",
+      "yadea-t9",
+      "yadea-e8s-pro",
+      "yadea-g6",
+      "viar-q1-l",
+      "viar-n1",
+      "viar-n2",
+      "volta-401",
+      "volta-virgo",
+      "volta-mandala",
+      "gesits-raya-e"
+    ]
+  },
+  {
+    "id": "Q09",
+    "query": "motor matic 155 sampai 160cc kencang dengan fitur ABS dan keyless budget 32 juta",
+    "relevant_ids": [
+      "honda-vario-160-abs",
+      "honda-stylo-160-abs",
+      "yamaha-aerox-155",
+      "yamaha-lexi-lx-155",
+      "honda-stylo-160-cbs",
+      "yamaha-lexi-lx-155-s",
+      "yamaha-nmax-neo",
+      "honda-vario-150-esp",
+      "honda-pcx-150-lokal",
+      "honda-adv-150-abs",
+      "yamaha-nmax-155-old",
+      "yamaha-aerox-155-old"
+    ]
+  },
+  {
+    "id": "Q10",
+    "query": "motor sport retro klasik kopling manual dibawah 40 juta buat nongkrong dan touring",
+    "relevant_ids": [
+      "yamaha-xsr-155",
+      "kawasaki-w175-se",
+      "tvs-ronin-225",
+      "kawasaki-w175-tr",
+      "kawasaki-w175-l-injeksi",
+      "benelli-motobi-200-evo",
+      "honda-tiger-revo",
+      "yamaha-rx-king-135",
+      "yamaha-scorpio-z-225",
+      "kawasaki-ninja-150-rr",
+      "kawasaki-ninja-150-r",
+      "kawasaki-ninja-250r-karbu"
+    ]
+  },
+  {
+    "id": "Q11",
+    "query": "cari motor bebek kencang kopling manual 150cc buat anak muda",
+    "relevant_ids": [
+      "honda-supra-gtr-150",
+      "yamaha-mx-king-150",
+      "suzuki-satria-f150",
+      "honda-sonic-150r",
+      "suzuki-satria-f150-se",
+      "yamaha-jupiter-mx-135",
+      "suzuki-satria-fu-150-karbu"
+    ]
+  },
+  {
+    "id": "Q12",
+    "query": "rekomendasi motor matic premium bergaya italia vespa untuk gaya hidup urban",
+    "relevant_ids": [
+      "vespa-lx-125",
+      "vespa-sprint-150",
+      "honda-stylo-160-abs",
+      "yamaha-grand-filano",
+      "vespa-primavera-150",
+      "vespa-sprint-std-150",
+      "vespa-gts-classic-150",
+      "benelli-panarea-125",
+      "piaggio-medley-s-150",
+      "vespa-px-150",
+      "vespa-s-125-iget",
+      "piaggio-liberty-s-150"
+    ]
+  },
+  {
+    "id": "Q13",
+    "query": "cari motor sport 250cc untuk touring petualang dan kencang",
+    "relevant_ids": [
+      "suzuki-vstrom-250sx",
+      "kawasaki-ninja-250",
+      "honda-cbr250rr-std",
+      "honda-cbr250rr-sp-qs",
+      "yamaha-r25-abs",
+      "yamaha-mt-25",
+      "suzuki-gixxer-sf-250",
+      "kawasaki-ninja-zx-25r",
+      "kawasaki-ninja-zx-25rr",
+      "kawasaki-versys-x-250",
+      "benelli-patagonian-eagle-250",
+      "benelli-leoncino-250",
+      "benelli-trk-251",
+      "ktm-duke-250",
+      "suzuki-inazuma-250",
+      "kawasaki-ninja-250r-karbu",
+      "kawasaki-ninja-250sl",
+      "kawasaki-z250-fi"
+    ]
+  },
+  {
+    "id": "Q14",
+    "query": "motor matic yamaha keyless dengan bagasi luas budget maksimal 35 juta",
+    "relevant_ids": [
+      "yamaha-nmax-neo",
+      "yamaha-aerox-155",
+      "yamaha-grand-filano",
+      "yamaha-fazzio-lux",
+      "yamaha-lexi-lx-155",
+      "yamaha-fazzio-neo",
+      "yamaha-grand-filano-neo",
+      "yamaha-freego-125-connected",
+      "yamaha-aerox-155-old"
+    ]
+  },
+  {
+    "id": "Q15",
+    "query": "motor sport naked 150cc posisi duduk tegak nyaman buat harian dan sunmori",
+    "relevant_ids": [
+      "honda-cb150r",
+      "yamaha-mt-15",
+      "yamaha-xsr-155",
+      "honda-cb150-verza",
+      "yamaha-vixion-150",
+      "yamaha-vixion-r-155",
+      "suzuki-gsx-s150-keyless",
+      "suzuki-gsx150-bandit",
+      "honda-megapro-primus",
+      "kawasaki-ninja-150-r"
+    ]
+  },
+  {
+    "id": "Q16",
+    "query": "rekomendasi motor honda matic dibawah 25 juta yang irit bensin",
+    "relevant_ids": [
+      "honda-beat-cbs",
+      "honda-beat-street",
+      "honda-genio",
+      "honda-scoopy-prestige",
+      "honda-vario-125",
+      "honda-beat-deluxe",
+      "honda-beat-deluxe-smartkey",
+      "honda-genio-cbs",
+      "honda-scoopy-stylish",
+      "honda-vario-125-cbs",
+      "honda-beat-karbu",
+      "honda-beat-fi-esp-old",
+      "honda-vario-125-old-led",
+      "honda-scoopy-fi-old",
+      "honda-spacy-fi"
+    ]
+  },
+  {
+    "id": "Q17",
+    "query": "motor matic keluaran lama irit dibawah 15 juta buat kuliah",
+    "relevant_ids": [
+      "honda-beat-karbu",
+      "honda-beat-fi-esp-old",
+      "honda-vario-110-techno",
+      "honda-vario-125-old-led",
+      "honda-scoopy-fi-old",
+      "honda-spacy-fi",
+      "yamaha-mio-sporty",
+      "yamaha-mio-soul-gt-125",
+      "yamaha-mio-j",
+      "yamaha-xeon-rc-125",
+      "suzuki-skywave-125",
+      "suzuki-spin-125",
+      "suzuki-skydrive-125",
+      "suzuki-hayate-125"
+    ]
+  },
+  {
+    "id": "Q18",
+    "query": "motor sport 2 tak legendaris kencang buat koleksi",
+    "relevant_ids": [
+      "yamaha-rx-king-135",
+      "kawasaki-ninja-150-rr",
+      "kawasaki-ninja-150-r"
+    ]
+  },
+  {
+    "id": "Q19",
+    "query": "skutik 125cc bagasi muat helm dibawah 25 juta",
+    "relevant_ids": [
+      "honda-vario-125",
+      "yamaha-fazzio-lux",
+      "honda-vario-125-cbs",
+      "yamaha-gear-ultima-125",
+      "yamaha-fazzio-neo",
+      "yamaha-freego-125-connected",
+      "tvs-callisto-125",
+      "tvs-ntorq-125-race-xp",
+      "honda-vario-125-old-led",
+      "suzuki-skywave-125",
+      "suzuki-hayate-125"
+    ]
+  },
+  {
+    "id": "Q20",
+    "query": "motor listrik baterai ganda jarak tempuh diatas 100 km",
+    "relevant_ids": [
+      "polytron-fox-r",
+      "alva-cervo",
+      "honda-cuv-e",
+      "polytron-fox-500",
+      "alva-cervo-q",
+      "alva-n3",
+      "united-tx1800",
+      "united-tx3000",
+      "united-c2000",
+      "gesits-g1",
+      "gesits-raya-g",
+      "yadea-t9",
+      "yadea-e8s-pro",
+      "yadea-g6",
+      "viar-q1-l",
+      "viar-n2",
+      "volta-401",
+      "volta-virgo",
+      "volta-mandala",
+      "gesits-raya-e"
+    ]
+  },
+  {
+    "id": "Q21",
+    "query": "motor cruiser santai 250cc sampai 350cc untuk touring",
+    "relevant_ids": [
+      "suzuki-vstrom-250sx",
+      "kawasaki-ninja-250",
+      "honda-cbr250rr-sp-qs",
+      "yamaha-r25-abs",
+      "yamaha-mt-25",
+      "suzuki-gixxer-sf-250",
+      "kawasaki-versys-x-250",
+      "benelli-patagonian-eagle-250",
+      "benelli-trk-251",
+      "royal-enfield-classic-350",
+      "royal-enfield-meteor-350",
+      "ktm-duke-250",
+      "suzuki-inazuma-250",
+      "kawasaki-ninja-250r-karbu",
+      "kawasaki-z250-fi"
+    ]
+  },
+  {
+    "id": "Q22",
+    "query": "motor matic honda keyless budget maksimal 30 juta",
+    "relevant_ids": [
+      "honda-scoopy-prestige",
+      "honda-vario-125",
+      "honda-vario-160-abs",
+      "honda-beat-deluxe-smartkey",
+      "honda-scoopy-stylish",
+      "honda-stylo-160-cbs",
+      "honda-vario-150-esp",
+      "honda-pcx-150-lokal",
+      "honda-adv-150-abs"
+    ]
+  },
+  {
+    "id": "Q23",
+    "query": "motor bebek paling murah dibawah 18 juta buat kurir harian",
+    "relevant_ids": [
+      "honda-revo-x",
+      "honda-revo-fit",
+      "yamaha-vega-force",
+      "suzuki-smash-fi",
+      "tvs-neo-xr-110",
+      "tvs-rockz-125",
+      "honda-supra-x-125-karbu",
+      "honda-karisma-125d",
+      "honda-blade-125-fi",
+      "honda-astrea-grand",
+      "yamaha-jupiter-mx-135",
+      "yamaha-jupiter-z-burhan",
+      "suzuki-satria-fu-150-karbu",
+      "suzuki-shogun-125-sp",
+      "tvs-xl100-heavy-duty"
+    ]
+  },
+  {
+    "id": "Q24",
+    "query": "motor trail supermoto velg 17 inci untuk jalan kota dan rusak",
+    "relevant_ids": [
+      "kawasaki-klx-230sm",
+      "kawasaki-dtracker-150"
+    ]
+  },
+  {
+    "id": "Q25",
+    "query": "skutik ringan dibawah 95 kg ramah pemula dan irit",
+    "relevant_ids": [
+      "honda-beat-cbs",
+      "honda-beat-street",
+      "honda-genio",
+      "honda-scoopy-prestige",
+      "yamaha-mio-m3",
+      "yamaha-fazzio-lux",
+      "suzuki-nex-ii",
+      "honda-beat-deluxe",
+      "honda-beat-deluxe-smartkey",
+      "honda-genio-cbs",
+      "honda-scoopy-stylish",
+      "yamaha-gear-ultima-125",
+      "yamaha-fazzio-neo",
+      "suzuki-nex-ii-elegant",
+      "suzuki-nex-crossover",
+      "tvs-dazz-prime",
+      "honda-beat-karbu",
+      "honda-beat-fi-esp-old",
+      "yamaha-mio-j"
+    ]
+  },
+  {
+    "id": "Q26",
+    "query": "motor sport touring tangki besar diatas 12 liter",
+    "relevant_ids": [
+      "honda-cb150r",
+      "suzuki-vstrom-250sx",
+      "kawasaki-ninja-250",
+      "tvs-ronin-225",
+      "honda-cb150-verza",
+      "honda-cb150x",
+      "honda-cbr250rr-sp-qs",
+      "yamaha-vixion-150",
+      "yamaha-r25-abs",
+      "yamaha-mt-25",
+      "suzuki-gixxer-sf-250",
+      "kawasaki-w175-l-injeksi",
+      "kawasaki-versys-x-250",
+      "tvs-apache-rtr-200",
+      "benelli-patagonian-eagle-250",
+      "benelli-trk-251",
+      "royal-enfield-classic-350",
+      "royal-enfield-meteor-350",
+      "ktm-duke-250",
+      "honda-megapro-primus",
+      "honda-tiger-revo",
+      "yamaha-scorpio-z-225",
+      "yamaha-byson-150",
+      "yamaha-vixion-nvl",
+      "suzuki-thunder-125",
+      "suzuki-inazuma-250",
+      "kawasaki-ninja-250r-karbu",
+      "kawasaki-z250-fi"
+    ]
+  },
+  {
+    "id": "Q27",
+    "query": "motor matic suzuki irit dengan dek rata dan bagasi lega",
+    "relevant_ids": [
+      "suzuki-address-fi",
+      "suzuki-burgman-125ex",
+      "suzuki-address-playful",
+      "suzuki-avenis-125",
+      "suzuki-skywave-125",
+      "suzuki-hayate-125"
+    ]
+  },
+  {
+    "id": "Q28",
+    "query": "motor sport 250cc 4 silinder kencang premium",
+    "relevant_ids": [
+      "kawasaki-ninja-zx-25r",
+      "kawasaki-ninja-zx-25rr"
+    ]
+  },
+  {
+    "id": "Q29",
+    "query": "motor listrik paling murah dibawah 19 juta untuk harian",
+    "relevant_ids": [
+      "polytron-fox-s",
+      "united-mx1200",
+      "volta-401",
+      "volta-virgo",
+      "volta-mandala"
+    ]
+  },
+  {
+    "id": "Q30",
+    "query": "motor sport retro klasik merek Kawasaki atau Royal Enfield",
+    "relevant_ids": [
+      "kawasaki-w175-se",
+      "kawasaki-w175-tr",
+      "kawasaki-w175-l-injeksi",
+      "royal-enfield-hunter-350",
+      "royal-enfield-classic-350",
+      "royal-enfield-meteor-350",
+      "kawasaki-ninja-150-rr",
+      "kawasaki-ninja-150-r",
+      "kawasaki-ninja-250r-karbu"
+    ]
+  }
+]
