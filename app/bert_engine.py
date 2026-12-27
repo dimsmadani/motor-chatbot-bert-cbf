@@ -28,7 +28,9 @@ from sklearn.metrics import (
 )
 from sklearn.model_selection import StratifiedKFold
 
-MODEL_NAME = os.environ.get("BERT_MODEL_NAME", "indobenchmark/indobert-base-p1")
+from app.config import settings
+
+MODEL_NAME = settings.bert_model_name
 
 
 class BertNLUEngine:
@@ -61,6 +63,13 @@ class BertNLUEngine:
         self._train_intent_classifier()
 
     def _load_backbone(self) -> None:
+        if settings.force_fallback:
+            self.backend_mode = "fallback_tfidf"
+            self._fallback_vectorizer = TfidfVectorizer(
+                ngram_range=(1, 2), sublinear_tf=True, min_df=1
+            )
+            self._fallback_vectorizer.fit(self.intent_texts)
+            return
         try:
             # Inisialisasi buffer BLAS (numpy + scipy/sklearn) sebelum PyTorch memuat bobot
             np.dot(np.ones((4, 4), dtype=np.float32), np.ones((4, 4), dtype=np.float32))
@@ -75,7 +84,7 @@ class BertNLUEngine:
             torch.set_num_threads(min(2, os.cpu_count() or 2))
             # Gunakan cache safetensors bfloat16 lokal (mmap hemat RAM) jika tersedia
             self.device = "cpu"
-            local_bf16 = Path.home() / ".cache" / "motorec_indobert_bf16"
+            local_bf16 = settings.local_bf16_dir
             load_source = (
                 str(local_bf16)
                 if (local_bf16 / "model.safetensors").exists()

@@ -5,13 +5,25 @@ __pycache__/
 *.py[cod]
 *$py.class
 *.log
+*.egg-info/
+
+# Environment variables (NEVER commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
 
 # Runtime caches & SQLite logs (auto-generated on startup)
 cache/*.npy
 data/*.db
+data/*.db-shm
+data/*.db-wal
 
-# Large demo videos & thesis documentation
-*.mp4
+# Thesis documentation
 bahan_skripsi/
 
 # OS & Editor

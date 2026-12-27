@@ -1,5 +1,11 @@
 # MotoRec — Indonesian Motorcycle Recommendation Chatbot (IndoBERT + Hybrid CBF)
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688?logo=fastapi&logoColor=white)
+![IndoBERT](https://img.shields.io/badge/NLU-IndoBERT%20%2B%20Hybrid%20CBF-c8231c)
+![Tests](https://img.shields.io/badge/Tests-pytest-0A9EDC?logo=pytest&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)
+
 **MotoRec** is a full-stack conversational recommender system for the Indonesian motorcycle market. It combines **IndoBERT (`indobenchmark/indobert-base-p1`)** for Natural Language Understanding (NLU) and semantic encoding, a **Rule + Regex Slot & Constraint Extractor** for structured preference parsing, and a **Hybrid Content-Based Filtering (CBF)** engine for explainable motorcycle ranking and comparison.
 
 ---
@@ -9,25 +15,25 @@
 - [Key Features](#key-features)
 - [System Architecture](#system-architecture)
 - [Dataset & NLU Coverage](#dataset--nlu-coverage)
-- [Tech Stack](#tech-stack)
 - [Project Structure](#project-structure)
-- [Installation & Quick Start](#installation--quick-start)
+- [Environment Configuration (.env)](#environment-configuration-env)
+- [Installation & Quick Start (Local & Docker)](#installation--quick-start-local--docker)
 - [Web Interface & API Endpoints](#web-interface--api-endpoints)
-- [Evaluation & Benchmarking](#evaluation--benchmarking)
+- [Evaluation, Benchmarking & pytest](#evaluation-benchmarking--pytest)
 - [Troubleshooting](#troubleshooting)
 
 ---
 
 ## Key Features
 
-- **IndoBERT NLU Intent Classifier:** Mean-pooled + L2-normalized `indobenchmark/indobert-base-p1` embeddings paired with a balanced `LogisticRegression` classifier (`7` distinct intents), with automatic TF-IDF fallback if PyTorch/Transformers is unavailable.
+- **IndoBERT NLU Intent Classifier:** Mean-pooled + L2-normalized `indobenchmark/indobert-base-p1` embeddings paired with a balanced `LogisticRegression` classifier (`7` distinct intents), with automatic TF-IDF fallback if PyTorch/Transformers is unavailable or disabled via `MOTOREC_FORCE_FALLBACK=1`.
 - **Indonesian Slot & Constraint Extraction:** Parses budget ranges (`min`/`max`/`target` in IDR), engine displacement (`CC`), body types (`Matic`, `Sport`, `Bebek`, `Trail`, `Listrik`), brands (`19` manufacturers), usage tags (`irit`, `harian`, `ojol`, `touring`, `nyaman`, `kencang`, `retro`, `bagasi luas`, etc.), mandatory features (`ABS`, `keyless`, `manual/clutch`), and explicit motorcycle model mentions.
-- **Hybrid Content-Based Filtering (`bert_cbf`):** Combines IndoBERT semantic similarity, qualitative CBF feature matching, and hard/soft constraint compliance scoring, producing transparent per-item match reasons.
-- **Item-to-Item Similarity & Side-by-Side Comparison:** Supports querying specifications for specific models, comparing two or more motorcycles, and finding similar alternatives via structured feature vectors.
-- **Dual-Surface Web UI:**
+- **Hybrid Content-Based Filtering (`bert_cbf`):** Combines IndoBERT semantic similarity (25%), qualitative CBF feature matching (30%), and hard/soft constraint compliance scoring (45%), producing transparent per-item match reasons.
+- **Item-to-Item Similarity & Side-by-Side Comparison:** Supports querying specifications for specific models, comparing two motorcycles head-to-head, and finding similar alternatives via structured feature vectors.
+- **Modular Dual-Surface Web UI:**
   - **`/`** — Product showcase and architecture overview.
-  - **`/app`** — Interactive 3-column workbench with live chatbot, NLU/slot pipeline inspector, searchable motorcycle catalog, and evaluation dashboard.
-- **Built-in Research Benchmark Suite:** Compares **Hybrid IndoBERT + CBF** against a **TF-IDF + Cosine Similarity** baseline using Stratified 5-Fold Cross-Validation for NLU and Top-K ranking metrics (`Precision@K`, `Recall@K`, `MAP@K`, `NDCG@K`, and latency).
+  - **`/app`** — Interactive 3-column workbench (`static/assets/app/`) with modular CSS, ES-module views (`chat.js`, `catalog.js`, `evaluation.js`), reusable card/SVG chart components, and live NLU/slot pipeline inspector.
+- **Built-in Research Benchmark & Automated `pytest` Suite:** Compares **Hybrid IndoBERT + CBF** against **TF-IDF + Cosine Similarity** via Stratified 5-Fold CV (`95.07%` NLU accuracy, `94.48%` Macro F1, `91.35%` MAP@5, `94.33%` NDCG@5).
 
 ---
 
@@ -36,7 +42,7 @@
 ```text
 User Query (Indonesian)
    │
-   ├──► BertNLUEngine (indobenchmark/indobert-base-p1, Mean Pooling + L2 Norm)
+   ├──► BertNLUEngine (app/bert_engine.py — IndoBERT Mean Pooling + L2 Norm)
    │       └──► Intent Classification (7 intents) + Query Embedding
    │
    ├──► Slot Extractor (app/slot_extractor.py)
@@ -47,32 +53,18 @@ User Query (Indonesian)
            └──► tfidf_cbf : Baseline TF-IDF Cosine Similarity
 ```
 
-- **Fast Startup Caching:** Precomputes catalog and intent embeddings into `cache/*.npy` (hashed by model name, backend mode, and dataset contents) so subsequent startups load almost instantaneously.
-- **Low-RAM CPU Safety:** Explicitly caps `OPENBLAS_NUM_THREADS=1`, `OMP_NUM_THREADS=2`, `MKL_NUM_THREADS=2`, and loads IndoBERT in `bfloat16` (`low_cpu_mem_usage=True`) for smooth execution on 8 GB RAM machines.
-- **SQLite Telemetry:** Logs chat interactions (`chat_logs`) and user ratings (`user_feedback`) into `data/chatbot_logs.db`.
+- **Centralized `.env` Configuration:** All runtime knobs (model name, thread limits, CORS origins, cache/DB paths, fallback flag) are loaded via `app/config.py`.
+- **Fast Startup Caching:** Precomputes catalog and intent embeddings into `cache/*.npy` hashed by model, backend mode, and dataset contents.
+- **Low-RAM CPU Safety:** Caps BLAS/OpenMP threads and loads IndoBERT in `bfloat16` (`low_cpu_mem_usage=True`) for smooth execution on 8 GB RAM machines.
+- **SQLite Telemetry:** Logs chat interactions (`chat_logs`) and UAT ratings (`user_feedback`) into `DB_PATH`.
 
 ---
 
 ## Dataset & NLU Coverage
 
-- **`data/motors.json`** — **200** Indonesian motorcycle entries across `Matic`, `Sport`, `Bebek`, `Trail`, and `Listrik` segments with OTR price, displacement (`cc`), fuel efficiency (`konsumsi_bbm_kml`), storage capacity (`bagasi_liter`), `rem_abs`, `keyless`, transmission, usage tags, and descriptions.
-- **`data/intents.json`** — **142** labeled training utterances across **7** intents:
-  - `cari_preferensi` (preference-based search)
-  - `tanya_spesifikasi` (model specification lookup)
-  - `bandingkan_motor` (head-to-head comparison)
-  - `cari_mirip` (similar motorcycle recommendation)
-  - `sapaan` (greetings)
-  - `bantuan` (usage help)
-  - `out_of_scope` (non-motorcycle queries)
-- **`data/eval_queries.json`** — **30** ground-truth benchmark queries for Top-K recommender evaluation.
-
----
-
-## Tech Stack
-
-- **Backend:** Python 3.10+, FastAPI (`>=0.115.0`), Uvicorn (`>=0.32.0`), Pydantic (`>=2.9.0`), SQLite
-- **NLP & ML:** HuggingFace Transformers (`>=4.46.0`), PyTorch (CPU), `indobenchmark/indobert-base-p1`, scikit-learn (`>=1.5.0`), NumPy (`>=2.0.0`), SentencePiece
-- **Frontend:** Vanilla HTML/CSS/JS served via FastAPI (`GZipMiddleware` + static cache headers)
+- **`data/motors.json`** — **200** Indonesian motorcycle variants across `Matic`, `Sport`, `Bebek`, `Trail`, and `Listrik`.
+- **`data/intents.json`** — **142** labeled training utterances across **7** intents (`cari_preferensi`, `tanya_spesifikasi`, `bandingkan_motor`, `cari_mirip`, `sapaan`, `bantuan`, `out_of_scope`).
+- **`data/eval_queries.json`** — **30** ground-truth benchmark queries for Top-5 recommender evaluation.
 
 ---
 
@@ -82,95 +74,125 @@ User Query (Indonesian)
 motor-chatbot-bert-cbf/
 ├── app/
 │   ├── __init__.py
+│   ├── config.py             # Centralized .env configuration loader
 │   ├── bert_engine.py        # IndoBERT Mean Pooling, Intent Classifier & 5-Fold NLU CV
 │   ├── evaluator.py          # NLU & Top-K ranking evaluator (TF-IDF vs. Hybrid BERT+CBF)
-│   ├── main.py               # FastAPI server, middleware, SQLite logging & REST endpoints
+│   ├── main.py               # FastAPI server, CORS/GZip middleware, SQLite logs & REST API
 │   ├── recommender.py        # Hybrid CBF + Constraint scoring & Item-to-Item similarity
 │   └── slot_extractor.py     # Indonesian budget, CC, brand, type & feature parser
+├── static/
+│   ├── index.html            # Product landing page
+│   ├── app.html              # Semantic workbench shell (zero inline CSS/JS)
+│   ├── demo.html             # Local demo video player
+│   └── assets/
+│       ├── app/
+│       │   ├── app.css       # Workbench stylesheet
+│       │   ├── main.js       # Workbench entrypoint & router
+│       │   ├── state.js      # Centralized UI state & mode toggle
+│       │   ├── utils.js      # Formatting, escaping & markdown helpers
+│       │   ├── components/   # cards.js (motor/comparison/inspector), charts.js (SVG chart)
+│       │   └── views/        # chat.js, catalog.js, evaluation.js
+│       └── ...               # Landing page design system assets
 ├── data/
 │   ├── eval_queries.json     # 30 ground-truth recommender evaluation queries
 │   ├── intents.json          # 142 labeled NLU utterances (7 intents)
 │   └── motors.json           # 200 motorcycle catalog dataset
-├── scripts/
-│   ├── apply_revisi_4_10.py
-│   ├── record_chatbot_demo.py
-│   ├── record_demo.py
-│   ├── rekap_skripsi_otomatis.py
-│   ├── run_benchmark.py      # CLI benchmark runner (5-Fold NLU + MAP@5/NDCG@5)
-│   └── train_indobert_finetune.py
-├── static/                   # Web UI pages (index.html, app.html, demo.html) & assets
-├── Buka_MotoRec.bat          # 1-click Windows launcher
-├── Buka_MotoRec.ps1          # PowerShell 1-click launcher
-├── Buka_MotoRec_LAN.bat      # LAN mode launcher for mobile testing (0.0.0.0)
-├── DESIGN.md                 # Visual design specification
+├── tests/
+│   ├── conftest.py           # Isolated temp DB/cache + fast fallback TestClient fixtures
+│   ├── test_slot_extractor.py
+│   ├── test_recommender.py
+│   └── test_api.py
+├── scripts/                  # Benchmark & utility scripts
+├── .env.example              # Environment variable template (copy to .env)
+├── Dockerfile                # Production Python 3.11-slim + PyTorch CPU container
+├── docker-compose.yml        # Container orchestration with persistent HF/cache/log volumes
+├── .dockerignore
+├── pytest.ini
 ├── requirements.txt          # Core production dependencies
-├── requirements-dev.txt      # Optional tooling (Playwright, imageio-ffmpeg)
+├── requirements-dev.txt      # Test (pytest, httpx) & optional demo recording dependencies
 └── run.py                    # Python launcher with automatic port detection & browser open
 ```
 
 ---
 
-## Installation & Quick Start
+## Environment Configuration (`.env`)
 
-### Option 1: 1-Click Windows Launcher
-Double-click **`Buka_MotoRec.bat`** (or run `.\Buka_MotoRec.ps1` in PowerShell). The script automatically:
-1. Creates a local `.venv` and installs PyTorch CPU + `requirements.txt` if missing.
-2. Finds the first available port starting at `8000` (falling back through `8010`).
-3. Waits for `/api/health` and opens the web UI in your browser.
+Copy `.env.example` to `.env` before customizing runtime settings:
 
-To expose the server on your local Wi-Fi/hotspot for mobile testing, run **`Buka_MotoRec_LAN.bat`** (or `python run.py --lan`).
+```bash
+cp .env.example .env
+```
 
-### Option 2: Manual Terminal Setup
+| Variable | Default | Description |
+|---|---|---|
+| `APP_ENV` | `development` | Runtime environment label |
+| `HOST` / `PORT` | `127.0.0.1` / `8000` | Server bind address and default port |
+| `CORS_ORIGINS` | `http://127.0.0.1:8000,...` | Comma-separated allowed CORS origins |
+| `BERT_MODEL_NAME` | `indobenchmark/indobert-base-p1` | HuggingFace transformer backbone |
+| `MOTOREC_FORCE_FALLBACK` | `0` | Set `1` for fast lightweight TF-IDF mode (ideal for CI/pytest) |
+| `LOCAL_BF16_DIR` | `~/.cache/motorec_indobert_bf16` | Optional local safetensors bfloat16 cache folder |
+| `CACHE_DIR` | `cache` | Precomputed `.npy` embedding cache directory |
+| `DB_PATH` | `data/chatbot_logs.db` | SQLite path for chat telemetry and UAT feedback |
+| `OMP_NUM_THREADS` / `OPENBLAS_NUM_THREADS` | `2` / `1` | CPU thread caps for low-RAM stability |
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/dimsmadani/motor-chatbot-bert-cbf.git
-   cd motor-chatbot-bert-cbf
-   ```
+---
 
-2. **Create a virtual environment & install dependencies:**
-   ```bash
-   python -m venv .venv
-   # Windows: .venv\Scripts\activate
-   # macOS/Linux: source .venv/bin/activate
-   pip install torch --index-url https://download.pytorch.org/whl/cpu
-   pip install -r requirements.txt
-   ```
+## Installation & Quick Start (Local & Docker)
 
-3. **Start the application:**
-   ```bash
-   python run.py
-   ```
-   Use `--no-browser` or `--port 8000` to customize startup:
-   ```bash
-   python run.py --no-browser --port 8000
-   ```
+### Option 1: Docker Compose (Recommended)
+
+```bash
+cp .env.example .env
+docker compose up --build -d
+```
+
+Open `http://127.0.0.1:8000` (interactive workbench at `/app`, Swagger docs at `/docs`). HuggingFace weights and SQLite logs persist across restarts via Docker volumes.
+
+### Option 2: 1-Click Windows Launcher
+Double-click **`Buka_MotoRec.bat`** (or run `.\Buka_MotoRec.ps1`). For LAN mobile testing, run **`Buka_MotoRec_LAN.bat`** (or `python run.py --lan`).
+
+### Option 3: Manual Terminal Setup
+
+```bash
+git clone https://github.com/dimsmadani/motor-chatbot-bert-cbf.git
+cd motor-chatbot-bert-cbf
+cp .env.example .env
+
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+# macOS/Linux: source .venv/bin/activate
+pip install torch --index-url https://download.pytorch.org/whl/cpu
+pip install -r requirements.txt
+
+python run.py
+```
 
 ---
 
 ## Web Interface & API Endpoints
 
-### Web Routes
-- `GET /` — MotoRec product showcase & architecture summary
-- `GET /app` — Interactive chatbot workbench, catalog explorer, and evaluation view
-- `GET /demo` — Local demo video viewer page
-
-### REST API
-- `GET /api/health` — Engine mode (`indobert` or `fallback_tfidf`), startup time, and catalog readiness
-- `GET /api/motors` — Search and filter the 200-motorcycle catalog
-- `GET /api/similar/{motor_id}` — Item-to-item CBF recommendations for a given motorcycle
-- `POST /api/chat` — Main conversational endpoint returning intent, confidence, extracted slots, ranked recommendations, and score breakdowns
-- `GET /api/evaluate` — Runs and caches full NLU + Top-K comparison metrics
-- `POST /api/feedback` — Stores user star ratings and comments in SQLite
-
-Interactive Swagger documentation is available at `http://127.0.0.1:8000/docs`.
+- **Web Routes:** `GET /` (landing page), `GET /app` (interactive workbench), `GET /demo` (demo viewer)
+- **REST API:**
+  - `GET /api/health` — Engine mode (`indobert` / `fallback_tfidf`), startup time, and catalog count
+  - `GET /api/motors` — Search & filter the 200-motorcycle catalog (`tipe`, `merek`, `max_harga`, `q`)
+  - `GET /api/similar/{motor_id}` — Item-to-item CBF recommendations
+  - `POST /api/chat` — Main conversational endpoint returning intent, confidence, slots, recommendations & score breakdown
+  - `GET /api/evaluate` — Full NLU 5-Fold CV + Top-5 benchmark metrics
+  - `POST /api/feedback` — Persist UAT star ratings and comments in SQLite
 
 ---
 
-## Evaluation & Benchmarking
+## Evaluation, Benchmarking & `pytest`
 
-Run the CLI benchmark script to execute Stratified 5-Fold Cross-Validation on NLU intents and compare `tfidf_cbf` vs. `bert_cbf` across all 30 test queries (`Precision@5`, `Recall@5`, `MAP@5`, `NDCG@5`, and mean latency):
+### Automated Test Suite (`pytest`)
+Install dev dependencies and run all unit & API integration tests (runs automatically in fast isolated fallback mode):
 
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
+
+### Full IndoBERT CLI Benchmark
 ```bash
 python scripts/run_benchmark.py
 ```
@@ -179,6 +201,13 @@ python scripts/run_benchmark.py
 
 ## Troubleshooting
 
-- **First startup downloads IndoBERT:** On the first run with internet access, HuggingFace downloads `indobenchmark/indobert-base-p1` (~420 MB) into your local HuggingFace cache. Subsequent runs load locally.
-- **Offline / Fallback Mode:** If HuggingFace or PyTorch is unavailable, `BertNLUEngine` automatically switches to `fallback_tfidf` so the API and web UI remain functional.
+- **First startup downloads IndoBERT:** On the first run with internet access, HuggingFace downloads `indobenchmark/indobert-base-p1` (~420 MB) into your HuggingFace cache. Subsequent runs load locally.
+- **Offline / Lightweight Mode:** Set `MOTOREC_FORCE_FALLBACK=1` in `.env` (or run offline) to use `fallback_tfidf` instantaneously.
 - **Port `8000` already in use:** `run.py` automatically scans ports `8000`–`8010` and binds to the first available port.
+
+---
+
+## Author
+
+**Achmad Dimas Madani** — S1 Sistem Informasi, UIN Syarif Hidayatullah Jakarta  
+Portfolio: [portofolio-madani.vercel.app](https://portofolio-madani.vercel.app) · GitHub: [@dimsmadani](https://github.com/dimsmadani)

@@ -13,14 +13,17 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+from app.config import settings
+
 # Batasi thread BLAS/OpenMP sebelum numpy/torch diimpor agar bebas error alokasi memori OpenBLAS
-os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
-os.environ.setdefault("OMP_NUM_THREADS", "2")
-os.environ.setdefault("MKL_NUM_THREADS", "2")
-os.environ.setdefault("NUMEXPR_NUM_THREADS", "1")
-os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
+os.environ.setdefault("OPENBLAS_NUM_THREADS", settings.openblas_num_threads)
+os.environ.setdefault("OMP_NUM_THREADS", settings.omp_num_threads)
+os.environ.setdefault("MKL_NUM_THREADS", settings.mkl_num_threads)
+os.environ.setdefault("NUMEXPR_NUM_THREADS", settings.numexpr_num_threads)
+os.environ.setdefault("TOKENIZERS_PARALLELISM", settings.tokenizers_parallelism)
 
 from fastapi import FastAPI, HTTPException, Query, Request
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
@@ -32,10 +35,11 @@ from app.recommender import MotorRecommender
 from app.slot_extractor import extract_slots
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DATA_DIR = BASE_DIR / "data"
-STATIC_DIR = BASE_DIR / "static"
-CACHE_DIR = BASE_DIR / "cache"
-DB_PATH = DATA_DIR / "chatbot_logs.db"
+DATA_DIR = settings.data_dir
+STATIC_DIR = settings.static_dir
+CACHE_DIR = settings.cache_dir
+DB_PATH = settings.db_path
+DB_PATH.parent.mkdir(parents=True, exist_ok=True)
 
 app = FastAPI(
     title="Simulasi Chatbot Rekomendasi Motor (BERT + CBF)",
@@ -55,6 +59,14 @@ async def add_static_cache_headers(request: Request, call_next):
 
 
 app.add_middleware(GZipMiddleware, minimum_size=500)
+if settings.cors_origins:
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=list(settings.cors_origins),
+        allow_credentials=True,
+        allow_methods=["*"],
+        allow_headers=["*"],
+    )
 
 if STATIC_DIR.exists():
     app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")

@@ -1,0 +1,27 @@
+services:
+  motorec:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: motorec-chatbot
+    ports:
+      - "${PORT:-8000}:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "8000"
+      CACHE_DIR: "/app/cache"
+      DB_PATH: "/app/logs/chatbot_logs.db"
+      HF_HOME: "/app/.cache/huggingface"
+    volumes:
+      - motorec_cache:/app/cache
+      - motorec_logs:/app/logs
+      - motorec_hf:/app/.cache/huggingface
+    restart: unless-stopped
+
+volumes:
+  motorec_cache:
+  motorec_logs:
+  motorec_hf:

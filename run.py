@@ -5,12 +5,14 @@ from __future__ import annotations
 import argparse
 import os
 
+from app.config import settings
+
 # Batasi thread BLAS/OpenMP sebelum memuat numpy/torch agar stabil di RAM 8 GB
-os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
-os.environ.setdefault("OMP_NUM_THREADS", "2")
-os.environ.setdefault("MKL_NUM_THREADS", "2")
-os.environ.setdefault("NUMEXPR_NUM_THREADS", "1")
-os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
+os.environ.setdefault("OPENBLAS_NUM_THREADS", settings.openblas_num_threads)
+os.environ.setdefault("OMP_NUM_THREADS", settings.omp_num_threads)
+os.environ.setdefault("MKL_NUM_THREADS", settings.mkl_num_threads)
+os.environ.setdefault("NUMEXPR_NUM_THREADS", settings.numexpr_num_threads)
+os.environ.setdefault("TOKENIZERS_PARALLELISM", settings.tokenizers_parallelism)
 
 import socket
 import sys
@@ -64,7 +66,7 @@ def get_local_lan_ip() -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Jalankan server MotoRec dengan deteksi port otomatis.")
-    parser.add_argument("--port", type=int, default=8000, help="Port awal yang dicoba (default: 8000)")
+    parser.add_argument("--port", type=int, default=settings.port, help="Port awal yang dicoba (default dari .env/8000)")
     parser.add_argument("--no-browser", action="store_true", help="Jangan membuka browser otomatis")
     parser.add_argument("--lan", action="store_true", help="Buka akses Wi-Fi/Hotspot LAN (0.0.0.0) agar bisa diakses dari HP responden UAT")
     args = parser.parse_args()
